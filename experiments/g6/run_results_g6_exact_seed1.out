@@ -1,0 +1,272 @@
+Device: cuda | args={'quick': False, 'mode': 'exact', 'S': 8, 'seed': 1, 'max_steps': 600, 'eval_every': 10, 'patience': 100, 'lr': 0.01, 'pos_weight': 100.0, 'out': None, 'ckpt': None}
+effective: cap=None, max_steps=600, eval_every=10, patience=100, lr=0.01, pos_weight=100.0
+
+[Run] mode=exact, S=8, seed=1, pos_weight=100.0, max_steps=600, eval_every=10, patience=100, lr=0.01, E=5,078,345 (train=3,047,007, val=1,015,669, test=1,015,669)
+  init_hash=3.624279819221e+01 encoder_pred_hash=3.595301150415e+01
+  Train positives=2,298, negatives=3,044,709
+  Prepared G_train & G_val indices=13.71s, counts=0.26s, sampler=0.00s
+  step   1/600: loss=2.21769, step_s=33.16s
+  step   2/600: loss=2.16991, step_s=32.96s
+  step   3/600: loss=2.10819, step_s=32.98s
+  step   4/600: loss=2.05784, step_s=32.96s
+  step   5/600: loss=2.01168, step_s=32.99s
+  step   6/600: loss=1.97998, step_s=32.96s
+  step   7/600: loss=1.94521, step_s=32.97s
+  step   8/600: loss=1.91133, step_s=32.97s
+  step   9/600: loss=1.88200, step_s=32.97s
+  step  10/600: loss=1.85450, val_loss=1.22425, val_PR-AUC=0.00236, val_F1=0.00609, step_s=32.96s, eval_s=21.21s *BEST*
+  step  11/600: loss=1.83073, step_s=32.97s
+  step  12/600: loss=1.80585, step_s=32.96s
+  step  13/600: loss=1.77700, step_s=32.97s
+  step  14/600: loss=1.75681, step_s=32.95s
+  step  15/600: loss=1.73441, step_s=32.97s
+  step  16/600: loss=1.70706, step_s=32.96s
+  step  17/600: loss=1.68943, step_s=32.97s
+  step  18/600: loss=1.66188, step_s=32.95s
+  step  19/600: loss=1.65762, step_s=32.97s
+  step  20/600: loss=1.63679, val_loss=1.08057, val_PR-AUC=0.00474, val_F1=0.01435, step_s=32.96s, eval_s=21.21s *BEST*
+  step  21/600: loss=1.62325, step_s=32.97s
+  step  22/600: loss=1.60369, step_s=32.96s
+  step  23/600: loss=1.58765, step_s=32.97s
+  step  24/600: loss=1.57724, step_s=32.96s
+  step  25/600: loss=1.55332, step_s=32.97s
+  step  26/600: loss=1.55362, step_s=32.95s
+  step  27/600: loss=1.53518, step_s=32.97s
+  step  28/600: loss=1.52036, step_s=32.96s
+  step  29/600: loss=1.50608, step_s=32.98s
+  step  30/600: loss=1.48688, val_loss=0.98924, val_PR-AUC=0.00759, val_F1=0.02615, step_s=32.96s, eval_s=21.21s *BEST*
+  step  31/600: loss=1.47369, step_s=32.97s
+  step  32/600: loss=1.48249, step_s=32.95s
+  step  33/600: loss=1.48530, step_s=32.97s
+  step  34/600: loss=1.46882, step_s=32.96s
+  step  35/600: loss=1.46056, step_s=32.97s
+  step  36/600: loss=1.44955, step_s=32.96s
+  step  37/600: loss=1.44213, step_s=32.97s
+  step  38/600: loss=1.41455, step_s=32.96s
+  step  39/600: loss=1.40488, step_s=32.98s
+  step  40/600: loss=1.40018, val_loss=0.95679, val_PR-AUC=0.00837, val_F1=0.02608, step_s=32.97s, eval_s=21.22s *BEST*
+  step  41/600: loss=1.38929, step_s=32.97s
+  step  42/600: loss=1.36870, step_s=32.96s
+  step  43/600: loss=1.34775, step_s=32.97s
+  step  44/600: loss=1.34978, step_s=32.96s
+  step  45/600: loss=1.34411, step_s=32.97s
+  step  46/600: loss=1.33935, step_s=32.95s
+  step  47/600: loss=1.31853, step_s=32.97s
+  step  48/600: loss=1.31651, step_s=32.96s
+  step  49/600: loss=1.30731, step_s=32.98s
+  step  50/600: loss=1.28963, val_loss=0.88244, val_PR-AUC=0.01231, val_F1=0.03437, step_s=32.96s, eval_s=21.21s *BEST*
+  step  51/600: loss=1.29036, step_s=32.97s
+  step  52/600: loss=1.26665, step_s=32.96s
+  step  53/600: loss=1.25610, step_s=32.98s
+  step  54/600: loss=1.24305, step_s=32.96s
+  step  55/600: loss=1.25588, step_s=32.98s
+  step  56/600: loss=1.25156, step_s=32.96s
+  step  57/600: loss=1.22772, step_s=32.98s
+  step  58/600: loss=1.22237, step_s=32.95s
+  step  59/600: loss=1.22369, step_s=32.97s
+  step  60/600: loss=1.21060, val_loss=0.82146, val_PR-AUC=0.01979, val_F1=0.05267, step_s=32.95s, eval_s=21.21s *BEST*
+  step  61/600: loss=1.18892, step_s=32.97s
+  step  62/600: loss=1.20324, step_s=32.96s
+  step  63/600: loss=1.20291, step_s=32.97s
+  step  64/600: loss=1.18500, step_s=32.97s
+  step  65/600: loss=1.18281, step_s=32.99s
+  step  66/600: loss=1.16829, step_s=32.96s
+  step  67/600: loss=1.16725, step_s=32.99s
+  step  68/600: loss=1.15878, step_s=32.96s
+  step  69/600: loss=1.20247, step_s=32.97s
+  step  70/600: loss=1.21336, val_loss=0.78709, val_PR-AUC=0.01729, val_F1=0.04585, step_s=32.96s, eval_s=21.22s
+  step  71/600: loss=1.20096, step_s=32.97s
+  step  72/600: loss=1.17897, step_s=32.96s
+  step  73/600: loss=1.16319, step_s=32.97s
+  step  74/600: loss=1.14819, step_s=32.96s
+  step  75/600: loss=1.14179, step_s=32.97s
+  step  76/600: loss=1.12763, step_s=32.96s
+  step  77/600: loss=1.12351, step_s=32.97s
+  step  78/600: loss=1.11014, step_s=32.96s
+  step  79/600: loss=1.10357, step_s=32.98s
+  step  80/600: loss=1.11780, val_loss=0.73133, val_PR-AUC=0.02521, val_F1=0.06374, step_s=32.97s, eval_s=21.22s *BEST*
+  step  81/600: loss=1.11389, step_s=32.98s
+  step  82/600: loss=1.09977, step_s=32.95s
+  step  83/600: loss=1.10719, step_s=32.97s
+  step  84/600: loss=1.09112, step_s=32.96s
+  step  85/600: loss=1.09883, step_s=32.97s
+  step  86/600: loss=1.08099, step_s=32.97s
+  step  87/600: loss=1.08954, step_s=32.97s
+  step  88/600: loss=1.06682, step_s=32.96s
+  step  89/600: loss=1.10144, step_s=32.98s
+  step  90/600: loss=1.09993, val_loss=0.72901, val_PR-AUC=0.03517, val_F1=0.08399, step_s=32.96s, eval_s=21.21s *BEST*
+  step  91/600: loss=1.07077, step_s=32.97s
+  step  92/600: loss=1.08324, step_s=32.96s
+  step  93/600: loss=1.09186, step_s=32.97s
+  step  94/600: loss=1.07337, step_s=32.96s
+  step  95/600: loss=1.06237, step_s=32.97s
+  step  96/600: loss=1.07340, step_s=32.96s
+  step  97/600: loss=1.05756, step_s=32.97s
+  step  98/600: loss=1.04806, step_s=32.96s
+  step  99/600: loss=1.05844, step_s=32.97s
+  step 100/600: loss=1.04530, val_loss=0.71821, val_PR-AUC=0.04708, val_F1=0.10421, step_s=32.96s, eval_s=21.22s *BEST*
+  step 101/600: loss=1.03847, step_s=32.97s
+  step 102/600: loss=1.04878, step_s=32.96s
+  step 103/600: loss=1.03490, step_s=33.00s
+  step 104/600: loss=1.03545, step_s=32.97s
+  step 105/600: loss=1.03210, step_s=32.97s
+  step 106/600: loss=1.01711, step_s=32.95s
+  step 107/600: loss=1.02686, step_s=32.97s
+  step 108/600: loss=1.02229, step_s=32.95s
+  step 109/600: loss=1.02175, step_s=32.97s
+  step 110/600: loss=1.02257, val_loss=0.71445, val_PR-AUC=0.06492, val_F1=0.12717, step_s=32.96s, eval_s=21.22s *BEST*
+  step 111/600: loss=1.00497, step_s=32.97s
+  step 112/600: loss=1.01462, step_s=32.96s
+  step 113/600: loss=1.00499, step_s=32.97s
+  step 114/600: loss=1.00106, step_s=32.96s
+  step 115/600: loss=0.99946, step_s=32.97s
+  step 116/600: loss=1.00016, step_s=32.96s
+  step 117/600: loss=0.99446, step_s=32.98s
+  step 118/600: loss=0.99587, step_s=32.96s
+  step 119/600: loss=0.99216, step_s=32.99s
+  step 120/600: loss=0.98744, val_loss=0.69145, val_PR-AUC=0.06353, val_F1=0.12192, step_s=32.96s, eval_s=21.22s
+  step 121/600: loss=0.98297, step_s=32.97s
+  step 122/600: loss=0.99124, step_s=32.96s
+  step 123/600: loss=0.98610, step_s=32.98s
+  step 124/600: loss=0.98366, step_s=32.96s
+  step 125/600: loss=0.98167, step_s=32.98s
+  step 126/600: loss=0.97835, step_s=32.96s
+  step 127/600: loss=0.97447, step_s=32.98s
+  step 128/600: loss=0.97771, step_s=32.96s
+  step 129/600: loss=0.97199, step_s=32.97s
+  step 130/600: loss=0.97465, val_loss=0.66089, val_PR-AUC=0.06139, val_F1=0.11901, step_s=32.96s, eval_s=21.23s
+  step 131/600: loss=0.97097, step_s=32.98s
+  step 132/600: loss=0.96742, step_s=32.95s
+  step 133/600: loss=0.96565, step_s=32.97s
+  step 134/600: loss=0.96182, step_s=32.95s
+  step 135/600: loss=0.96131, step_s=32.98s
+  step 136/600: loss=0.95771, step_s=32.96s
+  step 137/600: loss=0.95072, step_s=32.98s
+  step 138/600: loss=0.96048, step_s=32.96s
+  step 139/600: loss=0.95653, step_s=32.97s
+  step 140/600: loss=0.95768, val_loss=0.65757, val_PR-AUC=0.05884, val_F1=0.11299, step_s=32.97s, eval_s=21.23s
+  step 141/600: loss=0.95762, step_s=32.98s
+  step 142/600: loss=0.94676, step_s=32.95s
+  step 143/600: loss=0.95195, step_s=32.98s
+  step 144/600: loss=0.94385, step_s=32.96s
+  step 145/600: loss=0.93757, step_s=32.97s
+  step 146/600: loss=0.94626, step_s=32.96s
+  step 147/600: loss=0.94040, step_s=32.97s
+  step 148/600: loss=0.94764, step_s=32.98s
+  step 149/600: loss=0.93890, step_s=32.97s
+  step 150/600: loss=0.94399, val_loss=0.66470, val_PR-AUC=0.06863, val_F1=0.11912, step_s=32.96s, eval_s=21.26s *BEST*
+  step 151/600: loss=0.93922, step_s=32.98s
+  step 152/600: loss=0.94002, step_s=32.97s
+  step 153/600: loss=0.93465, step_s=33.00s
+  step 154/600: loss=0.94048, step_s=33.00s
+  step 155/600: loss=0.93747, step_s=32.97s
+  step 156/600: loss=0.93968, step_s=32.96s
+  step 157/600: loss=0.93220, step_s=32.97s
+  step 158/600: loss=0.93225, step_s=32.95s
+  step 159/600: loss=0.92894, step_s=32.98s
+  step 160/600: loss=0.92934, val_loss=0.64346, val_PR-AUC=0.07113, val_F1=0.12932, step_s=32.95s, eval_s=21.23s *BEST*
+  step 161/600: loss=0.92633, step_s=32.97s
+  step 162/600: loss=0.92793, step_s=32.95s
+  step 163/600: loss=0.92255, step_s=32.97s
+  step 164/600: loss=0.92788, step_s=32.95s
+  step 165/600: loss=0.93091, step_s=32.97s
+  step 166/600: loss=0.92155, step_s=32.95s
+  step 167/600: loss=0.92170, step_s=32.97s
+  step 168/600: loss=0.91881, step_s=32.96s
+  step 169/600: loss=0.91946, step_s=32.97s
+  step 170/600: loss=0.91735, val_loss=0.62271, val_PR-AUC=0.06664, val_F1=0.12428, step_s=32.95s, eval_s=21.23s
+  step 171/600: loss=0.91580, step_s=32.97s
+  step 172/600: loss=0.92689, step_s=32.95s
+  step 173/600: loss=0.91982, step_s=32.97s
+  step 174/600: loss=0.92027, step_s=32.95s
+  step 175/600: loss=0.92213, step_s=32.97s
+  step 176/600: loss=0.91323, step_s=32.95s
+  step 177/600: loss=0.91635, step_s=32.97s
+  step 178/600: loss=0.91330, step_s=32.96s
+  step 179/600: loss=0.91276, step_s=32.97s
+  step 180/600: loss=0.91439, val_loss=0.63158, val_PR-AUC=0.06347, val_F1=0.12494, step_s=32.98s, eval_s=21.24s
+  step 181/600: loss=0.91004, step_s=32.97s
+  step 182/600: loss=0.90856, step_s=32.95s
+  step 183/600: loss=0.91330, step_s=32.97s
+  step 184/600: loss=0.91031, step_s=32.95s
+  step 185/600: loss=0.91004, step_s=32.97s
+  step 186/600: loss=0.90588, step_s=32.95s
+  step 187/600: loss=0.90609, step_s=32.97s
+  step 188/600: loss=0.90421, step_s=32.96s
+  step 189/600: loss=0.90153, step_s=32.97s
+  step 190/600: loss=0.89902, val_loss=0.62086, val_PR-AUC=0.06413, val_F1=0.12134, step_s=32.96s, eval_s=21.22s
+  step 191/600: loss=0.90304, step_s=32.97s
+  step 192/600: loss=0.89325, step_s=32.95s
+  step 193/600: loss=0.89997, step_s=32.97s
+  step 194/600: loss=0.89901, step_s=32.95s
+  step 195/600: loss=0.90505, step_s=32.97s
+  step 196/600: loss=0.89819, step_s=32.95s
+  step 197/600: loss=0.90094, step_s=32.97s
+  step 198/600: loss=0.90003, step_s=32.96s
+  step 199/600: loss=0.89552, step_s=32.97s
+  step 200/600: loss=0.89244, val_loss=0.61665, val_PR-AUC=0.05978, val_F1=0.10947, step_s=32.95s, eval_s=21.22s
+  step 201/600: loss=0.88961, step_s=32.97s
+  step 202/600: loss=0.88999, step_s=300.43s
+  step 203/600: loss=0.89551, step_s=6120.15s
+  step 204/600: loss=0.89278, step_s=33.08s
+  step 205/600: loss=0.89827, step_s=32.88s
+  step 206/600: loss=0.89570, step_s=32.99s
+  step 207/600: loss=0.88982, step_s=33.08s
+  step 208/600: loss=0.89091, step_s=33.08s
+  step 209/600: loss=0.88214, step_s=33.06s
+  step 210/600: loss=0.89268, val_loss=0.61501, val_PR-AUC=0.06234, val_F1=0.12344, step_s=32.94s, eval_s=21.21s
+  step 211/600: loss=0.88982, step_s=32.94s
+  step 212/600: loss=0.88621, step_s=32.92s
+  step 213/600: loss=0.88621, step_s=32.96s
+  step 214/600: loss=0.88623, step_s=32.93s
+  step 215/600: loss=0.88290, step_s=32.95s
+  step 216/600: loss=0.88418, step_s=32.95s
+  step 217/600: loss=0.88593, step_s=32.99s
+  step 218/600: loss=0.88224, step_s=33.05s
+  step 219/600: loss=0.87812, step_s=32.99s
+  step 220/600: loss=0.87817, val_loss=0.61128, val_PR-AUC=0.05593, val_F1=0.11031, step_s=32.92s, eval_s=21.20s
+  step 221/600: loss=0.87844, step_s=32.94s
+  step 222/600: loss=0.87948, step_s=32.93s
+  step 223/600: loss=0.87317, step_s=32.95s
+  step 224/600: loss=0.87649, step_s=32.93s
+  step 225/600: loss=0.87789, step_s=32.95s
+  step 226/600: loss=0.87400, step_s=32.92s
+  step 227/600: loss=0.87220, step_s=32.95s
+  step 228/600: loss=0.87217, step_s=32.92s
+  step 229/600: loss=0.87119, step_s=32.94s
+  step 230/600: loss=0.87154, val_loss=0.60314, val_PR-AUC=0.05852, val_F1=0.11747, step_s=32.93s, eval_s=21.22s
+  step 231/600: loss=0.87171, step_s=32.97s
+  step 232/600: loss=0.87413, step_s=32.93s
+  step 233/600: loss=0.86844, step_s=32.95s
+  step 234/600: loss=0.86615, step_s=32.95s
+  step 235/600: loss=0.87060, step_s=32.95s
+  step 236/600: loss=0.87111, step_s=32.95s
+  step 237/600: loss=0.86885, step_s=32.97s
+  step 238/600: loss=0.87083, step_s=32.94s
+  step 239/600: loss=0.86493, step_s=32.96s
+  step 240/600: loss=0.87471, val_loss=0.60559, val_PR-AUC=0.06324, val_F1=0.12551, step_s=32.94s, eval_s=21.21s
+  step 241/600: loss=0.87176, step_s=32.95s
+  step 242/600: loss=0.87741, step_s=32.95s
+  step 243/600: loss=0.87259, step_s=32.97s
+  step 244/600: loss=0.86740, step_s=32.93s
+  step 245/600: loss=0.86765, step_s=32.96s
+  step 246/600: loss=0.86497, step_s=32.93s
+  step 247/600: loss=0.86792, step_s=32.95s
+  step 248/600: loss=0.86087, step_s=32.93s
+  step 249/600: loss=0.86823, step_s=32.95s
+  step 250/600: loss=0.86885, val_loss=0.61411, val_PR-AUC=0.06062, val_F1=0.11683, step_s=32.93s, eval_s=21.21s
+  step 251/600: loss=0.86566, step_s=32.97s
+  step 252/600: loss=0.86336, step_s=32.95s
+  step 253/600: loss=0.86493, step_s=32.95s
+  step 254/600: loss=0.86219, step_s=32.94s
+  step 255/600: loss=0.86428, step_s=32.96s
+  step 256/600: loss=0.86634, step_s=32.93s
+  step 257/600: loss=0.86061, step_s=32.94s
+  step 258/600: loss=0.86008, step_s=32.93s
+  step 259/600: loss=0.86079, step_s=32.95s
+  step 260/600: loss=0.85949, val_loss=0.60110, val_PR-AUC=0.05723, val_F1=0.11592, step_s=32.94s, eval_s=21.21s
+  Saved best checkpoint (step=160, val_PR-AUC=0.07113) to ckpt/best_g6_exact_seed1.pt
+  Test (exact): F1=0.0856, P=0.0833, R=0.0879, PR-AUC=0.0457, ROC-AUC=0.9496
+  Mean step wall time (excl. step 1): 57.499s; test eval in 41.10s; stop=patience
+Saved results_g6_exact_seed1.json in 15556.29s.
+torch.cuda.max_memory_allocated() = 3856745984

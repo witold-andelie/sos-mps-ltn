@@ -1,0 +1,4 @@
+3,047,007 transfers, base rate 0.00075
+K=3: 27,440,166 walks, premises true on 587, conclusion true on 358 of them, confidence 0.610, violated walks 229 = share 1/119,826
+K=5: 55,587,346 walks, premises true on 980, conclusion true on 764 of them, confidence 0.780, violated walks 216 = share 1/257,349
+K=7: 188,663,730 walks, premises true on 1,843, conclusion true on 1,355 of them, confidence 0.735, violated walks 488 = share 1/386,606

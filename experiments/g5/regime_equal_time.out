@@ -1,0 +1,12 @@
+K=3 D=    60 exact  24.8 s (value  15.6)  ST   8.5 s 0.34 err 0.0193% n=4  KN   1.5 s 0.06 err 2.91% n=20  ratio   151  scaled to equal time    63
+K=3 D=   360 exact  24.8 s (value  15.6)  ST   8.4 s 0.34 err 0.0105% n=3  KN   1.7 s 0.07 err 1.62% n=8  ratio   154  scaled to equal time    69
+K=3 D=  1440 exact  26.1 s (value  16.4)  ST   8.7 s 0.33 err 0.0128% n=3  KN   4.2 s 0.16 err 0.46% n=3  ratio    36  scaled to equal time    25
+K=3 D=  4320 exact  28.4 s (value  17.8)  ST  28.0 s 0.99 err 0.0136% n=2  KN  34.6 s 1.22 err 0.93% n=2  ratio    68  scaled to equal time    76
+K=3 D= 10080 exact  28.0 s (value  17.6)  ST  26.7 s 0.95 err 0.0070% n=2  KN  31.4 s 1.12 err 0.63% n=2  ratio    90  scaled to equal time    98
+K=4 D=    60 exact  40.4 s (value  26.6)  ST  39.2 s 0.97 err 0.0071% n=2  KN  26.4 s 0.65 err 3.89% n=2  ratio   546  scaled to equal time   448
+K=4 D=   360 exact  37.1 s (value  25.5)  ST  36.4 s 0.98 err 0.0052% n=2  KN  31.1 s 0.84 err 0.65% n=2  ratio   124  scaled to equal time   115
+K=4 D=  1440 exact  42.0 s (value  26.8)  ST  41.1 s 0.98 err 0.0048% n=2  KN  42.2 s 1.01 err 1.79% n=2  ratio   369  scaled to equal time   374
+K=4 D=  4320 exact  37.0 s (value  23.4)  ST  36.9 s 1.00 err 0.0030% n=2  KN  36.7 s 0.99 err 1.48% n=2  ratio   486  scaled to equal time   485
+K=4 D= 10080 exact  37.1 s (value  23.4)  ST  37.0 s 1.00 err 0.0030% n=2  KN  36.9 s 1.00 err 0.57% n=2  ratio   192  scaled to equal time   192
+raw 35.75617321896352 546.1108558117871  equal time 24.785008961309764 485.00593843536046
+error of ST scaled to 2.0 s: at most 0.051 % from the time it really had, at most 0.068 % if it had needed all the time of the exact evaluation (the limit given in the paper)

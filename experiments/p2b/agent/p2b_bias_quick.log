@@ -1,0 +1,34 @@
+p2b_bias.py (quick=True, R=200, device=cuda, cfgs=['cfgA'])
+
+=== cfgA step=0: exact A1=0.042736 A2=0.950910 Sat=0.496823 ||g_exact||=3.264754e-02 ===
+  [uniform_masked B=  16] abs=0.3950 Sat_bias=+0.17897(+11.3SE) r1_bias=+4.36e-03(+1.5SE) r2_bias=+4.13e-06(+0.1SE) cos(mean_g)=0.6096 rel_err=0.9796 mean_cos=0.2083
+  [uniform_masked B=  64] abs=0.0050 Sat_bias=+0.00202(+0.9SE) r1_bias=+8.16e-04(+0.5SE) r2_bias=+2.55e-05(+1.0SE) cos(mean_g)=0.9835 rel_err=0.1820 mean_cos=0.4471
+  [uniform_masked B= 256] abs=0.0000 Sat_bias=-0.00021(-1.0SE) r1_bias=+9.56e-04(+1.4SE) r2_bias=-4.13e-06(-0.3SE) cos(mean_g)=0.9968 rel_err=0.0817 mean_cos=0.7124
+  [uniform_masked B=1024] abs=0.0000 Sat_bias=-0.00002(-0.2SE) r1_bias=+1.05e-04(+0.3SE) r2_bias=-2.96e-07(-0.1SE) cos(mean_g)=0.9995 rel_err=0.0305 mean_cos=0.8965
+  [stratified     B=  16] abs=0.0000 Sat_bias=+0.00077(+1.8SE) r1_bias=+2.23e-04(+0.2SE) r2_bias=-8.74e-05(-1.5SE) cos(mean_g)=0.9887 rel_err=0.1502 mean_cos=0.4130
+  [stratified     B=  64] abs=0.0000 Sat_bias=+0.00018(+0.9SE) r1_bias=-1.87e-04(-0.4SE) r2_bias=-4.00e-06(-0.1SE) cos(mean_g)=0.9971 rel_err=0.0764 mean_cos=0.6610
+  [stratified     B= 256] abs=0.0000 Sat_bias=+0.00006(+0.5SE) r1_bias=-1.87e-04(-0.8SE) r2_bias=+4.77e-06(+0.3SE) cos(mean_g)=0.9994 rel_err=0.0356 mean_cos=0.8679
+  [stratified     B=1024] abs=0.0000 Sat_bias=+0.00005(+0.9SE) r1_bias=-1.06e-04(-0.8SE) r2_bias=-2.62e-06(-0.3SE) cos(mean_g)=0.9999 rel_err=0.0147 mean_cos=0.9621
+
+=== cfgA step=100: exact A1=0.462920 A2=0.848843 Sat=0.655882 ||g_exact||=6.245219e-02 ===
+  [uniform_masked B=  16] abs=0.3050 Sat_bias=+0.06336(+9.2SE) r1_bias=-5.35e-03(-0.6SE) r2_bias=+1.30e-03(+1.5SE) cos(mean_g)=0.6314 rel_err=0.8685 mean_cos=0.0913
+  [uniform_masked B=  64] abs=0.0150 Sat_bias=+0.00570(+2.1SE) r1_bias=-4.70e-04(-0.1SE) r2_bias=-2.98e-04(-0.8SE) cos(mean_g)=0.9361 rel_err=0.3925 mean_cos=0.2394
+  [uniform_masked B= 256] abs=0.0000 Sat_bias=-0.00070(-0.7SE) r1_bias=+2.96e-03(+1.4SE) r2_bias=-1.01e-04(-0.5SE) cos(mean_g)=0.9950 rel_err=0.1026 mean_cos=0.4362
+  [uniform_masked B=1024] abs=0.0000 Sat_bias=+0.00067(+1.2SE) r1_bias=-9.73e-04(-0.9SE) r2_bias=-5.41e-05(-0.6SE) cos(mean_g)=0.9977 rel_err=0.0692 mean_cos=0.6970
+  [stratified     B=  16] abs=0.0000 Sat_bias=+0.00722(+3.4SE) r1_bias=-2.63e-03(-0.9SE) r2_bias=-1.33e-03(-1.4SE) cos(mean_g)=0.9597 rel_err=0.3016 mean_cos=0.2709
+  [stratified     B=  64] abs=0.0000 Sat_bias=-0.00058(-0.5SE) r1_bias=+2.67e-03(+1.8SE) r2_bias=+3.01e-04(+0.6SE) cos(mean_g)=0.9927 rel_err=0.1219 mean_cos=0.4742
+  [stratified     B= 256] abs=0.0000 Sat_bias=+0.00018(+0.3SE) r1_bias=+2.10e-03(+2.8SE) r2_bias=-5.15e-04(-2.0SE) cos(mean_g)=0.9985 rel_err=0.0583 mean_cos=0.7246
+  [stratified     B=1024] abs=0.0000 Sat_bias=+0.00059(+2.1SE) r1_bias=-3.81e-04(-1.0SE) r2_bias=-2.06e-04(-1.6SE) cos(mean_g)=0.9991 rel_err=0.0428 mean_cos=0.8978
+
+=== cfgA step=1000: exact A1=0.585767 A2=0.875299 Sat=0.730533 ||g_exact||=1.088684e-03 ===
+  [uniform_masked B=  16] abs=0.3400 Sat_bias=+0.05307(+9.8SE) r1_bias=-7.64e-05(-0.0SE) r2_bias=+1.66e-04(+0.3SE) cos(mean_g)=0.0542 rel_err=23.6996 mean_cos=0.0045
+  [uniform_masked B=  64] abs=0.0200 Sat_bias=+0.00371(+1.5SE) r1_bias=+3.33e-03(+0.9SE) r2_bias=-1.94e-04(-0.9SE) cos(mean_g)=0.0479 rel_err=11.7478 mean_cos=0.0025
+  [uniform_masked B= 256] abs=0.0000 Sat_bias=+0.00027(+0.3SE) r1_bias=+5.27e-04(+0.3SE) r2_bias=-3.74e-05(-0.3SE) cos(mean_g)=0.1671 rel_err=6.2989 mean_cos=0.0114
+  [uniform_masked B=1024] abs=0.0000 Sat_bias=+0.00131(+2.9SE) r1_bias=-1.73e-03(-2.4SE) r2_bias=-7.62e-05(-1.4SE) cos(mean_g)=0.1538 rel_err=4.8686 mean_cos=0.0180
+  [stratified     B=  16] abs=0.0000 Sat_bias=+0.00180(+1.0SE) r1_bias=+3.44e-03(+1.6SE) r2_bias=-7.61e-05(-0.1SE) cos(mean_g)=0.1041 rel_err=10.5639 mean_cos=0.0067
+  [stratified     B=  64] abs=0.0000 Sat_bias=+0.00120(+1.4SE) r1_bias=-2.05e-04(-0.2SE) r2_bias=-1.17e-04(-0.4SE) cos(mean_g)=0.2253 rel_err=6.0308 mean_cos=0.0162
+  [stratified     B= 256] abs=0.0000 Sat_bias=+0.00053(+1.2SE) r1_bias=-8.90e-05(-0.2SE) r2_bias=-1.43e-04(-1.0SE) cos(mean_g)=0.3705 rel_err=2.9251 mean_cos=0.0303
+  [stratified     B=1024] abs=0.0000 Sat_bias=-0.00035(-1.5SE) r1_bias=+6.13e-04(+2.3SE) r2_bias=+1.46e-05(+0.2SE) cos(mean_g)=0.4276 rel_err=1.8554 mean_cos=0.0443
+
+Completed 24 bias cases in 15.71s
+torch.cuda.max_memory_allocated() = 19623936

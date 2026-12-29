@@ -1,0 +1,3 @@
+exact_s0: N_w=27,440,166 N_M=27,399,790 |S|=40,376 (enumeration 40,376)  A1=0.75802146 A2=0.77145724 Sat=0.76473935  max|diff| vs enumeration 9.27e-08  (140.1 s)
+uniform_B1024_s0: N_w=27,440,166 N_M=27,399,790 |S|=40,376 (enumeration 40,376)  A1=0.19247750 A2=0.90314504 Sat=0.54781127  max|diff| vs enumeration 3.79e-08  (94.8 s)
+stratified_B1024_s2: N_w=27,440,166 N_M=27,399,790 |S|=40,376 (enumeration 40,376)  A1=0.77765343 A2=0.72353893 Sat=0.75059618  max|diff| vs enumeration 4.65e-08  (89.3 s)

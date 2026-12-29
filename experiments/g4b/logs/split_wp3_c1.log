@@ -1,0 +1,18 @@
+train_kg.py {'dataset': 'WikiPeople-3', 'model': 'split', 'd': 32, 'dr': 16, 'chi': 8, 'q': 2, 'm': 4, 'hidden': 64, 'lr': 0.003, 'loss': 'l1', 'tau': 0.05, 'ls': 0.1, 'seed': 0, 'epochs': 20, 'batch': 128, 'eval_batch': 64, 'eval_every': 5, 'patience': 6, 'max_minutes': 12.0, 'split_cut': 1, 'quick': False, 'no_test': False, 'ckpt': 'ckpt/final_split_WikiPeople-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_c1.pt', 'out_json': 'results/final_split_WikiPeople-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_c1.json', 'log': 'logs/split_wp3_c1.log', 'prep_dir': 'prep', 'chunk': 4096}
+dataset=WikiPeople-3 model=split n_ent=12270 n_rel=66 K=3 train=20656 valid=2582 test=2582 device=cuda
+hparams d=32 dr=16 chi=8 q=2 m=4 lr=0.003 loss=l1 tau=0.05 ls=0.1 seed=0 split_cut=1
+n_params=407552
+epoch 1/20  loss=0.00170  elapsed=12.0s
+epoch 2/20  loss=0.00144  elapsed=24.0s
+epoch 3/20  loss=0.00138  elapsed=35.8s
+epoch 4/20  loss=0.00134  elapsed=47.5s
+epoch 5/20  loss=0.00131  elapsed=59.2s
+    eval 64/2582 facts  running_mrr=0.0570
+    eval 704/2582 facts  running_mrr=0.0683
+    eval 1344/2582 facts  running_mrr=0.0732
+    eval 1984/2582 facts  running_mrr=0.0699
+    eval 2582/2582 facts  running_mrr=0.0710
+  valid MRR=0.0710 H1=0.0232 H3=0.0751 H10=0.1634
+  new best valid MRR
+epoch 6/20  loss=0.00129  elapsed=73.8s
+epoch 7/20  loss=0.00127  elapsed=86.8s

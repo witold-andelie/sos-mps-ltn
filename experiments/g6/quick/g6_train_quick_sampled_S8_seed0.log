@@ -1,0 +1,73 @@
+Device: cuda | args={'quick': True, 'mode': 'sampled', 'S': 8, 'seed': 0, 'max_steps': 600, 'eval_every': 10, 'patience': 100, 'lr': 0.01, 'pos_weight': 100.0, 'out': None, 'ckpt': None}
+effective: cap=600000, max_steps=60, eval_every=5, patience=20, lr=0.01, pos_weight=100.0
+
+[Run] mode=sampled, S=8, seed=0, pos_weight=100.0, max_steps=60, eval_every=5, patience=20, lr=0.01, E=600,000 (train=360,000, val=120,000, test=120,000)
+  init_hash=3.946209642910e+01 encoder_pred_hash=3.915279938335e+01
+  Train positives=29, negatives=359,971
+  Prepared G_train & G_val indices=0.49s, counts=0.06s, sampler=0.00s
+  step   1/60: loss=1.75459, step_s=0.33s
+  step   2/60: loss=1.38889, step_s=0.09s
+  step   3/60: loss=1.06776, step_s=0.09s
+  step   4/60: loss=0.79908, step_s=0.08s
+  step   5/60: loss=0.58719, val_loss=0.45268, val_PR-AUC=0.00022, val_F1=0.00149, step_s=0.07s, eval_s=0.07s *BEST*
+  step   6/60: loss=0.43006, step_s=0.07s
+  step   7/60: loss=0.31986, step_s=0.07s
+  step   8/60: loss=0.24644, step_s=0.07s
+  step   9/60: loss=0.19945, step_s=0.07s
+  step  10/60: loss=0.17010, val_loss=0.16605, val_PR-AUC=0.00024, val_F1=0.00237, step_s=0.07s, eval_s=0.07s *BEST*
+  step  11/60: loss=0.15236, step_s=0.07s
+  step  12/60: loss=0.14217, step_s=0.07s
+  step  13/60: loss=0.13665, step_s=0.07s
+  step  14/60: loss=0.13410, step_s=0.07s
+  step  15/60: loss=0.13345, val_loss=0.14410, val_PR-AUC=0.00029, val_F1=0.00272, step_s=0.07s, eval_s=0.07s *BEST*
+  step  16/60: loss=0.13399, step_s=0.07s
+  step  17/60: loss=0.13519, step_s=0.07s
+  step  18/60: loss=0.13657, step_s=0.07s
+  step  19/60: loss=0.13826, step_s=0.07s
+  step  20/60: loss=0.14006, val_loss=0.15214, val_PR-AUC=0.00030, val_F1=0.00082, step_s=0.07s, eval_s=0.07s *BEST*
+  step  21/60: loss=0.14166, step_s=0.07s
+  step  22/60: loss=0.14328, step_s=0.07s
+  step  23/60: loss=0.14460, step_s=0.07s
+  step  24/60: loss=0.14575, step_s=0.07s
+  step  25/60: loss=0.14672, val_loss=0.15901, val_PR-AUC=0.00033, val_F1=0.00087, step_s=0.07s, eval_s=0.07s *BEST*
+  step  26/60: loss=0.14756, step_s=0.07s
+  step  27/60: loss=0.14825, step_s=0.07s
+  step  28/60: loss=0.14874, step_s=0.07s
+  step  29/60: loss=0.14917, step_s=0.07s
+  step  30/60: loss=0.14935, val_loss=0.16124, val_PR-AUC=0.00039, val_F1=0.00120, step_s=0.07s, eval_s=0.07s *BEST*
+  step  31/60: loss=0.14936, step_s=0.07s
+  step  32/60: loss=0.14928, step_s=0.07s
+  step  33/60: loss=0.14912, step_s=0.07s
+  step  34/60: loss=0.14884, step_s=0.07s
+  step  35/60: loss=0.14842, val_loss=0.16043, val_PR-AUC=0.00046, val_F1=0.00332, step_s=0.07s, eval_s=0.07s *BEST*
+  step  36/60: loss=0.14793, step_s=0.07s
+  step  37/60: loss=0.14738, step_s=0.07s
+  step  38/60: loss=0.14677, step_s=0.07s
+  step  39/60: loss=0.14619, step_s=0.07s
+  step  40/60: loss=0.14541, val_loss=0.15773, val_PR-AUC=0.00053, val_F1=0.00625, step_s=0.07s, eval_s=0.07s *BEST*
+  step  41/60: loss=0.14455, step_s=0.07s
+  step  42/60: loss=0.14369, step_s=0.07s
+  step  43/60: loss=0.14286, step_s=0.07s
+  step  44/60: loss=0.14202, step_s=0.07s
+  step  45/60: loss=0.14114, val_loss=0.15330, val_PR-AUC=0.00059, val_F1=0.00784, step_s=0.07s, eval_s=0.07s *BEST*
+  step  46/60: loss=0.14021, step_s=0.07s
+  step  47/60: loss=0.13935, step_s=0.07s
+  step  48/60: loss=0.13851, step_s=0.07s
+  step  49/60: loss=0.13754, step_s=0.07s
+  step  50/60: loss=0.13669, val_loss=0.14877, val_PR-AUC=0.00065, val_F1=0.01053, step_s=0.07s, eval_s=0.07s *BEST*
+  step  51/60: loss=0.13586, step_s=0.07s
+  step  52/60: loss=0.13504, step_s=0.07s
+  step  53/60: loss=0.13424, step_s=0.07s
+  step  54/60: loss=0.13352, step_s=0.07s
+  step  55/60: loss=0.13274, val_loss=0.14450, val_PR-AUC=0.00069, val_F1=0.01163, step_s=0.07s, eval_s=0.07s *BEST*
+  step  56/60: loss=0.13202, step_s=0.07s
+  step  57/60: loss=0.13135, step_s=0.07s
+  step  58/60: loss=0.13062, step_s=0.07s
+  step  59/60: loss=0.13021, step_s=0.07s
+  step  60/60: loss=0.12951, val_loss=0.14076, val_PR-AUC=0.00073, val_F1=0.01282, step_s=0.07s, eval_s=0.07s *BEST*
+  Saved best checkpoint (step=60, val_PR-AUC=0.00073) to ckpt/best_g6_quick_sampled_S8_seed0.pt
+  Test (sampled eval, S=8): F1=0.0088, P=0.0055, R=0.0222, PR-AUC=0.0228, ROC-AUC=0.6849
+  Test (exact eval):        F1=0.0088, P=0.0055, R=0.0222, PR-AUC=0.0228, ROC-AUC=0.6849
+  Mean step wall time (excl. step 1): 0.074s; test eval in 2.10s; stop=max_steps
+Saved results_g6_quick_sampled_S8_seed0.json in 11.64s.
+torch.cuda.max_memory_allocated() = 583243264

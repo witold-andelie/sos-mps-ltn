@@ -1,0 +1,124 @@
+
+=== clause: exact runs per seed 0: 3, 1: 3, 2: 3, 3: 2, 4: 2
+   seed 0 recorded Sat 0.8184 clause 0.8594 laundering 0.7358 other 0.8600  share_over_time Sat 0.8141 clause 0.8567 laundering 0.7332 other 0.8525  exact_networks Sat 0.8159 clause 0.8590 laundering 0.7312 other 0.8576
+   seed 1 recorded Sat 0.8431 clause 0.8374 laundering 0.8387 other 0.8531  share_over_time Sat 0.8552 clause 0.8233 laundering 0.8916 other 0.8506  exact_networks Sat 0.8550 clause 0.8281 laundering 0.8830 other 0.8541
+   seed 2 recorded Sat 0.8201 clause 0.8732 laundering 0.7112 other 0.8759  share_over_time Sat 0.8141 clause 0.8612 laundering 0.7161 other 0.8650  exact_networks Sat 0.8216 clause 0.8522 laundering 0.7552 other 0.8576
+   seed 3 recorded Sat 0.8502 clause 0.7735 laundering 0.9529 other 0.8243  exact_networks Sat 0.8583 clause 0.7822 laundering 0.9599 other 0.8327
+   seed 4 recorded Sat 0.8399 clause 0.8282 laundering 0.8304 other 0.8610  exact_networks Sat 0.8379 clause 0.8286 laundering 0.8217 other 0.8633
+   largest difference between exact runs with the same seed after 5,000 steps: {'Sat': 0.0121, 'A_rule': 0.021, 'A_pos': 0.0529, 'A_neg': 0.0183}
+   -- labels alone against exact (108 choices)
+      violation  recorded -9.3 [-15.7, -2.9] %   mean of repeats -8.3 [-15.6, -0.9] %   detectable in 52 of 108 choices, sign of the mean the same in 108   <-- depends on the run
+      clause     recorded +0.0641 [+0.0007, +0.1275]   mean of repeats +0.0610 [+0.0019, +0.1201]   detectable in 72 of 108 choices, sign of the mean the same in 108   <-- depends on the run
+      laundering recorded -0.1142 [-0.2087, -0.0196]   mean of repeats -0.1051 [-0.2071, -0.0031]   detectable in 37 of 108 choices, sign of the mean the same in 108   <-- depends on the run
+      other      recorded +0.0045 [-0.0375, +0.0466]   mean of repeats +0.0029 [-0.0333, +0.0391]   detectable in 0 of 108 choices, sign of the mean the same in 102
+   -- plugin 65,536 against exact (108 choices)
+      violation  recorded +9.0 [-8.8, +26.7] %   mean of repeats +10.3 [-9.5, +30.0] %   detectable in 0 of 108 choices, sign of the mean the same in 108
+      clause     recorded -0.0065 [-0.0559, +0.0429]   mean of repeats -0.0096 [-0.0534, +0.0343]   detectable in 0 of 108 choices, sign of the mean the same in 108
+      laundering recorded +0.0658 [-0.0918, +0.2234]   mean of repeats +0.0749 [-0.0814, +0.2311]   detectable in 0 of 108 choices, sign of the mean the same in 108
+      other      recorded -0.0170 [-0.0549, +0.0210]   mean of repeats -0.0186 [-0.0515, +0.0144]   detectable in 0 of 108 choices, sign of the mean the same in 108
+   -- running 65,536 against exact (108 choices)
+      violation  recorded -6.0 [-13.2, +1.2] %   mean of repeats -4.9 [-14.5, +4.8] %   detectable in 0 of 108 choices, sign of the mean the same in 108
+      clause     recorded +0.0074 [-0.0284, +0.0433]   mean of repeats +0.0044 [-0.0281, +0.0369]   detectable in 0 of 108 choices, sign of the mean the same in 106
+      laundering recorded -0.0291 [-0.1164, +0.0581]   mean of repeats -0.0201 [-0.1153, +0.0752]   detectable in 0 of 108 choices, sign of the mean the same in 108
+      other      recorded -0.0089 [-0.0321, +0.0142]   mean of repeats -0.0106 [-0.0283, +0.0072]   detectable in 0 of 108 choices, sign of the mean the same in 108
+   -- running 1,024 against exact (108 choices)
+      violation  recorded +91.7 [+65.3, +118.0] %   mean of repeats +94.1 [+62.0, +126.2] %   detectable in 108 of 108 choices, sign of the mean the same in 108
+      clause     recorded -0.1041 [-0.1495, -0.0588]   mean of repeats -0.1072 [-0.1461, -0.0683]   detectable in 108 of 108 choices, sign of the mean the same in 108
+      laundering recorded +0.6727 [+0.5186, +0.8269]   mean of repeats +0.6818 [+0.5276, +0.8360]   detectable in 108 of 108 choices, sign of the mean the same in 108
+      other      recorded -0.1202 [-0.1519, -0.0886]   mean of repeats -0.1219 [-0.1480, -0.0957]   detectable in 108 of 108 choices, sign of the mean the same in 108
+
+=== clause4: exact runs per seed 0: 2, 1: 2, 2: 2, 3: 2, 4: 2
+   seed 0 recorded Sat 0.8679 clause 0.9456 laundering 0.8598 other 0.7983  exact_networks Sat 0.8688 clause 0.9472 laundering 0.8545 other 0.8047
+   seed 1 recorded Sat 0.8840 clause 0.9888 laundering 0.8157 other 0.8473  exact_networks Sat 0.8821 clause 0.9848 laundering 0.8147 other 0.8468
+   seed 2 recorded Sat 0.8476 clause 0.9726 laundering 0.7349 other 0.8351  exact_networks Sat 0.8477 clause 0.9769 laundering 0.7264 other 0.8397
+   seed 3 recorded Sat 0.8969 clause 0.9733 laundering 0.9089 other 0.8087  exact_networks Sat 0.8990 clause 0.9720 laundering 0.9133 other 0.8116
+   seed 4 recorded Sat 0.8938 clause 0.9819 laundering 0.8695 other 0.8301  exact_networks Sat 0.8905 clause 0.9844 laundering 0.8483 other 0.8388
+   largest difference between exact runs with the same seed after 5,000 steps: {'Sat': 0.0033, 'A_rule': 0.0042, 'A_pos': 0.0212, 'A_neg': 0.0087}
+   -- labels alone against exact (32 choices)
+      violation  recorded -13.9 [-21.5, -6.3] %   mean of repeats -14.1 [-20.7, -7.5] %   detectable in 32 of 32 choices, sign of the mean the same in 32
+      clause     recorded +0.0720 [+0.0554, +0.0887]   mean of repeats +0.0723 [+0.0553, +0.0894]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      laundering recorded -0.0909 [-0.1493, -0.0325]   mean of repeats -0.0941 [-0.1525, -0.0357]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      other      recorded -0.0327 [-0.0645, -0.0010]   mean of repeats -0.0305 [-0.0620, +0.0010]   detectable in 16 of 32 choices, sign of the mean the same in 32   <-- depends on the run
+   -- running 1,048,576 against exact (32 choices)
+      violation  recorded +17.9 [-2.5, +38.3] %   mean of repeats +17.6 [-1.5, +36.6] %   detectable in 2 of 32 choices, sign of the mean the same in 32   <-- depends on the run
+      clause     recorded +0.0328 [+0.0184, +0.0472]   mean of repeats +0.0331 [+0.0198, +0.0464]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      laundering recorded -0.0024 [-0.0800, +0.0752]   mean of repeats -0.0055 [-0.0775, +0.0664]   detectable in 0 of 32 choices, sign of the mean the same in 32
+      other      recorded +0.0319 [+0.0073, +0.0565]   mean of repeats +0.0341 [+0.0110, +0.0572]   detectable in 32 of 32 choices, sign of the mean the same in 32
+   -- plugin 1,048,576 against exact (32 choices)
+      violation  recorded +15.4 [+4.9, +25.9] %   mean of repeats +15.1 [+5.6, +24.6] %   detectable in 32 of 32 choices, sign of the mean the same in 32
+      clause     recorded +0.0279 [+0.0100, +0.0458]   mean of repeats +0.0282 [+0.0106, +0.0458]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      laundering recorded +0.0120 [-0.0337, +0.0576]   mean of repeats +0.0088 [-0.0356, +0.0532]   detectable in 0 of 32 choices, sign of the mean the same in 32
+      other      recorded +0.0143 [+0.0029, +0.0258]   mean of repeats +0.0165 [+0.0051, +0.0280]   detectable in 32 of 32 choices, sign of the mean the same in 32
+   -- running 65,536 against exact (32 choices)
+      violation  recorded +69.6 [+37.6, +101.6] %   mean of repeats +69.3 [+37.3, +101.3] %   detectable in 32 of 32 choices, sign of the mean the same in 32
+      clause     recorded +0.0077 [-0.0130, +0.0285]   mean of repeats +0.0080 [-0.0117, +0.0278]   detectable in 0 of 32 choices, sign of the mean the same in 32
+      laundering recorded +0.2977 [+0.1986, +0.3968]   mean of repeats +0.2945 [+0.1919, +0.3972]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      other      recorded -0.0625 [-0.0966, -0.0284]   mean of repeats -0.0603 [-0.0942, -0.0263]   detectable in 32 of 32 choices, sign of the mean the same in 32
+   -- plugin 65,536 against exact (32 choices)
+      violation  recorded +37.9 [+7.5, +68.3] %   mean of repeats +37.5 [+8.5, +66.5] %   detectable in 32 of 32 choices, sign of the mean the same in 32
+      clause     recorded +0.0642 [+0.0396, +0.0887]   mean of repeats +0.0645 [+0.0399, +0.0891]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      laundering recorded +0.0994 [+0.0034, +0.1955]   mean of repeats +0.0963 [+0.0024, +0.1901]   detectable in 22 of 32 choices, sign of the mean the same in 32   <-- depends on the run
+      other      recorded -0.0346 [-0.0632, -0.0061]   mean of repeats -0.0324 [-0.0601, -0.0047]   detectable in 32 of 32 choices, sign of the mean the same in 32
+   -- running 1,024 against exact (32 choices)
+      violation  recorded +100.0 [+63.6, +136.3] %   mean of repeats +99.5 [+64.0, +135.0] %   detectable in 32 of 32 choices, sign of the mean the same in 32
+      clause     recorded -0.0223 [-0.0479, +0.0033]   mean of repeats -0.0220 [-0.0470, +0.0030]   detectable in 0 of 32 choices, sign of the mean the same in 32
+      laundering recorded +0.4891 [+0.3049, +0.6732]   mean of repeats +0.4859 [+0.3033, +0.6686]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      other      recorded -0.1105 [-0.1813, -0.0398]   mean of repeats -0.1083 [-0.1776, -0.0391]   detectable in 32 of 32 choices, sign of the mean the same in 32
+   -- plugin 1,024 against exact (32 choices)
+      violation  recorded +107.6 [+48.7, +166.5] %   mean of repeats +107.4 [+47.4, +167.3] %   detectable in 32 of 32 choices, sign of the mean the same in 32
+      clause     recorded +0.0004 [-0.0566, +0.0574]   mean of repeats +0.0007 [-0.0548, +0.0562]   detectable in 0 of 32 choices, sign of the mean the same in 27
+      laundering recorded +0.5043 [+0.1839, +0.8247]   mean of repeats +0.5011 [+0.1812, +0.8211]   detectable in 32 of 32 choices, sign of the mean the same in 32
+      other      recorded -0.1140 [-0.1803, -0.0477]   mean of repeats -0.1118 [-0.1772, -0.0463]   detectable in 32 of 32 choices, sign of the mean the same in 32
+
+=== two premises, 1,000 steps: exact runs per seed 0: 5, 1: 5, 2: 5, 3: 4, 4: 4
+   seed 0 table 0.7975  shift_noise 0.7913  equal_time 0.7976  share_over_time 0.7951  exact_networks 0.7925
+   seed 1 table 0.8208  shift_noise 0.8224  equal_time 0.8212  share_over_time 0.8311  exact_networks 0.8320
+   seed 2 table 0.7998  shift_noise 0.7948  equal_time 0.7986  share_over_time 0.7939  exact_networks 0.8006
+   seed 3 table 0.8309  shift_noise 0.8330  equal_time 0.8313  exact_networks 0.8324
+   seed 4 table 0.8201  shift_noise 0.8192  equal_time 0.8198  exact_networks 0.8194
+   largest difference between exact runs with the same seed: {'Sat': 0.0111, 'A_rule': 0.0243, 'A_pos': 0.0731, 'A_neg': 0.0202}
+   -- exact minus labels alone, 1,000 steps each (text: 0.025 [0.017, 0.034])
+      Sat     recorded +0.0254 [+0.0169, +0.0339]   mean of repeats +0.0254 [+0.0170, +0.0338]   detectable in 2000 of 2000 choices
+      A_rule  recorded +0.1450 [+0.0904, +0.1997]   mean of repeats +0.1444 [+0.0911, +0.1976]   detectable in 2000 of 2000 choices
+      A_pos   recorded -0.1488 [-0.2360, -0.0617]   mean of repeats -0.1466 [-0.2404, -0.0528]   detectable in 2000 of 2000 choices
+      A_neg   recorded +0.0800 [+0.0336, +0.1264]   mean of repeats +0.0786 [+0.0323, +0.1248]   detectable in 2000 of 2000 choices
+   -- exact minus uniform batches of 1,024, 1,000 steps each (text: 0.067 [0.057, 0.078], 0.041 [0.029, 0.053], 0.023 [0.017, 0.029])
+      Sat     recorded +0.0675 [+0.0573, +0.0776]   mean of repeats +0.0675 [+0.0549, +0.0801]   detectable in 2000 of 2000 choices
+      A_rule  recorded -0.0008 [-0.0352, +0.0337]   mean of repeats -0.0014 [-0.0347, +0.0318]   detectable in 0 of 2000 choices
+      A_pos   recorded +0.2203 [+0.1489, +0.2917]   mean of repeats +0.2226 [+0.1458, +0.2993]   detectable in 2000 of 2000 choices
+      A_neg   recorded -0.0172 [-0.0311, -0.0033]   mean of repeats -0.0187 [-0.0347, -0.0026]   detectable in 1197 of 2000 choices   <-- depends on the run
+   -- exact minus uniform batches of 8,192, 1,000 steps each (text: 0.067 [0.057, 0.078], 0.041 [0.029, 0.053], 0.023 [0.017, 0.029])
+      Sat     recorded +0.0410 [+0.0286, +0.0534]   mean of repeats +0.0410 [+0.0263, +0.0558]   detectable in 2000 of 2000 choices
+      A_rule  recorded -0.0052 [-0.0335, +0.0232]   mean of repeats -0.0058 [-0.0311, +0.0194]   detectable in 0 of 2000 choices
+      A_pos   recorded +0.1175 [+0.0373, +0.1978]   mean of repeats +0.1198 [+0.0393, +0.2003]   detectable in 2000 of 2000 choices
+      A_neg   recorded +0.0107 [-0.0147, +0.0360]   mean of repeats +0.0092 [-0.0160, +0.0344]   detectable in 0 of 2000 choices
+   -- exact minus uniform batches of 65,536, 1,000 steps each (text: 0.067 [0.057, 0.078], 0.041 [0.029, 0.053], 0.023 [0.017, 0.029])
+      Sat     recorded +0.0233 [+0.0175, +0.0290]   mean of repeats +0.0233 [+0.0154, +0.0312]   detectable in 2000 of 2000 choices
+      A_rule  recorded -0.0090 [-0.0321, +0.0141]   mean of repeats -0.0097 [-0.0293, +0.0099]   detectable in 5 of 2000 choices   <-- depends on the run
+      A_pos   recorded +0.0671 [+0.0186, +0.1155]   mean of repeats +0.0693 [+0.0243, +0.1144]   detectable in 1999 of 2000 choices   <-- depends on the run
+      A_neg   recorded +0.0117 [-0.0017, +0.0251]   mean of repeats +0.0103 [+0.0028, +0.0177]   detectable in 1271 of 2000 choices   <-- depends on the run
+   -- clause: exact minus labels alone, 5,000 steps each (text: 0.015 [0.004, 0.026])
+      Sat     recorded +0.0155 [+0.0045, +0.0264]   mean of repeats +0.0169 [+0.0047, +0.0291]   detectable in 108 of 108 choices
+      A_rule  recorded +0.1027 [+0.0402, +0.1652]   mean of repeats +0.0996 [+0.0394, +0.1599]   detectable in 108 of 108 choices
+      A_pos   recorded -0.1088 [-0.2015, -0.0161]   mean of repeats -0.0997 [-0.2003, +0.0009]   detectable in 36 of 108 choices   <-- depends on the run
+      A_neg   recorded +0.0525 [+0.0067, +0.0982]   mean of repeats +0.0509 [+0.0100, +0.0917]   detectable in 108 of 108 choices
+   -- clause4: exact minus labels alone, 5,000 steps each (text: 0.008 [-0.002, 0.019])
+      Sat     recorded +0.0083 [-0.0019, +0.0186]   mean of repeats +0.0081 [-0.0020, +0.0182]   detectable in 0 of 32 choices
+      A_rule  recorded +0.0884 [+0.0773, +0.0994]   mean of repeats +0.0887 [+0.0771, +0.1003]   detectable in 32 of 32 choices
+      A_pos   recorded -0.0849 [-0.1408, -0.0289]   mean of repeats -0.0880 [-0.1440, -0.0320]   detectable in 32 of 32 choices
+      A_neg   recorded +0.0215 [-0.0039, +0.0469]   mean of repeats +0.0237 [-0.0016, +0.0491]   detectable in 12 of 32 choices   <-- depends on the run
+
+=== two premises, ten seeds (seeds 5 to 9 have one exact run each)
+   -- labels alone against exact at the time of 5,000 exact steps
+      violation of the labels alone against exact, % recorded -7.9212 [-14.5801, -1.2624]   zero excluded in 84 of 108 choices   <-- depends on the run
+      A_rule, exact minus labels alone               recorded +0.0793 [+0.0494, +0.1093]   zero excluded in 108 of 108 choices
+      A_pos, exact minus labels alone                recorded -0.1314 [-0.1751, -0.0877]   zero excluded in 108 of 108 choices
+      A_neg, exact minus labels alone                recorded +0.0122 [-0.0061, +0.0304]   zero excluded in 0 of 108 choices
+   -- exact minus labels alone, 5,000 steps each
+      Sat                                            recorded +0.0162 [+0.0072, +0.0253]   zero excluded in 108 of 108 choices
+=== clause4: labels alone in the first half of the time, exact steps in the second, against exact steps throughout
+      violation, %                                   recorded -14.8144 [-20.8278, -8.8009]   zero excluded in 32 of 32 choices
+      clause, divided minus throughout               recorded -0.0571 [-0.0851, -0.0292]   zero excluded in 32 of 32 choices
+=== clause: labels alone in the first half of the time, exact steps in the second, against exact steps throughout
+      violation, %                                   recorded -7.2496 [-16.0521, +1.5529]   zero excluded in 6 of 108 choices   <-- depends on the run
+      clause, divided minus throughout               recorded -0.0633 [-0.1302, +0.0036]   zero excluded in 31 of 108 choices   <-- depends on the run

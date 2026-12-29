@@ -1,0 +1,1008 @@
+g3_structure.py Part A
+quick=False
+K=4 d=4 chi=4 q=2 m=2 steps=2000 lr=0.03 n_pos=4000 n_test=4000
+rules=['R1', 'R2', 'R3', 'R4', 'R4p', 'L0.25', 'L0.5', 'L0.75']
+betas=[0.0, 0.03] data_seeds=[0, 1] model_seeds=[0, 1]
+
+[1/64] train rule=R1 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.622544  train_acc=0.5000  Gmean=0.0624
+    step  500/2000  loss=0.111083  train_acc=1.0000  Gmean=0.4218
+    step 1000/2000  loss=0.109283  train_acc=1.0000  Gmean=0.4237
+    step 1500/2000  loss=0.108907  train_acc=1.0000  Gmean=0.4241
+    step 2000/2000  loss=0.108955  train_acc=1.0000  Gmean=0.4241
+R1     beta=0  dseed=0  mseed=0  acc=1.0000  Gpos=0.8248  Gneg=0.0236
+    cut 1:  S=1.133260  p1=0.562106  S_w=1.100082  p1_w=0.358896
+    cut 2:  S=0.450038  p1=0.882066  S_w=0.009127  p1_w=0.998971
+    cut 3:  S=1.059171  p1=0.470009  S_w=1.096793  p1_w=0.353846
+    E_agree=7.772e-16  train_s=18.61  froE=4.5863
+    saved ckpts\R1_b0_d0_m0.pt
+
+[2/64] train rule=R1 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.636684  train_acc=0.5000  Gmean=0.0509
+    step  500/2000  loss=0.110796  train_acc=1.0000  Gmean=0.4225
+    step 1000/2000  loss=0.109262  train_acc=1.0000  Gmean=0.4248
+    step 1500/2000  loss=0.109077  train_acc=1.0000  Gmean=0.4250
+    step 2000/2000  loss=0.108971  train_acc=1.0000  Gmean=0.4251
+R1     beta=0  dseed=0  mseed=1  acc=1.0000  Gpos=0.8249  Gneg=0.0238
+    cut 1:  S=1.204973  p1=0.551471  S_w=1.100267  p1_w=0.359142
+    cut 2:  S=0.495652  p1=0.875874  S_w=0.007318  p1_w=0.999203
+    cut 3:  S=1.123649  p1=0.464656  S_w=1.097272  p1_w=0.355097
+    E_agree=5.551e-16  train_s=17.92  froE=4.4822
+    saved ckpts\R1_b0_d0_m1.pt
+
+[3/64] train rule=R1 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.642937  train_acc=0.5000  Gmean=0.0502
+    step  500/2000  loss=0.226900  train_acc=0.9711  Gmean=0.3673
+    step 1000/2000  loss=0.103521  train_acc=1.0000  Gmean=0.4356
+    step 1500/2000  loss=0.103940  train_acc=1.0000  Gmean=0.4356
+    step 2000/2000  loss=0.103002  train_acc=1.0000  Gmean=0.4351
+R1     beta=0  dseed=1  mseed=0  acc=1.0000  Gpos=0.8440  Gneg=0.0285
+    cut 1:  S=0.913239  p1=0.657862  S_w=1.077328  p1_w=0.418091
+    cut 2:  S=0.002178  p1=0.999804  S_w=0.000644  p1_w=0.999944
+    cut 3:  S=1.043300  p1=0.499812  S_w=1.085382  p1_w=0.398377
+    E_agree=1.110e-15  train_s=17.89  froE=4.8649
+    saved ckpts\R1_b0_d1_m0.pt
+
+[4/64] train rule=R1 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.596217  train_acc=0.5000  Gmean=0.0583
+    step  500/2000  loss=0.104669  train_acc=1.0000  Gmean=0.4276
+    step 1000/2000  loss=0.101253  train_acc=1.0000  Gmean=0.4309
+    step 1500/2000  loss=0.101234  train_acc=1.0000  Gmean=0.4309
+    step 2000/2000  loss=0.101223  train_acc=1.0000  Gmean=0.4309
+R1     beta=0  dseed=1  mseed=1  acc=1.0000  Gpos=0.8416  Gneg=0.0223
+    cut 1:  S=0.874582  p1=0.665794  S_w=1.084931  p1_w=0.399601
+    cut 2:  S=0.002746  p1=0.999737  S_w=0.000686  p1_w=0.999940
+    cut 3:  S=1.044362  p1=0.499724  S_w=1.085309  p1_w=0.398645
+    E_agree=8.882e-16  train_s=17.84  froE=4.8955
+    saved ckpts\R1_b0_d1_m1.pt
+
+[5/64] train rule=R1 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.648731  train_acc=0.5000  Gmean=0.0602
+    step  500/2000  loss=0.161071  train_acc=1.0000  Gmean=0.4229
+    step 1000/2000  loss=0.160971  train_acc=1.0000  Gmean=0.4229
+    step 1500/2000  loss=0.160845  train_acc=1.0000  Gmean=0.4230
+    step 2000/2000  loss=0.160790  train_acc=1.0000  Gmean=0.4230
+R1     beta=0.03  dseed=0  mseed=0  acc=1.0000  Gpos=0.8224  Gneg=0.0231
+    cut 1:  S=0.869028  p1=0.666516  S_w=1.096822  p1_w=0.356573
+    cut 2:  S=0.001706  p1=0.999837  S_w=0.001606  p1_w=0.999844
+    cut 3:  S=1.039949  p1=0.500013  S_w=1.096519  p1_w=0.355154
+    E_agree=7.772e-16  train_s=25.85  froE=4.8980
+    saved ckpts\R1_b0.03_d0_m0.pt
+
+[6/64] train rule=R1 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.637595  train_acc=0.5000  Gmean=0.0579
+    step  500/2000  loss=0.168236  train_acc=1.0000  Gmean=0.4205
+    step 1000/2000  loss=0.168150  train_acc=1.0000  Gmean=0.4208
+    step 1500/2000  loss=0.163782  train_acc=1.0000  Gmean=0.4230
+    step 2000/2000  loss=0.160637  train_acc=1.0000  Gmean=0.4227
+R1     beta=0.03  dseed=0  mseed=1  acc=1.0000  Gpos=0.8221  Gneg=0.0235
+    cut 1:  S=0.869605  p1=0.666539  S_w=1.096383  p1_w=0.360138
+    cut 2:  S=0.002246  p1=0.999782  S_w=0.000680  p1_w=0.999943
+    cut 3:  S=1.039954  p1=0.499990  S_w=1.096732  p1_w=0.353611
+    E_agree=6.661e-16  train_s=25.73  froE=4.8983
+    saved ckpts\R1_b0.03_d0_m1.pt
+
+[7/64] train rule=R1 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.672636  train_acc=0.5000  Gmean=0.0621
+    step  500/2000  loss=0.158854  train_acc=1.0000  Gmean=0.4258
+    step 1000/2000  loss=0.151474  train_acc=1.0000  Gmean=0.4311
+    step 1500/2000  loss=0.151456  train_acc=1.0000  Gmean=0.4311
+    step 2000/2000  loss=0.151470  train_acc=1.0000  Gmean=0.4311
+R1     beta=0.03  dseed=1  mseed=0  acc=1.0000  Gpos=0.8417  Gneg=0.0225
+    cut 1:  S=0.868459  p1=0.666799  S_w=1.084789  p1_w=0.399920
+    cut 2:  S=0.000526  p1=0.999956  S_w=0.000205  p1_w=0.999984
+    cut 3:  S=1.039516  p1=0.500392  S_w=1.085091  p1_w=0.398931
+    E_agree=7.772e-16  train_s=25.80  froE=4.8989
+    saved ckpts\R1_b0.03_d1_m0.pt
+
+[8/64] train rule=R1 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.693104  train_acc=0.5000  Gmean=0.0574
+    step  500/2000  loss=0.160063  train_acc=1.0000  Gmean=0.4259
+    step 1000/2000  loss=0.159102  train_acc=1.0000  Gmean=0.4251
+    step 1500/2000  loss=0.159023  train_acc=1.0000  Gmean=0.4252
+    step 2000/2000  loss=0.153754  train_acc=1.0000  Gmean=0.4277
+R1     beta=0.03  dseed=1  mseed=1  acc=1.0000  Gpos=0.8374  Gneg=0.0205
+    cut 1:  S=0.867979  p1=0.666747  S_w=1.085802  p1_w=0.398032
+    cut 2:  S=0.002748  p1=0.999733  S_w=0.001457  p1_w=0.999862
+    cut 3:  S=1.041075  p1=0.498478  S_w=1.085274  p1_w=0.398021
+    E_agree=8.882e-16  train_s=26.65  froE=4.8911
+    saved ckpts\R1_b0.03_d1_m1.pt
+
+[9/64] train rule=R2 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.508148  train_acc=0.5000  Gmean=0.0703
+    step  500/2000  loss=0.097062  train_acc=1.0000  Gmean=0.4293
+    step 1000/2000  loss=0.223456  train_acc=0.9520  Gmean=0.3633
+    step 1500/2000  loss=0.091621  train_acc=1.0000  Gmean=0.4338
+    step 2000/2000  loss=0.092066  train_acc=1.0000  Gmean=0.4335
+R2     beta=0  dseed=0  mseed=0  acc=1.0000  Gpos=0.8493  Gneg=0.0175
+    cut 1:  S=1.370358  p1=0.534701  S_w=1.066274  p1_w=0.477234
+    cut 2:  S=1.545485  p1=0.342952  S_w=1.101503  p1_w=0.371102
+    cut 3:  S=1.280825  p1=0.424833  S_w=1.094808  p1_w=0.375527
+    E_agree=8.882e-16  train_s=18.42  froE=3.9881
+    saved ckpts\R2_b0_d0_m0.pt
+
+[10/64] train rule=R2 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.550460  train_acc=0.5000  Gmean=0.0543
+    step  500/2000  loss=0.099021  train_acc=0.9999  Gmean=0.4339
+    step 1000/2000  loss=0.089792  train_acc=1.0000  Gmean=0.4323
+    step 1500/2000  loss=0.086680  train_acc=1.0000  Gmean=0.4356
+    step 2000/2000  loss=0.086587  train_acc=1.0000  Gmean=0.4357
+R2     beta=0  dseed=0  mseed=1  acc=1.0000  Gpos=0.8567  Gneg=0.0148
+    cut 1:  S=1.320746  p1=0.432015  S_w=1.094208  p1_w=0.370154
+    cut 2:  S=1.325167  p1=0.411661  S_w=1.093914  p1_w=0.366144
+    cut 3:  S=1.203365  p1=0.439589  S_w=1.093010  p1_w=0.372997
+    E_agree=7.772e-16  train_s=18.28  froE=4.2353
+    saved ckpts\R2_b0_d0_m1.pt
+
+[11/64] train rule=R2 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.722840  train_acc=0.5000  Gmean=0.0478
+    step  500/2000  loss=0.085715  train_acc=1.0000  Gmean=0.4423
+    step 1000/2000  loss=0.185196  train_acc=0.9784  Gmean=0.3754
+    step 1500/2000  loss=0.103517  train_acc=1.0000  Gmean=0.4370
+    step 2000/2000  loss=0.082419  train_acc=1.0000  Gmean=0.4427
+R2     beta=0  dseed=1  mseed=0  acc=1.0000  Gpos=0.8667  Gneg=0.0171
+    cut 1:  S=0.912524  p1=0.680947  S_w=1.061868  p1_w=0.457332
+    cut 2:  S=1.038661  p1=0.505969  S_w=1.067344  p1_w=0.441446
+    cut 3:  S=1.030066  p1=0.518474  S_w=1.046846  p1_w=0.470382
+    E_agree=9.992e-16  train_s=17.94  froE=3.9664
+    saved ckpts\R2_b0_d1_m0.pt
+
+[12/64] train rule=R2 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.663586  train_acc=0.5000  Gmean=0.0532
+    step  500/2000  loss=0.085342  train_acc=1.0000  Gmean=0.4408
+    step 1000/2000  loss=0.082554  train_acc=1.0000  Gmean=0.4432
+    step 1500/2000  loss=0.082324  train_acc=1.0000  Gmean=0.4442
+    step 2000/2000  loss=0.082027  train_acc=1.0000  Gmean=0.4469
+R2     beta=0  dseed=1  mseed=1  acc=1.0000  Gpos=0.8718  Gneg=0.0200
+    cut 1:  S=1.107754  p1=0.493268  S_w=1.031605  p1_w=0.501066
+    cut 2:  S=1.102181  p1=0.420629  S_w=1.085701  p1_w=0.420501
+    cut 3:  S=1.076106  p1=0.434120  S_w=1.065825  p1_w=0.450011
+    E_agree=1.332e-15  train_s=17.86  froE=3.8923
+    saved ckpts\R2_b0_d1_m1.pt
+
+[13/64] train rule=R2 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.648402  train_acc=0.5000  Gmean=0.0608
+    step  500/2000  loss=0.158804  train_acc=0.9941  Gmean=0.4236
+    step 1000/2000  loss=0.180824  train_acc=0.9845  Gmean=0.4463
+    step 1500/2000  loss=0.160811  train_acc=0.9941  Gmean=0.4247
+    step 2000/2000  loss=0.156636  train_acc=0.9950  Gmean=0.4220
+R2     beta=0.03  dseed=0  mseed=0  acc=0.9952  Gpos=0.8241  Gneg=0.0193
+    cut 1:  S=0.674583  p1=0.785754  S_w=0.958785  p1_w=0.590445
+    cut 2:  S=0.756154  p1=0.742646  S_w=1.036137  p1_w=0.498769
+    cut 3:  S=0.748640  p1=0.742653  S_w=1.035863  p1_w=0.498991
+    E_agree=1.110e-15  train_s=25.84  froE=2.8450
+    saved ckpts\R2_b0.03_d0_m0.pt
+
+[14/64] train rule=R2 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.632797  train_acc=0.5000  Gmean=0.0569
+    step  500/2000  loss=0.120914  train_acc=1.0000  Gmean=0.4224
+    step 1000/2000  loss=0.120519  train_acc=1.0000  Gmean=0.4226
+    step 1500/2000  loss=0.120504  train_acc=1.0000  Gmean=0.4225
+    step 2000/2000  loss=0.120482  train_acc=1.0000  Gmean=0.4225
+R2     beta=0.03  dseed=0  mseed=1  acc=1.0000  Gpos=0.8352  Gneg=0.0110
+    cut 1:  S=0.445867  p1=0.881852  S_w=1.090677  p1_w=0.377206
+    cut 2:  S=0.445312  p1=0.881834  S_w=1.091215  p1_w=0.374859
+    cut 3:  S=0.445037  p1=0.881880  S_w=1.090186  p1_w=0.380252
+    E_agree=9.992e-16  train_s=25.92  froE=4.2592
+    saved ckpts\R2_b0.03_d0_m1.pt
+
+[15/64] train rule=R2 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.689312  train_acc=0.5000  Gmean=0.0607
+    step  500/2000  loss=0.106686  train_acc=1.0000  Gmean=0.4380
+    step 1000/2000  loss=0.106548  train_acc=1.0000  Gmean=0.4382
+    step 1500/2000  loss=0.106538  train_acc=1.0000  Gmean=0.4382
+    step 2000/2000  loss=0.106534  train_acc=1.0000  Gmean=0.4382
+R2     beta=0.03  dseed=1  mseed=0  acc=1.0000  Gpos=0.8596  Gneg=0.0151
+    cut 1:  S=0.435033  p1=0.886128  S_w=1.065839  p1_w=0.446456
+    cut 2:  S=0.433903  p1=0.886129  S_w=1.067543  p1_w=0.443640
+    cut 3:  S=0.426773  p1=0.888567  S_w=1.037135  p1_w=0.484539
+    E_agree=6.661e-16  train_s=25.89  froE=4.2487
+    saved ckpts\R2_b0.03_d1_m0.pt
+
+[16/64] train rule=R2 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.623723  train_acc=0.5000  Gmean=0.0602
+    step  500/2000  loss=0.162657  train_acc=0.9881  Gmean=0.4474
+    step 1000/2000  loss=0.156466  train_acc=0.9914  Gmean=0.4472
+    step 1500/2000  loss=0.157079  train_acc=0.9909  Gmean=0.4479
+    step 2000/2000  loss=0.157456  train_acc=0.9908  Gmean=0.4476
+R2     beta=0.03  dseed=1  mseed=1  acc=0.9879  Gpos=0.8520  Gneg=0.0410
+    cut 1:  S=0.497309  p1=0.859527  S_w=0.663877  p1_w=0.774455
+    cut 2:  S=0.878122  p1=0.614511  S_w=1.064763  p1_w=0.427227
+    cut 3:  S=0.783415  p1=0.706258  S_w=1.054645  p1_w=0.426516
+    E_agree=6.661e-16  train_s=25.79  froE=3.7911
+    saved ckpts\R2_b0.03_d1_m1.pt
+
+[17/64] train rule=R3 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.364372  train_acc=0.5000  Gmean=0.0778
+    step  500/2000  loss=0.096815  train_acc=1.0000  Gmean=0.4269
+    step 1000/2000  loss=0.096407  train_acc=1.0000  Gmean=0.4271
+    step 1500/2000  loss=0.096322  train_acc=1.0000  Gmean=0.4272
+    step 2000/2000  loss=0.098773  train_acc=1.0000  Gmean=0.4253
+R3     beta=0  dseed=0  mseed=0  acc=1.0000  Gpos=0.8345  Gneg=0.0150
+    cut 1:  S=0.008179  p1=0.999054  S_w=0.000595  p1_w=0.999948
+    cut 2:  S=1.142216  p1=0.610688  S_w=1.099395  p1_w=0.380593
+    cut 3:  S=1.017994  p1=0.528870  S_w=1.095710  p1_w=0.358710
+    E_agree=8.882e-16  train_s=17.86  froE=3.7949
+    saved ckpts\R3_b0_d0_m0.pt
+
+[18/64] train rule=R3 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.592867  train_acc=0.5000  Gmean=0.0526
+    step  500/2000  loss=0.101819  train_acc=0.9999  Gmean=0.4309
+    step 1000/2000  loss=0.096237  train_acc=1.0000  Gmean=0.4281
+    step 1500/2000  loss=0.097028  train_acc=1.0000  Gmean=0.4270
+    step 2000/2000  loss=0.093310  train_acc=1.0000  Gmean=0.4304
+R3     beta=0  dseed=0  mseed=1  acc=1.0000  Gpos=0.8445  Gneg=0.0146
+    cut 1:  S=0.011172  p1=0.998712  S_w=0.001011  p1_w=0.999904
+    cut 2:  S=1.347741  p1=0.457923  S_w=1.099674  p1_w=0.362554
+    cut 3:  S=1.215782  p1=0.470716  S_w=1.098197  p1_w=0.363984
+    E_agree=7.772e-16  train_s=17.86  froE=4.2847
+    saved ckpts\R3_b0_d0_m1.pt
+
+[19/64] train rule=R3 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.601393  train_acc=0.5000  Gmean=0.0517
+    step  500/2000  loss=0.082286  train_acc=1.0000  Gmean=0.4466
+    step 1000/2000  loss=0.079167  train_acc=0.9978  Gmean=0.4528
+    step 1500/2000  loss=0.079535  train_acc=1.0000  Gmean=0.4474
+    step 2000/2000  loss=0.072807  train_acc=1.0000  Gmean=0.4517
+R3     beta=0  dseed=1  mseed=0  acc=1.0000  Gpos=0.8832  Gneg=0.0184
+    cut 1:  S=0.008432  p1=0.999052  S_w=0.000622  p1_w=0.999947
+    cut 2:  S=1.009440  p1=0.624297  S_w=1.121192  p1_w=0.417492
+    cut 3:  S=0.990877  p1=0.629241  S_w=1.101287  p1_w=0.449485
+    E_agree=1.221e-15  train_s=17.91  froE=4.7030
+    saved ckpts\R3_b0_d1_m0.pt
+
+[20/64] train rule=R3 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.602916  train_acc=0.5000  Gmean=0.0574
+    step  500/2000  loss=0.073720  train_acc=1.0000  Gmean=0.4488
+    step 1000/2000  loss=0.070177  train_acc=1.0000  Gmean=0.4527
+    step 1500/2000  loss=0.070076  train_acc=1.0000  Gmean=0.4526
+    step 2000/2000  loss=0.070080  train_acc=1.0000  Gmean=0.4527
+R3     beta=0  dseed=1  mseed=1  acc=1.0000  Gpos=0.8866  Gneg=0.0177
+    cut 1:  S=0.002400  p1=0.999777  S_w=0.000436  p1_w=0.999965
+    cut 2:  S=0.889203  p1=0.666651  S_w=1.075559  p1_w=0.427976
+    cut 3:  S=0.860144  p1=0.672947  S_w=1.054685  p1_w=0.460042
+    E_agree=9.992e-16  train_s=17.86  froE=4.8926
+    saved ckpts\R3_b0_d1_m1.pt
+
+[21/64] train rule=R3 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.623134  train_acc=0.5000  Gmean=0.0656
+    step  500/2000  loss=0.146311  train_acc=0.9945  Gmean=0.4346
+    step 1000/2000  loss=0.133325  train_acc=0.9960  Gmean=0.4310
+    step 1500/2000  loss=0.135032  train_acc=0.9950  Gmean=0.4293
+    step 2000/2000  loss=0.134854  train_acc=0.9951  Gmean=0.4295
+R3     beta=0.03  dseed=0  mseed=0  acc=0.9935  Gpos=0.8341  Gneg=0.0261
+    cut 1:  S=0.001512  p1=0.999858  S_w=0.000490  p1_w=0.999958
+    cut 2:  S=0.609013  p1=0.813083  S_w=0.923060  p1_w=0.603694
+    cut 3:  S=0.781785  p1=0.722497  S_w=1.070768  p1_w=0.446830
+    E_agree=5.551e-16  train_s=26.20  froE=4.0536
+    saved ckpts\R3_b0.03_d0_m0.pt
+
+[22/64] train rule=R3 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.863412  train_acc=0.5000  Gmean=0.0462
+    step  500/2000  loss=0.150481  train_acc=0.9930  Gmean=0.4407
+    step 1000/2000  loss=0.137943  train_acc=0.9929  Gmean=0.4332
+    step 1500/2000  loss=0.136868  train_acc=0.9929  Gmean=0.4318
+    step 2000/2000  loss=0.135816  train_acc=0.9929  Gmean=0.4281
+R3     beta=0.03  dseed=0  mseed=1  acc=0.9940  Gpos=0.8324  Gneg=0.0237
+    cut 1:  S=0.055617  p1=0.990277  S_w=0.002378  p1_w=0.999758
+    cut 2:  S=0.536235  p1=0.844505  S_w=0.834355  p1_w=0.641782
+    cut 3:  S=0.772622  p1=0.728163  S_w=1.064962  p1_w=0.457457
+    E_agree=8.882e-16  train_s=26.07  froE=3.8033
+    saved ckpts\R3_b0.03_d0_m1.pt
+
+[23/64] train rule=R3 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.734594  train_acc=0.5000  Gmean=0.0589
+    step  500/2000  loss=0.116502  train_acc=0.9966  Gmean=0.4481
+    step 1000/2000  loss=0.117411  train_acc=0.9964  Gmean=0.4457
+    step 1500/2000  loss=0.115639  train_acc=0.9968  Gmean=0.4480
+    step 2000/2000  loss=0.114037  train_acc=0.9966  Gmean=0.4477
+R3     beta=0.03  dseed=1  mseed=0  acc=0.9956  Gpos=0.8703  Gneg=0.0270
+    cut 1:  S=0.047362  p1=0.991861  S_w=0.000539  p1_w=0.999952
+    cut 2:  S=0.555753  p1=0.838333  S_w=0.900348  p1_w=0.605381
+    cut 3:  S=0.778490  p1=0.721272  S_w=1.045441  p1_w=0.464373
+    E_agree=6.661e-16  train_s=25.83  froE=3.7887
+    saved ckpts\R3_b0.03_d1_m0.pt
+
+[24/64] train rule=R3 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.644719  train_acc=0.5000  Gmean=0.0592
+    step  500/2000  loss=0.123284  train_acc=1.0000  Gmean=0.4431
+    step 1000/2000  loss=0.119466  train_acc=0.9994  Gmean=0.4431
+    step 1500/2000  loss=0.118398  train_acc=0.9999  Gmean=0.4411
+    step 2000/2000  loss=0.118119  train_acc=1.0000  Gmean=0.4405
+R3     beta=0.03  dseed=1  mseed=1  acc=1.0000  Gpos=0.8599  Gneg=0.0197
+    cut 1:  S=0.163822  p1=0.961313  S_w=0.003021  p1_w=0.999667
+    cut 2:  S=0.636533  p1=0.813952  S_w=0.977256  p1_w=0.576080
+    cut 3:  S=0.738011  p1=0.752578  S_w=1.049363  p1_w=0.473986
+    E_agree=6.661e-16  train_s=25.94  froE=3.5476
+    saved ckpts\R3_b0.03_d1_m1.pt
+
+[25/64] train rule=R4 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.484546  train_acc=0.5000  Gmean=0.0681
+    step  500/2000  loss=0.347443  train_acc=0.8715  Gmean=0.4366
+    step 1000/2000  loss=0.303110  train_acc=0.9477  Gmean=0.3976
+    step 1500/2000  loss=0.304247  train_acc=0.9380  Gmean=0.3983
+    step 2000/2000  loss=0.302643  train_acc=0.9385  Gmean=0.3986
+R4     beta=0  dseed=0  mseed=0  acc=0.9353  Gpos=0.6586  Gneg=0.1398
+    cut 1:  S=1.226412  p1=0.550443  S_w=0.929797  p1_w=0.679410
+    cut 2:  S=2.132558  p1=0.277491  S_w=2.008100  p1_w=0.282009
+    cut 3:  S=0.648629  p1=0.662275  S_w=0.601111  p1_w=0.717396
+    E_agree=4.441e-16  train_s=17.93  froE=4.6935
+    saved ckpts\R4_b0_d0_m0.pt
+
+[26/64] train rule=R4 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.543813  train_acc=0.5000  Gmean=0.0568
+    step  500/2000  loss=0.347559  train_acc=0.8890  Gmean=0.4153
+    step 1000/2000  loss=0.341238  train_acc=0.9018  Gmean=0.4078
+    step 1500/2000  loss=0.378519  train_acc=0.8570  Gmean=0.3593
+    step 2000/2000  loss=0.311118  train_acc=0.9110  Gmean=0.3984
+R4     beta=0  dseed=0  mseed=1  acc=0.8898  Gpos=0.6335  Gneg=0.1431
+    cut 1:  S=0.922745  p1=0.696653  S_w=0.668864  p1_w=0.804411
+    cut 2:  S=2.057682  p1=0.282449  S_w=1.950991  p1_w=0.300358
+    cut 3:  S=0.630032  p1=0.714926  S_w=0.550323  p1_w=0.778822
+    E_agree=5.551e-16  train_s=17.88  froE=4.7018
+    saved ckpts\R4_b0_d0_m1.pt
+
+[27/64] train rule=R4 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.558929  train_acc=0.5000  Gmean=0.0546
+    step  500/2000  loss=0.310284  train_acc=0.8845  Gmean=0.3948
+    step 1000/2000  loss=0.294239  train_acc=0.9199  Gmean=0.4042
+    step 1500/2000  loss=0.294065  train_acc=0.9199  Gmean=0.4044
+    step 2000/2000  loss=0.297444  train_acc=0.9206  Gmean=0.3988
+R4     beta=0  dseed=1  mseed=0  acc=0.9147  Gpos=0.6717  Gneg=0.1401
+    cut 1:  S=1.501639  p1=0.430465  S_w=1.037324  p1_w=0.542648
+    cut 2:  S=2.074516  p1=0.288324  S_w=1.904267  p1_w=0.309643
+    cut 3:  S=0.692289  p1=0.563734  S_w=0.688805  p1_w=0.554908
+    E_agree=6.661e-16  train_s=18.05  froE=4.3196
+    saved ckpts\R4_b0_d1_m0.pt
+
+[28/64] train rule=R4 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.578531  train_acc=0.5000  Gmean=0.0589
+    step  500/2000  loss=0.310814  train_acc=0.9384  Gmean=0.4099
+    step 1000/2000  loss=0.306707  train_acc=0.9395  Gmean=0.4143
+    step 1500/2000  loss=0.348493  train_acc=0.9306  Gmean=0.3992
+    step 2000/2000  loss=0.307338  train_acc=0.9250  Gmean=0.4122
+R4     beta=0  dseed=1  mseed=1  acc=0.9265  Gpos=0.6690  Gneg=0.1515
+    cut 1:  S=1.188718  p1=0.480193  S_w=1.009571  p1_w=0.606737
+    cut 2:  S=2.189779  p1=0.225274  S_w=1.900699  p1_w=0.340441
+    cut 3:  S=0.732506  p1=0.580900  S_w=0.648329  p1_w=0.677090
+    E_agree=7.772e-16  train_s=18.14  froE=5.5633
+    saved ckpts\R4_b0_d1_m1.pt
+
+[29/64] train rule=R4 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.693201  train_acc=0.5000  Gmean=0.0571
+    step  500/2000  loss=0.526826  train_acc=0.7886  Gmean=0.3708
+    step 1000/2000  loss=0.383732  train_acc=0.9038  Gmean=0.4235
+    step 1500/2000  loss=0.384765  train_acc=0.9074  Gmean=0.4207
+    step 2000/2000  loss=0.406641  train_acc=0.8706  Gmean=0.4369
+R4     beta=0.03  dseed=0  mseed=0  acc=0.8724  Gpos=0.6817  Gneg=0.1906
+    cut 1:  S=0.367460  p1=0.884176  S_w=0.304141  p1_w=0.912126
+    cut 2:  S=1.715369  p1=0.300774  S_w=1.669999  p1_w=0.282410
+    cut 3:  S=0.340153  p1=0.905935  S_w=0.331084  p1_w=0.907999
+    E_agree=4.441e-16  train_s=25.92  froE=5.2193
+    saved ckpts\R4_b0.03_d0_m0.pt
+
+[30/64] train rule=R4 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.647934  train_acc=0.5000  Gmean=0.0554
+    step  500/2000  loss=0.410085  train_acc=0.8680  Gmean=0.4316
+    step 1000/2000  loss=0.448634  train_acc=0.7751  Gmean=0.3890
+    step 1500/2000  loss=0.381131  train_acc=0.9012  Gmean=0.4194
+    step 2000/2000  loss=0.380200  train_acc=0.9011  Gmean=0.4198
+R4     beta=0.03  dseed=0  mseed=1  acc=0.9069  Gpos=0.6776  Gneg=0.1601
+    cut 1:  S=0.532612  p1=0.864510  S_w=0.453342  p1_w=0.889914
+    cut 2:  S=1.836467  p1=0.294635  S_w=1.751243  p1_w=0.304537
+    cut 3:  S=0.482245  p1=0.871262  S_w=0.485782  p1_w=0.872661
+    E_agree=5.551e-16  train_s=25.92  froE=4.6810
+    saved ckpts\R4_b0.03_d0_m1.pt
+
+[31/64] train rule=R4 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.641734  train_acc=0.5000  Gmean=0.0606
+    step  500/2000  loss=0.404421  train_acc=0.8694  Gmean=0.4390
+    step 1000/2000  loss=0.391411  train_acc=0.8730  Gmean=0.4274
+    step 1500/2000  loss=0.374809  train_acc=0.9151  Gmean=0.4206
+    step 2000/2000  loss=0.382034  train_acc=0.9141  Gmean=0.4198
+R4     beta=0.03  dseed=1  mseed=0  acc=0.9133  Gpos=0.6769  Gneg=0.1614
+    cut 1:  S=0.461157  p1=0.840321  S_w=0.379751  p1_w=0.874830
+    cut 2:  S=1.887138  p1=0.319480  S_w=1.895833  p1_w=0.270578
+    cut 3:  S=0.528181  p1=0.854156  S_w=0.493338  p1_w=0.867876
+    E_agree=6.661e-16  train_s=25.93  froE=4.6184
+    saved ckpts\R4_b0.03_d1_m0.pt
+
+[32/64] train rule=R4 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.584727  train_acc=0.5000  Gmean=0.0631
+    step  500/2000  loss=0.373082  train_acc=0.8822  Gmean=0.4192
+    step 1000/2000  loss=0.370980  train_acc=0.9009  Gmean=0.4183
+    step 1500/2000  loss=0.369173  train_acc=0.9139  Gmean=0.4202
+    step 2000/2000  loss=0.365648  train_acc=0.9234  Gmean=0.4234
+R4     beta=0.03  dseed=1  mseed=1  acc=0.9216  Gpos=0.6815  Gneg=0.1691
+    cut 1:  S=0.455155  p1=0.855898  S_w=0.519705  p1_w=0.819952
+    cut 2:  S=1.320998  p1=0.604766  S_w=1.458879  p1_w=0.537039
+    cut 3:  S=0.737056  p1=0.750434  S_w=0.696192  p1_w=0.759809
+    E_agree=6.661e-16  train_s=25.90  froE=4.5187
+    saved ckpts\R4_b0.03_d1_m1.pt
+
+[33/64] train rule=R4p beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.627130  train_acc=0.5000  Gmean=0.0622
+    step  500/2000  loss=0.111666  train_acc=1.0000  Gmean=0.4223
+    step 1000/2000  loss=0.109942  train_acc=1.0000  Gmean=0.4245
+    step 1500/2000  loss=0.109637  train_acc=1.0000  Gmean=0.4248
+    step 2000/2000  loss=0.109145  train_acc=1.0000  Gmean=0.4253
+R4p    beta=0  dseed=0  mseed=0  acc=1.0000  Gpos=0.8261  Gneg=0.0238
+    cut 1:  S=1.108831  p1=0.594039  S_w=1.099837  p1_w=0.358902
+    cut 2:  S=0.433384  p1=0.887102  S_w=0.007502  p1_w=0.999163
+    cut 3:  S=1.058010  p1=0.471729  S_w=1.096763  p1_w=0.353979
+    E_agree=7.772e-16  train_s=17.85  froE=4.5900
+    saved ckpts\R4p_b0_d0_m0.pt
+
+[34/64] train rule=R4p beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.639591  train_acc=0.5000  Gmean=0.0496
+    step  500/2000  loss=0.110349  train_acc=1.0000  Gmean=0.4241
+    step 1000/2000  loss=0.109311  train_acc=1.0000  Gmean=0.4256
+    step 1500/2000  loss=0.109458  train_acc=1.0000  Gmean=0.4253
+    step 2000/2000  loss=0.109813  train_acc=1.0000  Gmean=0.4254
+R4p    beta=0  dseed=0  mseed=1  acc=1.0000  Gpos=0.8246  Gneg=0.0238
+    cut 1:  S=1.143463  p1=0.544926  S_w=1.100953  p1_w=0.360540
+    cut 2:  S=0.443786  p1=0.882675  S_w=0.009963  p1_w=0.998863
+    cut 3:  S=1.056611  p1=0.475584  S_w=1.096931  p1_w=0.354874
+    E_agree=5.551e-16  train_s=17.84  froE=4.5753
+    saved ckpts\R4p_b0_d0_m1.pt
+
+[35/64] train rule=R4p beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.646182  train_acc=0.5000  Gmean=0.0499
+    step  500/2000  loss=0.099330  train_acc=1.0000  Gmean=0.4325
+    step 1000/2000  loss=0.099242  train_acc=1.0000  Gmean=0.4325
+    step 1500/2000  loss=0.099238  train_acc=1.0000  Gmean=0.4325
+    step 2000/2000  loss=0.099520  train_acc=1.0000  Gmean=0.4322
+R4p    beta=0  dseed=1  mseed=0  acc=1.0000  Gpos=0.8429  Gneg=0.0231
+    cut 1:  S=0.889140  p1=0.654746  S_w=1.084195  p1_w=0.401454
+    cut 2:  S=0.000880  p1=0.999929  S_w=0.000152  p1_w=0.999989
+    cut 3:  S=1.040092  p1=0.500070  S_w=1.085266  p1_w=0.398319
+    E_agree=9.992e-16  train_s=17.92  froE=4.8137
+    saved ckpts\R4p_b0_d1_m0.pt
+
+[36/64] train rule=R4p beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.597791  train_acc=0.5000  Gmean=0.0577
+    step  500/2000  loss=0.102273  train_acc=1.0000  Gmean=0.4300
+    step 1000/2000  loss=0.099272  train_acc=1.0000  Gmean=0.4324
+    step 1500/2000  loss=0.099244  train_acc=1.0000  Gmean=0.4325
+    step 2000/2000  loss=0.099226  train_acc=1.0000  Gmean=0.4325
+R4p    beta=0  dseed=1  mseed=1  acc=1.0000  Gpos=0.8434  Gneg=0.0232
+    cut 1:  S=0.878094  p1=0.665611  S_w=1.084466  p1_w=0.402033
+    cut 2:  S=0.005494  p1=0.999427  S_w=0.000769  p1_w=0.999931
+    cut 3:  S=1.044407  p1=0.499386  S_w=1.085284  p1_w=0.398357
+    E_agree=1.554e-15  train_s=17.82  froE=4.8937
+    saved ckpts\R4p_b0_d1_m1.pt
+
+[37/64] train rule=R4p beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.643386  train_acc=0.5000  Gmean=0.0601
+    step  500/2000  loss=0.160717  train_acc=1.0000  Gmean=0.4231
+    step 1000/2000  loss=0.160575  train_acc=1.0000  Gmean=0.4230
+    step 1500/2000  loss=0.160544  train_acc=1.0000  Gmean=0.4230
+    step 2000/2000  loss=0.160531  train_acc=1.0000  Gmean=0.4230
+R4p    beta=0.03  dseed=0  mseed=0  acc=1.0000  Gpos=0.8220  Gneg=0.0227
+    cut 1:  S=0.833563  p1=0.691096  S_w=1.096556  p1_w=0.356303
+    cut 2:  S=0.021132  p1=0.996886  S_w=0.000854  p1_w=0.999920
+    cut 3:  S=1.051909  p1=0.481568  S_w=1.096557  p1_w=0.353107
+    E_agree=5.551e-16  train_s=25.96  froE=4.8103
+    saved ckpts\R4p_b0.03_d0_m0.pt
+
+[38/64] train rule=R4p beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.638405  train_acc=0.5000  Gmean=0.0579
+    step  500/2000  loss=0.167514  train_acc=1.0000  Gmean=0.4196
+    step 1000/2000  loss=0.161864  train_acc=1.0000  Gmean=0.4232
+    step 1500/2000  loss=0.161849  train_acc=1.0000  Gmean=0.4233
+    step 2000/2000  loss=0.161804  train_acc=1.0000  Gmean=0.4233
+R4p    beta=0.03  dseed=0  mseed=1  acc=1.0000  Gpos=0.8226  Gneg=0.0228
+    cut 1:  S=0.869285  p1=0.666525  S_w=1.096987  p1_w=0.360167
+    cut 2:  S=0.001314  p1=0.999873  S_w=0.001417  p1_w=0.999861
+    cut 3:  S=1.039959  p1=0.500001  S_w=1.096419  p1_w=0.355108
+    E_agree=7.772e-16  train_s=25.83  froE=4.8982
+    saved ckpts\R4p_b0.03_d0_m1.pt
+
+[39/64] train rule=R4p beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.666360  train_acc=0.5000  Gmean=0.0623
+    step  500/2000  loss=0.156624  train_acc=1.0000  Gmean=0.4284
+    step 1000/2000  loss=0.156456  train_acc=1.0000  Gmean=0.4286
+    step 1500/2000  loss=0.151307  train_acc=1.0000  Gmean=0.4301
+    step 2000/2000  loss=0.151253  train_acc=1.0000  Gmean=0.4301
+R4p    beta=0.03  dseed=1  mseed=0  acc=1.0000  Gpos=0.8395  Gneg=0.0227
+    cut 1:  S=0.818746  p1=0.701133  S_w=1.083726  p1_w=0.402635
+    cut 2:  S=0.036471  p1=0.994065  S_w=0.000635  p1_w=0.999942
+    cut 3:  S=1.056263  p1=0.474354  S_w=1.085143  p1_w=0.398530
+    E_agree=6.661e-16  train_s=25.90  froE=4.7779
+    saved ckpts\R4p_b0.03_d1_m0.pt
+
+[40/64] train rule=R4p beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5000
+    step    1/2000  loss=1.693557  train_acc=0.5000  Gmean=0.0572
+    step  500/2000  loss=0.166898  train_acc=1.0000  Gmean=0.4346
+    step 1000/2000  loss=0.166927  train_acc=1.0000  Gmean=0.4350
+    step 1500/2000  loss=0.166558  train_acc=1.0000  Gmean=0.4348
+    step 2000/2000  loss=0.166533  train_acc=1.0000  Gmean=0.4349
+R4p    beta=0.03  dseed=1  mseed=1  acc=1.0000  Gpos=0.8372  Gneg=0.0351
+    cut 1:  S=0.901457  p1=0.649522  S_w=1.026275  p1_w=0.496490
+    cut 2:  S=0.040154  p1=0.993907  S_w=0.002133  p1_w=0.999793
+    cut 3:  S=1.097440  p1=0.356352  S_w=1.085409  p1_w=0.397306
+    E_agree=9.992e-16  train_s=25.87  froE=3.7727
+    saved ckpts\R4p_b0.03_d1_m1.pt
+
+[41/64] train rule=L0.25 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.4163
+    step    1/2000  loss=1.351974  train_acc=0.5000  Gmean=0.0624
+    step  500/2000  loss=0.234026  train_acc=1.0000  Gmean=0.3910
+    step 1000/2000  loss=0.233086  train_acc=1.0000  Gmean=0.3912
+    step 1500/2000  loss=0.233948  train_acc=1.0000  Gmean=0.3908
+    step 2000/2000  loss=0.232094  train_acc=1.0000  Gmean=0.3924
+L0.25  beta=0  dseed=0  mseed=0  mae=0.052690
+    cut 1:  S=1.289049  p1=0.474262  S_w=1.138173  p1_w=0.345803
+    cut 2:  S=0.494981  p1=0.880286  S_w=0.065888  p1_w=0.990145
+    cut 3:  S=1.088169  p1=0.457671  S_w=1.102616  p1_w=0.354994
+    E_agree=6.661e-16  train_s=18.08  froE=3.9966
+    saved ckpts\L0.25_b0_d0_m0.pt
+
+[42/64] train rule=L0.25 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.4163
+    step    1/2000  loss=1.363620  train_acc=0.5000  Gmean=0.0509
+    step  500/2000  loss=0.233278  train_acc=1.0000  Gmean=0.3901
+    step 1000/2000  loss=0.233783  train_acc=1.0000  Gmean=0.3917
+    step 1500/2000  loss=0.232608  train_acc=1.0000  Gmean=0.3918
+    step 2000/2000  loss=0.232814  train_acc=1.0000  Gmean=0.3927
+L0.25  beta=0  dseed=0  mseed=1  mae=0.053265
+    cut 1:  S=1.262810  p1=0.514261  S_w=1.126441  p1_w=0.356316
+    cut 2:  S=0.532205  p1=0.879029  S_w=0.062556  p1_w=0.990992
+    cut 3:  S=1.067669  p1=0.466233  S_w=1.100472  p1_w=0.349510
+    E_agree=7.772e-16  train_s=17.82  froE=3.9901
+    saved ckpts\L0.25_b0_d0_m1.pt
+
+[43/64] train rule=L0.25 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.4168
+    step    1/2000  loss=1.383442  train_acc=0.5000  Gmean=0.0502
+    step  500/2000  loss=0.229949  train_acc=1.0000  Gmean=0.3939
+    step 1000/2000  loss=0.229677  train_acc=1.0000  Gmean=0.3937
+    step 1500/2000  loss=0.229648  train_acc=1.0000  Gmean=0.3937
+    step 2000/2000  loss=0.229635  train_acc=1.0000  Gmean=0.3937
+L0.25  beta=0  dseed=1  mseed=0  mae=0.049001
+    cut 1:  S=1.203287  p1=0.616423  S_w=1.100393  p1_w=0.396318
+    cut 2:  S=0.333789  p1=0.935612  S_w=0.045973  p1_w=0.993170
+    cut 3:  S=1.019250  p1=0.529166  S_w=1.087818  p1_w=0.395041
+    E_agree=1.221e-15  train_s=17.77  froE=4.6924
+    saved ckpts\L0.25_b0_d1_m0.pt
+
+[44/64] train rule=L0.25 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.4168
+    step    1/2000  loss=1.347398  train_acc=0.5000  Gmean=0.0583
+    step  500/2000  loss=0.230862  train_acc=1.0000  Gmean=0.3932
+    step 1000/2000  loss=0.229917  train_acc=1.0000  Gmean=0.3935
+    step 1500/2000  loss=0.229802  train_acc=1.0000  Gmean=0.3933
+    step 2000/2000  loss=0.229694  train_acc=1.0000  Gmean=0.3934
+L0.25  beta=0  dseed=1  mseed=1  mae=0.049154
+    cut 1:  S=1.019931  p1=0.655173  S_w=1.090506  p1_w=0.400172
+    cut 2:  S=0.346210  p1=0.921302  S_w=0.036658  p1_w=0.994505
+    cut 3:  S=1.081147  p1=0.479462  S_w=1.089245  p1_w=0.391851
+    E_agree=1.554e-15  train_s=18.30  froE=4.2562
+    saved ckpts\L0.25_b0_d1_m1.pt
+
+[45/64] train rule=L0.25 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.4163
+    step    1/2000  loss=1.409159  train_acc=0.5000  Gmean=0.0602
+    step  500/2000  loss=0.288013  train_acc=1.0000  Gmean=0.3918
+    step 1000/2000  loss=0.282254  train_acc=1.0000  Gmean=0.3877
+    step 1500/2000  loss=0.281915  train_acc=1.0000  Gmean=0.3873
+    step 2000/2000  loss=0.281802  train_acc=1.0000  Gmean=0.3871
+L0.25  beta=0.03  dseed=0  mseed=0  mae=0.054969
+    cut 1:  S=0.851481  p1=0.679558  S_w=1.098363  p1_w=0.353605
+    cut 2:  S=0.040370  p1=0.994275  S_w=0.034050  p1_w=0.995132
+    cut 3:  S=1.007304  p1=0.541576  S_w=1.097280  p1_w=0.351435
+    E_agree=5.551e-16  train_s=25.69  froE=4.4986
+    saved ckpts\L0.25_b0.03_d0_m0.pt
+
+[46/64] train rule=L0.25 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.4163
+    step    1/2000  loss=1.398304  train_acc=0.5000  Gmean=0.0579
+    step  500/2000  loss=0.282618  train_acc=1.0000  Gmean=0.3887
+    step 1000/2000  loss=0.287159  train_acc=1.0000  Gmean=0.3907
+    step 1500/2000  loss=0.284344  train_acc=1.0000  Gmean=0.3885
+    step 2000/2000  loss=0.285497  train_acc=1.0000  Gmean=0.3892
+L0.25  beta=0.03  dseed=0  mseed=1  mae=0.056111
+    cut 1:  S=0.933386  p1=0.654865  S_w=1.101522  p1_w=0.363775
+    cut 2:  S=0.040703  p1=0.994507  S_w=0.035115  p1_w=0.994971
+    cut 3:  S=1.027402  p1=0.516297  S_w=1.097271  p1_w=0.353732
+    E_agree=7.772e-16  train_s=25.85  froE=4.4992
+    saved ckpts\L0.25_b0.03_d0_m1.pt
+
+[47/64] train rule=L0.25 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.4168
+    step    1/2000  loss=1.433116  train_acc=0.5000  Gmean=0.0621
+    step  500/2000  loss=0.284012  train_acc=1.0000  Gmean=0.3901
+    step 1000/2000  loss=0.283966  train_acc=1.0000  Gmean=0.3904
+    step 1500/2000  loss=0.283791  train_acc=1.0000  Gmean=0.3895
+    step 2000/2000  loss=0.283699  train_acc=1.0000  Gmean=0.3897
+L0.25  beta=0.03  dseed=1  mseed=0  mae=0.050730
+    cut 1:  S=0.830974  p1=0.694231  S_w=1.089106  p1_w=0.393754
+    cut 2:  S=0.021098  p1=0.997242  S_w=0.036961  p1_w=0.994284
+    cut 3:  S=1.098479  p1=0.343271  S_w=1.087260  p1_w=0.395298
+    E_agree=8.882e-16  train_s=26.61  froE=4.0437
+    saved ckpts\L0.25_b0.03_d1_m0.pt
+
+[48/64] train rule=L0.25 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.4168
+    step    1/2000  loss=1.442654  train_acc=0.5000  Gmean=0.0574
+    step  500/2000  loss=0.327719  train_acc=0.9924  Gmean=0.3839
+    step 1000/2000  loss=0.323113  train_acc=0.9901  Gmean=0.3872
+    step 1500/2000  loss=0.305447  train_acc=0.9948  Gmean=0.3973
+    step 2000/2000  loss=0.306336  train_acc=0.9944  Gmean=0.3964
+L0.25  beta=0.03  dseed=1  mseed=1  mae=0.068460
+    cut 1:  S=0.900802  p1=0.668981  S_w=1.012401  p1_w=0.529843
+    cut 2:  S=0.090545  p1=0.985347  S_w=0.074057  p1_w=0.987834
+    cut 3:  S=1.093184  p1=0.364628  S_w=1.095516  p1_w=0.359069
+    E_agree=8.882e-16  train_s=26.64  froE=3.6594
+    saved ckpts\L0.25_b0.03_d1_m1.pt
+
+[49/64] train rule=L0.5 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.3326
+    step    1/2000  loss=1.081404  train_acc=0.5000  Gmean=0.0624
+    step  500/2000  loss=0.273555  train_acc=0.8057  Gmean=0.3085
+    step 1000/2000  loss=0.272129  train_acc=0.8023  Gmean=0.3095
+    step 1500/2000  loss=0.271593  train_acc=0.8011  Gmean=0.3100
+    step 2000/2000  loss=0.272413  train_acc=0.8113  Gmean=0.3104
+L0.5   beta=0  dseed=0  mseed=0  mae=0.049013
+    cut 1:  S=1.702116  p1=0.407332  S_w=1.220714  p1_w=0.359696
+    cut 2:  S=1.017531  p1=0.714521  S_w=0.353194  p1_w=0.917576
+    cut 3:  S=1.060176  p1=0.496769  S_w=1.099847  p1_w=0.351802
+    E_agree=7.772e-16  train_s=18.34  froE=3.6407
+    saved ckpts\L0.5_b0_d0_m0.pt
+
+[50/64] train rule=L0.5 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.3326
+    step    1/2000  loss=1.090556  train_acc=0.5000  Gmean=0.0509
+    step  500/2000  loss=0.275458  train_acc=0.8307  Gmean=0.3095
+    step 1000/2000  loss=0.272255  train_acc=0.8103  Gmean=0.3101
+    step 1500/2000  loss=0.272467  train_acc=0.8054  Gmean=0.3098
+    step 2000/2000  loss=0.272180  train_acc=0.8050  Gmean=0.3105
+L0.5   beta=0  dseed=0  mseed=1  mae=0.046633
+    cut 1:  S=1.616626  p1=0.426606  S_w=1.452683  p1_w=0.325071
+    cut 2:  S=1.015146  p1=0.710653  S_w=0.475514  p1_w=0.876765
+    cut 3:  S=1.063136  p1=0.507028  S_w=1.098165  p1_w=0.365906
+    E_agree=8.882e-16  train_s=18.23  froE=3.7791
+    saved ckpts\L0.5_b0_d0_m1.pt
+
+[51/64] train rule=L0.5 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.3336
+    step    1/2000  loss=1.123947  train_acc=0.5000  Gmean=0.0502
+    step  500/2000  loss=0.269294  train_acc=0.7994  Gmean=0.3111
+    step 1000/2000  loss=0.268885  train_acc=0.7934  Gmean=0.3116
+    step 1500/2000  loss=0.268837  train_acc=0.7935  Gmean=0.3117
+    step 2000/2000  loss=0.268939  train_acc=0.7910  Gmean=0.3114
+L0.5   beta=0  dseed=1  mseed=0  mae=0.042250
+    cut 1:  S=1.565761  p1=0.544829  S_w=1.140163  p1_w=0.413332
+    cut 2:  S=1.008783  p1=0.748436  S_w=0.320479  p1_w=0.923611
+    cut 3:  S=0.986574  p1=0.574546  S_w=1.077836  p1_w=0.416826
+    E_agree=6.661e-16  train_s=18.19  froE=4.6008
+    saved ckpts\L0.5_b0_d1_m0.pt
+
+[52/64] train rule=L0.5 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.3336
+    step    1/2000  loss=1.098580  train_acc=0.5000  Gmean=0.0583
+    step  500/2000  loss=0.271977  train_acc=0.8093  Gmean=0.3108
+    step 1000/2000  loss=0.269699  train_acc=0.8020  Gmean=0.3113
+    step 1500/2000  loss=0.269390  train_acc=0.7959  Gmean=0.3112
+    step 2000/2000  loss=0.270551  train_acc=0.7960  Gmean=0.3099
+L0.5   beta=0  dseed=1  mseed=1  mae=0.043692
+    cut 1:  S=1.454607  p1=0.526965  S_w=1.117710  p1_w=0.415819
+    cut 2:  S=0.881659  p1=0.791508  S_w=0.330480  p1_w=0.924084
+    cut 3:  S=1.014835  p1=0.541885  S_w=1.078581  p1_w=0.416536
+    E_agree=5.551e-16  train_s=17.83  froE=3.8204
+    saved ckpts\L0.5_b0_d1_m1.pt
+
+[53/64] train rule=L0.5 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.3326
+    step    1/2000  loss=1.169587  train_acc=0.5000  Gmean=0.0602
+    step  500/2000  loss=0.330640  train_acc=0.8039  Gmean=0.3136
+    step 1000/2000  loss=0.329824  train_acc=0.7564  Gmean=0.3133
+    step 1500/2000  loss=0.338755  train_acc=0.7817  Gmean=0.3205
+    step 2000/2000  loss=0.327086  train_acc=0.7751  Gmean=0.3184
+L0.5   beta=0.03  dseed=0  mseed=0  mae=0.060978
+    cut 1:  S=0.661528  p1=0.801839  S_w=0.905864  p1_w=0.604139
+    cut 2:  S=0.364351  p1=0.914850  S_w=0.381329  p1_w=0.904557
+    cut 3:  S=0.922241  p1=0.640430  S_w=1.088249  p1_w=0.404089
+    E_agree=4.441e-16  train_s=25.79  froE=3.7385
+    saved ckpts\L0.5_b0.03_d0_m0.pt
+
+[54/64] train rule=L0.5 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.3326
+    step    1/2000  loss=1.159013  train_acc=0.5000  Gmean=0.0579
+    step  500/2000  loss=0.348480  train_acc=0.8998  Gmean=0.3191
+    step 1000/2000  loss=0.339091  train_acc=0.8741  Gmean=0.3140
+    step 1500/2000  loss=0.333538  train_acc=0.8044  Gmean=0.3079
+    step 2000/2000  loss=0.333083  train_acc=0.8097  Gmean=0.3078
+L0.5   beta=0.03  dseed=0  mseed=1  mae=0.127677
+    cut 1:  S=1.077492  p1=0.589386  S_w=1.186969  p1_w=0.366968
+    cut 2:  S=0.314358  p1=0.930171  S_w=0.327063  p1_w=0.918894
+    cut 3:  S=0.999942  p1=0.539246  S_w=1.093808  p1_w=0.376957
+    E_agree=6.661e-16  train_s=25.94  froE=3.1124
+    saved ckpts\L0.5_b0.03_d0_m1.pt
+
+[55/64] train rule=L0.5 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.3336
+    step    1/2000  loss=1.193597  train_acc=0.5000  Gmean=0.0621
+    step  500/2000  loss=0.317957  train_acc=0.7560  Gmean=0.3079
+    step 1000/2000  loss=0.317499  train_acc=0.7559  Gmean=0.3077
+    step 1500/2000  loss=0.317482  train_acc=0.7539  Gmean=0.3076
+    step 2000/2000  loss=0.317427  train_acc=0.7539  Gmean=0.3076
+L0.5   beta=0.03  dseed=1  mseed=0  mae=0.047714
+    cut 1:  S=0.748817  p1=0.741910  S_w=1.082621  p1_w=0.412378
+    cut 2:  S=0.278947  p1=0.935084  S_w=0.314677  p1_w=0.924132
+    cut 3:  S=0.962646  p1=0.591307  S_w=1.078930  p1_w=0.410297
+    E_agree=6.661e-16  train_s=26.04  froE=4.1906
+    saved ckpts\L0.5_b0.03_d1_m0.pt
+
+[56/64] train rule=L0.5 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.3336
+    step    1/2000  loss=1.192205  train_acc=0.5000  Gmean=0.0574
+    step  500/2000  loss=0.329385  train_acc=0.7941  Gmean=0.3150
+    step 1000/2000  loss=0.319905  train_acc=0.7869  Gmean=0.3103
+    step 1500/2000  loss=0.319414  train_acc=0.7843  Gmean=0.3098
+    step 2000/2000  loss=0.318978  train_acc=0.7825  Gmean=0.3092
+L0.5   beta=0.03  dseed=1  mseed=1  mae=0.049075
+    cut 1:  S=0.838582  p1=0.699881  S_w=1.073323  p1_w=0.434571
+    cut 2:  S=0.181199  p1=0.964814  S_w=0.292864  p1_w=0.930700
+    cut 3:  S=0.958742  p1=0.601052  S_w=1.084511  p1_w=0.408025
+    E_agree=5.551e-16  train_s=25.83  froE=3.9517
+    saved ckpts\L0.5_b0.03_d1_m1.pt
+
+[57/64] train rule=L0.75 beta=0 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5098
+    step    1/2000  loss=1.540211  train_acc=0.5000  Gmean=0.0703
+    step  500/2000  loss=0.120204  train_acc=1.0000  Gmean=0.4371
+    step 1000/2000  loss=0.120644  train_acc=1.0000  Gmean=0.4354
+    step 1500/2000  loss=0.119766  train_acc=1.0000  Gmean=0.4377
+    step 2000/2000  loss=0.121348  train_acc=1.0000  Gmean=0.4384
+L0.75  beta=0  dseed=0  mseed=0  mae=0.093004
+    cut 1:  S=1.873127  p1=0.384327  S_w=1.213697  p1_w=0.508596
+    cut 2:  S=1.804162  p1=0.362460  S_w=1.067206  p1_w=0.561492
+    cut 3:  S=1.300195  p1=0.418469  S_w=1.096117  p1_w=0.380475
+    E_agree=1.221e-15  train_s=17.88  froE=3.9806
+    saved ckpts\L0.75_b0_d0_m0.pt
+
+[58/64] train rule=L0.75 beta=0 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5098
+    step    1/2000  loss=1.582339  train_acc=0.5000  Gmean=0.0543
+    step  500/2000  loss=0.118453  train_acc=1.0000  Gmean=0.4361
+    step 1000/2000  loss=0.116930  train_acc=1.0000  Gmean=0.4380
+    step 1500/2000  loss=0.114483  train_acc=1.0000  Gmean=0.4389
+    step 2000/2000  loss=0.114369  train_acc=1.0000  Gmean=0.4389
+L0.75  beta=0  dseed=0  mseed=1  mae=0.087144
+    cut 1:  S=1.713586  p1=0.381525  S_w=1.243045  p1_w=0.367128
+    cut 2:  S=1.641368  p1=0.427244  S_w=1.062542  p1_w=0.561328
+    cut 3:  S=1.209567  p1=0.407526  S_w=1.094523  p1_w=0.371111
+    E_agree=7.772e-16  train_s=17.82  froE=4.0136
+    saved ckpts\L0.75_b0_d0_m1.pt
+
+[59/64] train rule=L0.75 beta=0 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5093
+    step    1/2000  loss=1.752219  train_acc=0.5000  Gmean=0.0478
+    step  500/2000  loss=0.109464  train_acc=1.0000  Gmean=0.4479
+    step 1000/2000  loss=0.107323  train_acc=1.0000  Gmean=0.4502
+    step 1500/2000  loss=0.106101  train_acc=1.0000  Gmean=0.4502
+    step 2000/2000  loss=0.104813  train_acc=1.0000  Gmean=0.4509
+L0.75  beta=0  dseed=1  mseed=0  mae=0.079559
+    cut 1:  S=1.392366  p1=0.583093  S_w=1.240376  p1_w=0.422963
+    cut 2:  S=1.304322  p1=0.603788  S_w=1.076717  p1_w=0.570731
+    cut 3:  S=0.911045  p1=0.647461  S_w=1.041125  p1_w=0.480227
+    E_agree=7.772e-16  train_s=18.01  froE=4.6384
+    saved ckpts\L0.75_b0_d1_m0.pt
+
+[60/64] train rule=L0.75 beta=0 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5093
+    step    1/2000  loss=1.691362  train_acc=0.5000  Gmean=0.0532
+    step  500/2000  loss=0.117837  train_acc=0.9946  Gmean=0.4417
+    step 1000/2000  loss=0.109053  train_acc=1.0000  Gmean=0.4468
+    step 1500/2000  loss=0.104444  train_acc=1.0000  Gmean=0.4518
+    step 2000/2000  loss=0.104312  train_acc=1.0000  Gmean=0.4518
+L0.75  beta=0  dseed=1  mseed=1  mae=0.078515
+    cut 1:  S=1.381259  p1=0.587337  S_w=1.143185  p1_w=0.435699
+    cut 2:  S=1.248107  p1=0.617558  S_w=1.010558  p1_w=0.596869
+    cut 3:  S=0.889835  p1=0.653514  S_w=1.041217  p1_w=0.476740
+    E_agree=4.441e-16  train_s=17.77  froE=4.6974
+    saved ckpts\L0.75_b0_d1_m1.pt
+
+[61/64] train rule=L0.75 beta=0.03 data_seed=0 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5098
+    step    1/2000  loss=1.676139  train_acc=0.5000  Gmean=0.0608
+    step  500/2000  loss=0.186072  train_acc=0.9895  Gmean=0.4314
+    step 1000/2000  loss=0.165037  train_acc=1.0000  Gmean=0.4267
+    step 1500/2000  loss=0.164804  train_acc=1.0000  Gmean=0.4265
+    step 2000/2000  loss=0.164784  train_acc=1.0000  Gmean=0.4265
+L0.75  beta=0.03  dseed=0  mseed=0  mae=0.095351
+    cut 1:  S=0.687647  p1=0.779604  S_w=1.101487  p1_w=0.366864
+    cut 2:  S=0.525600  p1=0.851829  S_w=0.878873  p1_w=0.657590
+    cut 3:  S=0.720812  p1=0.758202  S_w=1.091341  p1_w=0.372122
+    E_agree=5.551e-16  train_s=26.17  froE=3.3111
+    saved ckpts\L0.75_b0.03_d0_m0.pt
+
+[62/64] train rule=L0.75 beta=0.03 data_seed=0 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5098
+    step    1/2000  loss=1.660219  train_acc=0.5000  Gmean=0.0569
+    step  500/2000  loss=0.152425  train_acc=1.0000  Gmean=0.4269
+    step 1000/2000  loss=0.152098  train_acc=1.0000  Gmean=0.4271
+    step 1500/2000  loss=0.152219  train_acc=1.0000  Gmean=0.4271
+    step 2000/2000  loss=0.152060  train_acc=1.0000  Gmean=0.4274
+L0.75  beta=0.03  dseed=0  mseed=1  mae=0.095031
+    cut 1:  S=0.538585  p1=0.867463  S_w=1.099593  p1_w=0.394021
+    cut 2:  S=0.493823  p1=0.873886  S_w=1.018436  p1_w=0.525138
+    cut 3:  S=0.489679  p1=0.865835  S_w=1.092223  p1_w=0.372130
+    E_agree=7.772e-16  train_s=25.90  froE=4.2419
+    saved ckpts\L0.75_b0.03_d0_m1.pt
+
+[63/64] train rule=L0.75 beta=0.03 data_seed=1 model_seed=0
+  train N=8000  n_target>=0.5=4000  ymean=0.5093
+    step    1/2000  loss=1.716116  train_acc=0.5000  Gmean=0.0607
+    step  500/2000  loss=0.156654  train_acc=0.9922  Gmean=0.4449
+    step 1000/2000  loss=0.153799  train_acc=0.9988  Gmean=0.4426
+    step 1500/2000  loss=0.153338  train_acc=0.9996  Gmean=0.4415
+    step 2000/2000  loss=0.151727  train_acc=0.9991  Gmean=0.4428
+L0.75  beta=0.03  dseed=1  mseed=0  mae=0.086139
+    cut 1:  S=0.687279  p1=0.777650  S_w=1.089335  p1_w=0.406631
+    cut 2:  S=0.524564  p1=0.850150  S_w=0.859941  p1_w=0.664668
+    cut 3:  S=0.687045  p1=0.776534  S_w=0.994634  p1_w=0.525472
+    E_agree=7.772e-16  train_s=25.74  froE=3.2950
+    saved ckpts\L0.75_b0.03_d1_m0.pt
+
+[64/64] train rule=L0.75 beta=0.03 data_seed=1 model_seed=1
+  train N=8000  n_target>=0.5=4000  ymean=0.5093
+    step    1/2000  loss=1.651822  train_acc=0.5000  Gmean=0.0602
+    step  500/2000  loss=0.212472  train_acc=0.9919  Gmean=0.4410
+    step 1000/2000  loss=0.164607  train_acc=1.0000  Gmean=0.4385
+    step 1500/2000  loss=0.151448  train_acc=1.0000  Gmean=0.4411
+    step 2000/2000  loss=0.152044  train_acc=1.0000  Gmean=0.4395
+L0.75  beta=0.03  dseed=1  mseed=1  mae=0.086221
+    cut 1:  S=0.730081  p1=0.749539  S_w=1.069916  p1_w=0.438133
+    cut 2:  S=0.470864  p1=0.872785  S_w=0.831408  p1_w=0.680549
+    cut 3:  S=0.667152  p1=0.786051  S_w=1.038020  p1_w=0.489531
+    E_agree=5.551e-16  train_s=25.85  froE=3.6442
+    saved ckpts\L0.75_b0.03_d1_m1.pt
+
+========== DETECTOR AUC (-S_k vs separable cut) ==========
+beta=0  unweighted      AUC=1.000000  n=60 pos=12 neg=48  meanS_sep=0.155362  meanS_non=1.154153
+beta=0  data-weighted   AUC=1.000000  n=60 pos=12 neg=48  meanS_sep=0.003235  meanS_non=1.104330
+beta=0.03  unweighted      AUC=1.000000  n=60 pos=12 neg=48  meanS_sep=0.031218  meanS_non=0.798891
+beta=0.03  data-weighted   AUC=1.000000  n=60 pos=12 neg=48  meanS_sep=0.001285  meanS_non=0.999083
+
+========== mean S_2 vs lam (R1=0, R2=1) ==========
+beta0_unw:
+  lam=0.0   meanS2=0.237654  std=0.235744  n=4
+  lam=0.25  meanS2=0.426796  std=0.087899  n=4
+  lam=0.5   meanS2=0.980780  std=0.057317  n=4
+  lam=0.75  meanS2=1.499490  std=0.231430  n=4
+  lam=1.0   meanS2=1.252874  std=0.199651  n=4
+beta0_w:
+  lam=0.0   meanS2=0.004444  std=0.003832  n=4
+  lam=0.25  meanS2=0.052769  std=0.011976  n=4
+  lam=0.5   meanS2=0.369917  std=0.062109  n=4
+  lam=0.75  meanS2=1.054256  std=0.025741  n=4
+  lam=1.0   meanS2=1.087115  std=0.012709  n=4
+beta003_unw:
+  lam=0.0   meanS2=0.001806  std=0.000826  n=4
+  lam=0.25  meanS2=0.048179  std=0.025715  n=4
+  lam=0.5   meanS2=0.284714  std=0.067025  n=4
+  lam=0.75  meanS2=0.503713  std=0.022862  n=4
+  lam=1.0   meanS2=0.628373  std=0.193670  n=4
+beta003_w:
+  lam=0.0   meanS2=0.000987  std=0.000572  n=4
+  lam=0.25  meanS2=0.045046  std=0.016782  n=4
+  lam=0.5   meanS2=0.328983  std=0.032608  n=4
+  lam=0.75  meanS2=0.897164  std=0.072026  n=4
+  lam=1.0   meanS2=1.064914  std=0.019537  n=4
+
+========== mean S_k by rule/cut (hard rules) ==========
+beta0_unw:
+  R1_cut1       meanS=1.031514  std=0.140585
+  R1_cut2       meanS=0.237654  std=0.235744
+  R1_cut3       meanS=1.067620  std=0.032951
+  R2_cut1       meanS=1.177845  std=0.182202
+  R2_cut2       meanS=1.252874  std=0.199651
+  R2_cut3       meanS=1.147590  std=0.099730
+  R3_cut1       meanS=0.007546  std=0.003194
+  R3_cut2       meanS=1.097150  std=0.170119
+  R3_cut3       meanS=1.021199  std=0.127211
+  R4_cut1       meanS=1.209879  std=0.205116
+  R4_cut2       meanS=2.113634  std=0.052002
+  R4_cut3       meanS=0.675864  std=0.039750
+  R4p_cut1      meanS=1.004882  std=0.121944
+  R4p_cut2      meanS=0.220886  std=0.217736
+  R4p_cut3      meanS=1.049780  std=0.007700
+beta0_w:
+  R1_cut1       meanS=1.090652  std=0.009895
+  R1_cut2       meanS=0.004444  std=0.003832
+  R1_cut3       meanS=1.091189  std=0.005846
+  R2_cut1       meanS=1.063489  std=0.022196
+  R2_cut2       meanS=1.087115  std=0.012709
+  R2_cut3       meanS=1.075122  std=0.019959
+  R3_cut1       meanS=0.000666  std=0.000211
+  R3_cut2       meanS=1.098955  std=0.016144
+  R3_cut3       meanS=1.087470  std=0.019031
+  R4_cut1       meanS=0.911389  std=0.145479
+  R4_cut2       meanS=1.941014  std=0.043519
+  R4_cut3       meanS=0.622142  std=0.051793
+  R4p_cut1      meanS=1.092363  std=0.008043
+  R4p_cut2      meanS=0.004596  std=0.004232
+  R4p_cut3      meanS=1.091061  std=0.005786
+beta0.03_unw:
+  R1_cut1       meanS=0.868768  std=0.000610
+  R1_cut2       meanS=0.001806  std=0.000826
+  R1_cut3       meanS=1.040124  std=0.000577
+  R2_cut1       meanS=0.513198  std=0.096100
+  R2_cut2       meanS=0.628373  std=0.193670
+  R2_cut3       meanS=0.600966  std=0.165644
+  R3_cut1       meanS=0.067078  std=0.059537
+  R3_cut2       meanS=0.584384  std=0.040200
+  R3_cut3       meanS=0.767727  std=0.017467
+  R4_cut1       meanS=0.454096  std=0.058570
+  R4_cut2       meanS=1.689993  std=0.221992
+  R4_cut3       meanS=0.521909  std=0.142246
+  R4p_cut1      meanS=0.855763  std=0.032148
+  R4p_cut2      meanS=0.024768  std=0.015305
+  R4p_cut3      meanS=1.061393  std=0.021651
+beta0.03_w:
+  R1_cut1       meanS=1.090949  std=0.005667
+  R1_cut2       meanS=0.000987  std=0.000572
+  R1_cut3       meanS=1.090904  std=0.005722
+  R2_cut1       meanS=0.944795  std=0.169590
+  R2_cut2       meanS=1.064914  std=0.019537
+  R2_cut3       meanS=1.054457  std=0.021923
+  R3_cut1       meanS=0.001607  std=0.001116
+  R3_cut2       meanS=0.908755  std=0.051242
+  R3_cut3       meanS=1.057634  std=0.010527
+  R4_cut1       meanS=0.414235  std=0.080565
+  R4_cut2       meanS=1.693988  std=0.158012
+  R4_cut3       meanS=0.501599  std=0.129673
+  R4p_cut1      meanS=1.075886  std=0.029134
+  R4p_cut2      meanS=0.001260  std=0.000579
+  R4p_cut3      meanS=1.090882  std=0.005607
+
+========== R4 vs separable-cut means ==========
+beta=0 unweighted: smallest_sep=0.007546  sep={'R1_cut2': 0.23765357276880053, 'R3_cut1': 0.007545837985268214, 'R4p_cut2': 0.22088615754446522}  R4={'cut1': 1.2098787819675647, 'cut2': 2.1136336258079473, 'cut3': 0.675864021202456}  R4_all_above=True  R4p_cut2=0.220886
+beta=0 data-weighted: smallest_sep=0.000666  sep={'R1_cut2': 0.004443805975084728, 'R3_cut1': 0.0006660853504887191, 'R4p_cut2': 0.004596400538071846}  R4={'cut1': 0.9113888245082922, 'cut2': 1.9410141293835799, 'cut3': 0.622142223127185}  R4_all_above=True  R4p_cut2=0.004596
+beta=0.03 unweighted: smallest_sep=0.001806  sep={'R1_cut2': 0.0018064411316874407, 'R3_cut1': 0.06707828180466238, 'R4p_cut2': 0.02476777743772398}  R4={'cut1': 0.4540960495020791, 'cut2': 1.6899930467924102, 'cut3': 0.5219087494750946}  R4_all_above=True  R4p_cut2=0.024768
+beta=0.03 data-weighted: smallest_sep=0.000987  sep={'R1_cut2': 0.0009868541791058282, 'R3_cut1': 0.0016071550063018276, 'R4p_cut2': 0.0012598439511080925}  R4={'cut1': 0.41423467682185044, 'cut2': 1.6939884643857632, 'cut3': 0.5015990833687878}  R4_all_above=True  R4p_cut2=0.001260
+
+TOTAL_SECONDS=1420.81
+wrote structure results json

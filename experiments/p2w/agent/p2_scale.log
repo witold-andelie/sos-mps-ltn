@@ -1,0 +1,44 @@
+p2_scale.py starting (quick=False, device=cuda, gpu=NVIDIA GeForce RTX 4060 Laptop GPU, total_vram=8.59GB, cap=7.00GB)
+Loaded AML edges: E_target=5078345 (E_full=5078345), D=1440.0, K=3, d=8
+--- Running chi=2, mode=no_grad, E=5078345 ---
+  [p=1 baseline] chi=2 mode=no_grad E=5078345: time=7.2481s peak_mem=1313.9MB N_w=48137379 Z=1512935.000000 forall1=0.031430
+  [p=2 OK] chi=2 mode=no_grad E=5078345 chunk=250000: time=19.9815s (p2_only=12.7517s, ratio_p2_only=1.76x) ratio_to_p1=2.76x peak_mem=1473.9MB | N_w=48137379 Z=1512935.000000 Z2=95847.257812 forall1=0.031430 forall2=0.030912
+--- Running chi=2, mode=grad, E=5078345 ---
+  [p=1 baseline] chi=2 mode=grad E=5078345: time=12.9863s peak_mem=1689.2MB N_w=48137379 Z=1512935.000000 forall1=0.031430
+  [p=2 OK] chi=2 mode=grad E=5078345 chunk=250000: time=43.0663s ratio_to_p1=3.32x peak_mem=2521.1MB | N_w=48137379 Z=1512935.000000 Z2=95847.257812 forall1=0.031430 forall2=0.030912
+--- Running chi=4, mode=no_grad, E=5078345 ---
+  [p=1 baseline] chi=4 mode=no_grad E=5078345: time=26.0797s peak_mem=2538.8MB N_w=48137379 Z=1506025.000000 forall1=0.031286
+  [p=2 OOM] chi=4 mode=no_grad E=5078345 chunk_size=250000 (peak allocated before OOM: 5905.0MB)
+  [p=2 OOM] chi=4 mode=no_grad E=5078345 chunk_size=100000 (peak allocated before OOM: 5736.7MB)
+  [p=2 OOM] chi=4 mode=no_grad E=5078345 chunk_size=50000 (peak allocated before OOM: 5680.3MB)
+  -> Full graph (E=5078345) OOM for chi=4, with_grad=False; falling back to subsets [500000, 1000000, 2000000]
+--- Running chi=4, mode=no_grad, E=500000 ---
+  [p=1 baseline] chi=4 mode=no_grad E=500000: time=1.2402s peak_mem=386.3MB N_w=105963 Z=3317.670410 forall1=0.031310
+  [p=2 OK] chi=4 mode=no_grad E=500000 chunk=250000: time=10.3834s (p2_only=9.1427s, ratio_p2_only=7.37x) ratio_to_p1=8.37x peak_mem=2137.8MB | N_w=105963 Z=3317.670410 Z2=144.532455 forall1=0.031310 forall2=0.031112
+--- Running chi=4, mode=no_grad, E=1000000 ---
+  [p=1 baseline] chi=4 mode=no_grad E=1000000: time=2.4780s peak_mem=765.1MB N_w=1264581 Z=39610.101562 forall1=0.031323
+  [p=2 OK] chi=4 mode=no_grad E=1000000 chunk=250000: time=20.7516s (p2_only=18.2725s, ratio_p2_only=7.37x) ratio_to_p1=8.37x peak_mem=3201.0MB | N_w=1264581 Z=39610.101562 Z2=1728.011841 forall1=0.031323 forall2=0.031124
+--- Running chi=4, mode=no_grad, E=2000000 ---
+  [p=1 baseline] chi=4 mode=no_grad E=2000000: time=10.4936s peak_mem=1014.7MB N_w=22745546 Z=712927.375000 forall1=0.031344
+  [p=2 OK] chi=4 mode=no_grad E=2000000 chunk=250000: time=89.6846s (p2_only=79.3944s, ratio_p2_only=7.57x) ratio_to_p1=8.55x peak_mem=5336.6MB | N_w=22745546 Z=712927.375000 Z2=31128.175781 forall1=0.031344 forall2=0.031144
+  -> Fallback summary for chi=4, with_grad=False: max_subset_reached=2000000
+--- Running chi=4, mode=grad, E=5078345 ---
+  [p=1 baseline] chi=4 mode=grad E=5078345: time=41.5347s peak_mem=3635.3MB N_w=48137379 Z=1506025.000000 forall1=0.031286
+  [p=2 OOM] chi=4 mode=grad E=5078345 chunk_size=250000 (peak allocated before OOM: 6717.1MB)
+  [p=2 OOM] chi=4 mode=grad E=5078345 chunk_size=100000 (peak allocated before OOM: 6817.4MB)
+  [p=2 OOM] chi=4 mode=grad E=5078345 chunk_size=50000 (peak allocated before OOM: 6697.9MB)
+  -> Full graph (E=5078345) OOM for chi=4, with_grad=True; falling back to subsets [500000, 1000000, 2000000]
+--- Running chi=4, mode=grad, E=500000 ---
+  [p=1 baseline] chi=4 mode=grad E=500000: time=2.0556s peak_mem=495.1MB N_w=105963 Z=3317.670410 forall1=0.031310
+  [p=2 OK] chi=4 mode=grad E=500000 chunk=250000: time=20.8144s ratio_to_p1=10.13x peak_mem=4058.6MB | N_w=105963 Z=3317.670410 Z2=144.532455 forall1=0.031310 forall2=0.031112
+--- Running chi=4, mode=grad, E=1000000 ---
+  [p=1 baseline] chi=4 mode=grad E=1000000: time=4.1180s peak_mem=984.1MB N_w=1264581 Z=39610.101562 forall1=0.031323
+  [p=2 OK] chi=4 mode=grad E=1000000 chunk=250000: time=41.7218s ratio_to_p1=10.13x peak_mem=5732.1MB | N_w=1264581 Z=39610.101562 Z2=1728.011841 forall1=0.031323 forall2=0.031124
+--- Running chi=4, mode=grad, E=2000000 ---
+  [p=1 baseline] chi=4 mode=grad E=2000000: time=16.6262s peak_mem=1447.7MB N_w=22745546 Z=712927.375000 forall1=0.031344
+  [p=2 OOM] chi=4 mode=grad E=2000000 chunk_size=250000 (peak allocated before OOM: 5937.6MB)
+  [p=2 OOM] chi=4 mode=grad E=2000000 chunk_size=100000 (peak allocated before OOM: 5459.0MB)
+  [p=2 OOM] chi=4 mode=grad E=2000000 chunk_size=50000 (peak allocated before OOM: 5298.3MB)
+  -> Fallback summary for chi=4, with_grad=True: max_subset_reached=1000000
+--------------------------------------------------------------------------------
+torch.cuda.max_memory_allocated(): 5732089344

@@ -1,0 +1,161 @@
+{
+  "jobs": [
+    {
+      "spec": {
+        "dataset": "JF17K-4",
+        "model": "forms",
+        "d": 32,
+        "chi": 8,
+        "m": 4,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 50
+      },
+      "test_mrr": 0.33514705387438976,
+      "valid_mrr": 0.3217852376679152,
+      "n_params": 226160,
+      "train_seconds": 769.9620767000015,
+      "ckpt": "ckpt\\final_forms_JF17K-4_d32_chi8_m4_lr0.003_l1_t0.05_s0.pt",
+      "out_json": "results\\final_forms_JF17K-4_d32_chi8_m4_lr0.003_l1_t0.05_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-3",
+        "model": "forms",
+        "d": 32,
+        "chi": 8,
+        "m": 4,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 40
+      },
+      "test_mrr": 0.29938916033036805,
+      "valid_mrr": 0.2993697712835518,
+      "n_params": 383520,
+      "train_seconds": 1228.791799300001,
+      "ckpt": "ckpt\\final_forms_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0.pt",
+      "out_json": "results\\final_forms_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "WikiPeople-3",
+        "model": "forms",
+        "d": 32,
+        "chi": 8,
+        "m": 4,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 40
+      },
+      "test_mrr": 0.12551657177743225,
+      "valid_mrr": 0.1260781624822279,
+      "n_params": 406240,
+      "train_seconds": 466.94971830000577,
+      "ckpt": "ckpt\\final_forms_WikiPeople-3_d32_chi8_m4_lr0.003_l1_t0.05_s0.pt",
+      "out_json": "results\\final_forms_WikiPeople-3_d32_chi8_m4_lr0.003_l1_t0.05_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "WikiPeople-4",
+        "model": "forms",
+        "d": 32,
+        "chi": 8,
+        "m": 4,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 40
+      },
+      "test_mrr": 0.1055955978453978,
+      "valid_mrr": 0.10813646364027706,
+      "n_params": 322336,
+      "train_seconds": 245.85399529999995,
+      "ckpt": "ckpt\\final_forms_WikiPeople-4_d32_chi8_m4_lr0.003_l1_t0.05_s0.pt",
+      "out_json": "results\\final_forms_WikiPeople-4_d32_chi8_m4_lr0.003_l1_t0.05_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-4",
+        "model": "ncp",
+        "d": 64,
+        "lr": 0.003,
+        "loss": "l2",
+        "tau": 0.1,
+        "epochs": 25
+      },
+      "test_mrr": 0.778909953323311,
+      "valid_mrr": 0.7709548745969002,
+      "n_params": 1674688,
+      "train_seconds": 6.675475700001698,
+      "ckpt": "ckpt\\final_ncp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.1_s0.pt",
+      "out_json": "results\\final_ncp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.1_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-3",
+        "model": "ncp",
+        "d": 64,
+        "lr": 0.003,
+        "loss": "l2",
+        "tau": 0.1,
+        "epochs": 25
+      },
+      "test_mrr": 0.6772532810069138,
+      "valid_mrr": 0.6725642976554096,
+      "n_params": 2222528,
+      "train_seconds": 96.91621509999823,
+      "ckpt": "ckpt\\final_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s0.pt",
+      "out_json": "results\\final_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "WikiPeople-3",
+        "model": "ncp",
+        "d": 64,
+        "lr": 0.003,
+        "loss": "l2",
+        "tau": 0.1,
+        "epochs": 25
+      },
+      "test_mrr": 0.2867881925059878,
+      "valid_mrr": 0.2770967360997342,
+      "n_params": 2360064,
+      "train_seconds": 13.392671000001428,
+      "ckpt": "ckpt\\final_ncp_WikiPeople-3_d64_chi8_m1_lr0.003_l2_t0.1_s0.pt",
+      "out_json": "results\\final_ncp_WikiPeople-3_d64_chi8_m1_lr0.003_l2_t0.1_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "WikiPeople-4",
+        "model": "ncp",
+        "d": 64,
+        "lr": 0.003,
+        "loss": "l2",
+        "tau": 0.1,
+        "epochs": 25
+      },
+      "test_mrr": 0.09327724261229413,
+      "valid_mrr": 0.09341200977687303,
+      "n_params": 2442368,
+      "train_seconds": 8.562503500004823,
+      "ckpt": "ckpt\\final_ncp_WikiPeople-4_d64_chi8_m1_lr0.003_l2_t0.1_s0.pt",
+      "out_json": "results\\final_ncp_WikiPeople-4_d64_chi8_m1_lr0.003_l2_t0.1_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-4",
+        "model": "formn",
+        "d": 32,
+        "chi": 8,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 30
+      },
+      "test_mrr": 0.0007723934865788267,
+      "valid_mrr": 0.0006424522357590653,
+      "n_params": 217848,
+      "train_seconds": 192.28096679999726,
+      "ckpt": "ckpt\\final_formn_JF17K-4_d32_chi8_m1_lr0.003_l1_t0.05_s0.pt",
+      "out_json": "results\\final_formn_JF17K-4_d32_chi8_m1_lr0.003_l1_t0.05_s0.json"
+    }
+  ]
+}

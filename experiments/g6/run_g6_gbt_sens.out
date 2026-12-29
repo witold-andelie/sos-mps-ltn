@@ -1,0 +1,59 @@
+=== B2 ===
+  B2 gbt seed=0: logloss: it=7 F1=0.1721 PR-AUC=0.0637; prauc: it=1 F1=0.2108 PR-AUC=0.0954; full: it=300 F1=0.1406 PR-AUC=0.0553 (50.1s)
+  B2 gbt seed=1: logloss: it=14 F1=0.1714 PR-AUC=0.0773; prauc: it=1 F1=0.2061 PR-AUC=0.0998; full: it=300 F1=0.1403 PR-AUC=0.0543 (47.4s)
+  B2 gbt seed=2: logloss: it=12 F1=0.1651 PR-AUC=0.0701; prauc: it=1 F1=0.2135 PR-AUC=0.0990; full: it=300 F1=0.1334 PR-AUC=0.0543 (49.4s)
+=== predicate seed 0: feature extraction ===
+  pred seed 0: features for train [0:3,047,007] in 24.92s
+  pred seed 0: features for val [3,047,007:4,062,676] in 32.63s
+  pred seed 0: features for test [4,062,676:5,078,345] in 43.37s
+=== B3 ===
+  B3 gbt seed=0: logloss: it=8 F1=0.1793 PR-AUC=0.0839; prauc: it=1 F1=0.2027 PR-AUC=0.0927; full: it=300 F1=0.1431 PR-AUC=0.0574 (47.5s)
+  B3 gbt seed=1: logloss: it=16 F1=0.1504 PR-AUC=0.0724; prauc: it=1 F1=0.1852 PR-AUC=0.0873; full: it=300 F1=0.1398 PR-AUC=0.0560 (47.3s)
+  B3 gbt seed=2: logloss: it=18 F1=0.1653 PR-AUC=0.0806; prauc: it=1 F1=0.2002 PR-AUC=0.0954; full: it=300 F1=0.1476 PR-AUC=0.0578 (47.7s)
+  B5[s0] gbt seed=0: logloss: it=2 F1=0.1346 PR-AUC=0.0653; prauc: it=1 F1=0.2153 PR-AUC=0.1281; full: it=300 F1=0.1980 PR-AUC=0.0826 (59.2s)
+  B5[s0] gbt seed=1: logloss: it=3 F1=0.2022 PR-AUC=0.0829; prauc: it=1 F1=0.2206 PR-AUC=0.1279; full: it=300 F1=0.2087 PR-AUC=0.0947 (59.2s)
+  B5[s0] gbt seed=2: logloss: it=18 F1=0.1907 PR-AUC=0.1263; prauc: it=1 F1=0.1901 PR-AUC=0.1257; full: it=300 F1=0.1915 PR-AUC=0.0985 (62.0s)
+  B6[s0] gbt seed=0: logloss: it=2 F1=0.1217 PR-AUC=0.0471; prauc: it=1 F1=0.2270 PR-AUC=0.1239; full: it=300 F1=0.1992 PR-AUC=0.0822 (59.0s)
+  B6[s0] gbt seed=1: logloss: it=16 F1=0.2051 PR-AUC=0.1167; prauc: it=1 F1=0.2079 PR-AUC=0.1265; full: it=300 F1=0.1976 PR-AUC=0.0908 (63.1s)
+  B6[s0] gbt seed=2: logloss: it=15 F1=0.1994 PR-AUC=0.1030; prauc: it=1 F1=0.2274 PR-AUC=0.1524; full: it=300 F1=0.1957 PR-AUC=0.0808 (66.3s)
+=== predicate seed 1: feature extraction ===
+  pred seed 1: features for train [0:3,047,007] in 28.00s
+  pred seed 1: features for val [3,047,007:4,062,676] in 37.13s
+  pred seed 1: features for test [4,062,676:5,078,345] in 48.13s
+  B5[s1] gbt seed=0: logloss: it=17 F1=0.2331 PR-AUC=0.1300; prauc: it=17 F1=0.2331 PR-AUC=0.1300; full: it=300 F1=0.2186 PR-AUC=0.0937 (59.0s)
+  B5[s1] gbt seed=1: logloss: it=10 F1=0.1773 PR-AUC=0.1287; prauc: it=4 F1=0.1729 PR-AUC=0.1256; full: it=300 F1=0.2041 PR-AUC=0.0860 (63.5s)
+  B5[s1] gbt seed=2: logloss: it=3 F1=0.2012 PR-AUC=0.0844; prauc: it=1 F1=0.1664 PR-AUC=0.1266; full: it=300 F1=0.1965 PR-AUC=0.0715 (57.7s)
+  B6[s1] gbt seed=0: logloss: it=5 F1=0.2007 PR-AUC=0.0931; prauc: it=1 F1=0.2143 PR-AUC=0.1312; full: it=300 F1=0.1863 PR-AUC=0.0826 (61.0s)
+  B6[s1] gbt seed=1: logloss: it=2 F1=0.1554 PR-AUC=0.0755; prauc: it=1 F1=0.2125 PR-AUC=0.1205; full: it=300 F1=0.1888 PR-AUC=0.0683 (61.2s)
+  B6[s1] gbt seed=2: logloss: it=22 F1=0.1552 PR-AUC=0.0837; prauc: it=1 F1=0.1706 PR-AUC=0.1163; full: it=300 F1=0.1503 PR-AUC=0.0652 (61.7s)
+=== predicate seed 2: feature extraction ===
+  pred seed 2: features for train [0:3,047,007] in 27.29s
+  pred seed 2: features for val [3,047,007:4,062,676] in 36.60s
+  pred seed 2: features for test [4,062,676:5,078,345] in 47.76s
+  B5[s2] gbt seed=0: logloss: it=2 F1=0.1618 PR-AUC=0.0699; prauc: it=1 F1=0.1939 PR-AUC=0.0899; full: it=300 F1=0.1394 PR-AUC=0.0548 (54.2s)
+  B5[s2] gbt seed=1: logloss: it=10 F1=0.1690 PR-AUC=0.0716; prauc: it=1 F1=0.1909 PR-AUC=0.0888; full: it=300 F1=0.1508 PR-AUC=0.0488 (54.3s)
+  B5[s2] gbt seed=2: logloss: it=2 F1=0.1565 PR-AUC=0.0639; prauc: it=1 F1=0.1828 PR-AUC=0.0882; full: it=300 F1=0.1558 PR-AUC=0.0586 (55.3s)
+  B6[s2] gbt seed=0: logloss: it=8 F1=0.1749 PR-AUC=0.0759; prauc: it=1 F1=0.1953 PR-AUC=0.1040; full: it=300 F1=0.1687 PR-AUC=0.0565 (52.9s)
+  B6[s2] gbt seed=1: logloss: it=14 F1=0.1767 PR-AUC=0.0737; prauc: it=1 F1=0.1933 PR-AUC=0.0989; full: it=300 F1=0.1515 PR-AUC=0.0557 (51.4s)
+  B6[s2] gbt seed=2: logloss: it=13 F1=0.1731 PR-AUC=0.0804; prauc: it=1 F1=0.1945 PR-AUC=0.0990; full: it=300 F1=0.1526 PR-AUC=0.0609 (52.2s)
+=== predicate seed 3: feature extraction ===
+  pred seed 3: features for train [0:3,047,007] in 26.68s
+  pred seed 3: features for val [3,047,007:4,062,676] in 35.75s
+  pred seed 3: features for test [4,062,676:5,078,345] in 48.00s
+  B5[s3] gbt seed=0: logloss: it=10 F1=0.1686 PR-AUC=0.0880; prauc: it=1 F1=0.1931 PR-AUC=0.1365; full: it=300 F1=0.1727 PR-AUC=0.0646 (62.7s)
+  B5[s3] gbt seed=1: logloss: it=15 F1=0.1659 PR-AUC=0.0756; prauc: it=1 F1=0.2059 PR-AUC=0.1341; full: it=300 F1=0.1771 PR-AUC=0.0640 (61.8s)
+  B5[s3] gbt seed=2: logloss: it=11 F1=0.1648 PR-AUC=0.1211; prauc: it=14 F1=0.1923 PR-AUC=0.1252; full: it=300 F1=0.1842 PR-AUC=0.0781 (61.7s)
+  B6[s3] gbt seed=0: logloss: it=11 F1=0.1993 PR-AUC=0.0830; prauc: it=1 F1=0.1775 PR-AUC=0.0895; full: it=300 F1=0.1768 PR-AUC=0.0681 (60.5s)
+  B6[s3] gbt seed=1: logloss: it=2 F1=0.1173 PR-AUC=0.0563; prauc: it=1 F1=0.1863 PR-AUC=0.0947; full: it=300 F1=0.1735 PR-AUC=0.0676 (53.8s)
+  B6[s3] gbt seed=2: logloss: it=9 F1=0.1813 PR-AUC=0.1077; prauc: it=8 F1=0.1834 PR-AUC=0.1076; full: it=300 F1=0.1828 PR-AUC=0.0915 (62.4s)
+=== predicate seed 4: feature extraction ===
+  pred seed 4: features for train [0:3,047,007] in 26.94s
+  pred seed 4: features for val [3,047,007:4,062,676] in 37.22s
+  pred seed 4: features for test [4,062,676:5,078,345] in 48.52s
+  B5[s4] gbt seed=0: logloss: it=2 F1=0.1381 PR-AUC=0.0703; prauc: it=1 F1=0.1807 PR-AUC=0.1038; full: it=300 F1=0.1678 PR-AUC=0.0679 (61.5s)
+  B5[s4] gbt seed=1: logloss: it=4 F1=0.2004 PR-AUC=0.0990; prauc: it=1 F1=0.2058 PR-AUC=0.1005; full: it=300 F1=0.1823 PR-AUC=0.0762 (61.7s)
+  B5[s4] gbt seed=2: logloss: it=11 F1=0.1886 PR-AUC=0.1111; prauc: it=9 F1=0.2097 PR-AUC=0.1115; full: it=300 F1=0.1780 PR-AUC=0.0776 (61.6s)
+  B6[s4] gbt seed=0: logloss: it=15 F1=0.2115 PR-AUC=0.0969; prauc: it=1 F1=0.1984 PR-AUC=0.1021; full: it=300 F1=0.1651 PR-AUC=0.0584 (57.0s)
+  B6[s4] gbt seed=1: logloss: it=3 F1=0.1444 PR-AUC=0.1092; prauc: it=1 F1=0.1782 PR-AUC=0.1113; full: it=300 F1=0.1447 PR-AUC=0.0707 (61.1s)
+  B6[s4] gbt seed=2: logloss: it=3 F1=0.1699 PR-AUC=0.0924; prauc: it=3 F1=0.1699 PR-AUC=0.0924; full: it=300 F1=0.1470 PR-AUC=0.0704 (61.2s)
+done in 2626.8s

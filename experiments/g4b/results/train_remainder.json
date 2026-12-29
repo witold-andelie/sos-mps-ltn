@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    {
+      "spec": {
+        "dataset": "JF17K-4",
+        "model": "formn",
+        "d": 32,
+        "chi": 8,
+        "lr": 0.003,
+        "loss": "l2",
+        "tau": 0.05,
+        "epochs": 25
+      },
+      "test_mrr": 0.3073398183123112,
+      "valid_mrr": 0.29445461819449475,
+      "n_params": 217848,
+      "train_seconds": 21.176081199999317,
+      "ckpt": "ckpt\\final_formn_JF17K-4_d32_chi8_m1_lr0.003_l2_t0.05_s0.pt"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-3",
+        "model": "formn",
+        "d": 32,
+        "chi": 8,
+        "lr": 0.003,
+        "loss": "l2",
+        "tau": 0.05,
+        "epochs": 15
+      },
+      "test_mrr": 0.2876337409297415,
+      "valid_mrr": 0.2902361569145213,
+      "n_params": 377256,
+      "train_seconds": 87.99810859999707,
+      "ckpt": "ckpt\\final_formn_JF17K-3_d32_chi8_m1_lr0.003_l2_t0.05_s0.pt"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-4",
+        "model": "mlp",
+        "d": 64,
+        "hidden": 64,
+        "lr": 0.001,
+        "loss": "l2",
+        "tau": 0.05,
+        "epochs": 20
+      },
+      "test_mrr": 0.6858087010568737,
+      "valid_mrr": 0.6877576594876808,
+      "n_params": 440369,
+      "train_seconds": 218.7058421000038,
+      "ckpt": "ckpt\\final_mlp_JF17K-4_d64_chi8_m1_lr0.001_l2_t0.05_s0.pt"
+    }
+  ]
+}

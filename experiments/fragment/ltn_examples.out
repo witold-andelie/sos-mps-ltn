@@ -1,0 +1,26 @@
+(39) exists d1..d2: sum = n. conjunction of digit atoms   p=1.0        variables 2  groundings        10  state    11  |difference| 0.0e+00
+(39) exists d1..d2: sum = n. conjunction of digit atoms   p=2.5        variables 2  groundings         6  state    11  |difference| 4.3e-19
+(39) exists d1..d2: sum = n. conjunction of digit atoms   p=6.0        variables 2  groundings         2  state    11  |difference| 1.1e-19
+(40) exists d1..d4: sum = n. conjunction of digit atoms   p=1.0        variables 4  groundings        57  state    11  |difference| 3.4e-21
+(40) exists d1..d4: sum = n. conjunction of digit atoms   p=2.5        variables 4  groundings        99  state    11  |difference| 2.2e-19
+(40) exists d1..d4: sum = n. conjunction of digit atoms   p=6.0        variables 4  groundings        83  state    11  |difference| 5.4e-20
+(42) forall_4 of exists over the other variable           p=4 / 1      variables 2  groundings       160  state     1  |difference| 0.0e+00
+(42) forall_4 of exists over the other variable           p=4 / 6      variables 2  groundings       160  state     1  |difference| 0.0e+00
+(43) forall_4 of exists over the other variable           p=4 / 1      variables 2  groundings       160  state     1  |difference| 0.0e+00
+(43) forall_4 of exists over the other variable           p=4 / 6      variables 2  groundings       160  state     1  |difference| 1.1e-16
+(44) forall (c, x, y : distance). C(x,c) <-> C(y,c)       p=4          variables 3  groundings       312  state     9  |difference| 7.8e-16
+(45) forall (c, x, y : distance). not (C(x,c) and C(y,c)) p=4          variables 3  groundings     3,776  state     1  |difference| 0.0e+00
+(45) forall (c, x, y : distance). not (C(x,c) and C(y,c)) p=2.5        variables 3  groundings     3,776  state     1  |difference| 0.0e+00
+(53) forall x, y. F(x,y) -> F(y,x)                        p=2          variables 2  groundings       196  state   441  |difference| 0.0e+00
+(55) forall x, y. (F(x,y) and S(x)) -> S(y)               p=2          variables 2  groundings       196  state   189  |difference| 0.0e+00
+(59) forall x, y. (C(x) or C(y)) -> F(x,y)                p=2          variables 2  groundings       196  state   189  |difference| 1.1e-16
+(55) the same with the plain connectives                  p=2          variables 2  groundings       196  state    16  |difference| 0.0e+00
+(54) forall_2 x. exists y. F(x,y)                         p=2 / 1      variables 2  groundings       196  state     4  |difference| 0.0e+00
+(54) forall_2 x. exists y. F(x,y)                         p=2 / 2      variables 2  groundings       196  state    16  |difference| 0.0e+00
+addition of two 1-digit numbers: 10^2 digit tuples, 1.000e+01 satisfy the guard, value and gradient in 0.45 ms (CPU)
+addition of two 2-digit numbers: 10^4 digit tuples, 6.300e+01 satisfy the guard, value and gradient in 0.94 ms (CPU)
+addition of two 4-digit numbers: 10^8 digit tuples, 6.223e+03 satisfy the guard, value and gradient in 1.69 ms (CPU)
+addition of two 8-digit numbers: 10^16 digit tuples, 6.222e+07 satisfy the guard, value and gradient in 2.56 ms (CPU)
+addition of two 16-digit numbers: 10^32 digit tuples, 6.222e+15 satisfy the guard, value and gradient in 4.58 ms (CPU)
+negative controls (must differ): {'sum n + 1': '-4.3e-03', 'S(x), S(y) exchanged': '-8.8e-03', 'F(y,x) read as F(x,y)': '+2.0e-02', 'exponent 1 for 2': '+1.5e-02', 'relation close for distant': '-2.5e-02'}
+largest difference 7.8e-16 ALL PASSED

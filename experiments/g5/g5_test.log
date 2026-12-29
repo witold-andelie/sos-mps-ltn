@@ -1,0 +1,216 @@
+g5_test.py starting on device=cuda
+
+=== Graph 0 (seed=101, E=32, V=4), K=3, D=30.0 ===
+  Brute-force N_walks = 104
+  [Exact Check] fwd_diff=1.49e-08, count_err=0.0, Z_bf=3.505664, Z_fb=3.505663 (rel_err=6.80e-08), M_rel_err=1.49e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=104, exp=1923.08, min_obs=1796, max_obs=2070, invalid=0, chi2=116.50, df=103, p=0.171482 -> PASS
+  [(b) KN Q1] Z_bf=3.505664, mean=3.528801, SE=0.011167, |diff|/SE=2.0719 -> PASS
+  [(b) CT Q1] Z_bf=3.505664, mean=3.569650, SE=0.157886, valid_frac=0.003215 (n_valid=643), |diff|/SE=0.4053 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 11, M_bf=0.529721, mean=0.529228, SE=0.000988, |diff|/SE=0.4995 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=  8, M_bf=0.196410, mean=0.196763, SE=0.000204, |diff|/SE=1.7314 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  8, M_bf=0.334854, mean=0.335201, SE=0.000477, |diff|/SE=0.7285 -> PASS
+    [(c) KN Q2] k=1, e= 1, c_k=  4, M_bf=0.181925, mean=0.181653, SE=0.000158, |diff|/SE=1.7210 -> PASS
+    [(c) KN Q2] k=1, e= 5, c_k=  2, M_bf=0.132873, mean=0.132750, SE=0.000185, |diff|/SE=0.6619 -> PASS
+    [(c) KN Q2] k=1, e= 6, c_k= 12, M_bf=0.268907, mean=0.268796, SE=0.000259, |diff|/SE=0.4257 -> PASS
+    [(c) KN Q2] k=2, e= 9, c_k=  6, M_bf=0.161234, mean=0.160938, SE=0.000477, |diff|/SE=0.6205 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k=  6, M_bf=0.160383, mean=0.160315, SE=0.000397, |diff|/SE=0.1693 -> PASS
+    [(c) KN Q2] k=2, e= 6, c_k=  1, M_bf=0.068085, mean=0.067939, SE=0.000264, |diff|/SE=0.5529 -> PASS
+
+=== Graph 0 (seed=101, E=32, V=4), K=4, D=22.0 ===
+  Brute-force N_walks = 72
+  [Exact Check] fwd_diff=1.86e-09, count_err=0.0, Z_bf=0.473806, Z_fb=0.473806 (rel_err=0.00e+00), M_rel_err=1.77e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=72, exp=2777.78, min_obs=2657, max_obs=2920, invalid=0, chi2=76.97, df=71, p=0.293506 -> PASS
+  [(b) KN Q1] Z_bf=0.473806, mean=0.477120, SE=0.001976, |diff|/SE=1.6775 -> PASS
+  [(b) CT Q1] Z_bf=0.473806, mean=0.778253, SE=0.201143, valid_frac=0.000095 (n_valid=19), |diff|/SE=1.5136 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k=  8, M_bf=0.047878, mean=0.047895, SE=0.000109, |diff|/SE=0.1626 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=  6, M_bf=0.024892, mean=0.024934, SE=0.000059, |diff|/SE=0.7095 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  6, M_bf=0.025637, mean=0.025641, SE=0.000062, |diff|/SE=0.0640 -> PASS
+    [(c) KN Q2] k=1, e= 1, c_k=  5, M_bf=0.035758, mean=0.035868, SE=0.000060, |diff|/SE=1.8269 -> PASS
+    [(c) KN Q2] k=1, e= 5, c_k=  3, M_bf=0.012119, mean=0.012067, SE=0.000031, |diff|/SE=1.7050 -> PASS
+    [(c) KN Q2] k=1, e= 6, c_k= 12, M_bf=0.067282, mean=0.067226, SE=0.000133, |diff|/SE=0.4236 -> PASS
+    [(c) KN Q2] k=2, e= 6, c_k=  3, M_bf=0.019759, mean=0.019838, SE=0.000077, |diff|/SE=1.0254 -> PASS
+    [(c) KN Q2] k=2, e= 7, c_k=  3, M_bf=0.012119, mean=0.012118, SE=0.000010, |diff|/SE=0.1190 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k= 12, M_bf=0.086024, mean=0.086146, SE=0.000235, |diff|/SE=0.5189 -> PASS
+    [(c) KN Q2] k=3, e= 9, c_k=  2, M_bf=0.010236, mean=0.010264, SE=0.000069, |diff|/SE=0.3989 -> PASS
+    [(c) KN Q2] k=3, e=10, c_k=  2, M_bf=0.008237, mean=0.008184, SE=0.000064, |diff|/SE=0.8354 -> PASS
+    [(c) KN Q2] k=3, e=14, c_k=  6, M_bf=0.048504, mean=0.048631, SE=0.000207, |diff|/SE=0.6147 -> PASS
+
+=== Graph 1 (seed=102, E=40, V=5), K=3, D=35.0 ===
+  Brute-force N_walks = 218
+  [Exact Check] fwd_diff=2.98e-08, count_err=0.0, Z_bf=6.687736, Z_fb=6.687736 (rel_err=7.13e-08), M_rel_err=1.53e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=218, exp=917.43, min_obs=840, max_obs=1009, invalid=0, chi2=195.00, df=217, p=0.855760 -> PASS
+  [(b) KN Q1] Z_bf=6.687736, mean=6.697108, SE=0.025390, |diff|/SE=0.3691 -> PASS
+  [(b) CT Q1] Z_bf=6.687736, mean=6.415705, SE=0.308171, valid_frac=0.003255 (n_valid=651), |diff|/SE=0.8827 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 10, M_bf=0.294605, mean=0.294783, SE=0.000613, |diff|/SE=0.2891 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=  3, M_bf=0.138224, mean=0.138364, SE=0.000191, |diff|/SE=0.7345 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  3, M_bf=0.225154, mean=0.225193, SE=0.000405, |diff|/SE=0.0967 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  3, M_bf=0.056884, mean=0.056803, SE=0.000067, |diff|/SE=1.2038 -> PASS
+    [(c) KN Q2] k=1, e= 5, c_k=  3, M_bf=0.138224, mean=0.138422, SE=0.000191, |diff|/SE=1.0383 -> PASS
+    [(c) KN Q2] k=1, e= 6, c_k=  6, M_bf=0.087669, mean=0.087662, SE=0.000116, |diff|/SE=0.0564 -> PASS
+    [(c) KN Q2] k=2, e= 8, c_k=  2, M_bf=0.063809, mean=0.063831, SE=0.000143, |diff|/SE=0.1579 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k=  3, M_bf=0.091425, mean=0.090872, SE=0.000352, |diff|/SE=1.5700 -> PASS
+    [(c) KN Q2] k=2, e= 6, c_k=  1, M_bf=0.029011, mean=0.029061, SE=0.000065, |diff|/SE=0.7782 -> PASS
+
+=== Graph 1 (seed=102, E=40, V=5), K=4, D=26.0 ===
+  Brute-force N_walks = 207
+  [Exact Check] fwd_diff=5.59e-09, count_err=0.0, Z_bf=1.705610, Z_fb=1.705610 (rel_err=6.99e-08), M_rel_err=2.42e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=207, exp=966.18, min_obs=857, max_obs=1041, invalid=0, chi2=195.96, df=206, p=0.680800 -> PASS
+  [(b) KN Q1] Z_bf=1.705610, mean=1.705105, SE=0.007718, |diff|/SE=0.0654 -> PASS
+  [(b) CT Q1] Z_bf=1.705610, mean=1.640298, SE=0.595313, valid_frac=0.000070 (n_valid=14), |diff|/SE=0.1097 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k=  3, M_bf=0.016455, mean=0.016426, SE=0.000063, |diff|/SE=0.4550 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=  3, M_bf=0.021783, mean=0.021841, SE=0.000026, |diff|/SE=2.2637 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  5, M_bf=0.019810, mean=0.019891, SE=0.000041, |diff|/SE=1.9991 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  3, M_bf=0.016455, mean=0.016387, SE=0.000036, |diff|/SE=1.8612 -> PASS
+    [(c) KN Q2] k=1, e= 5, c_k=  3, M_bf=0.021783, mean=0.021766, SE=0.000026, |diff|/SE=0.6462 -> PASS
+    [(c) KN Q2] k=1, e= 7, c_k=  1, M_bf=0.007803, mean=0.007803, SE=0.000000, |diff|/SE=0.0000 -> PASS
+    [(c) KN Q2] k=2, e= 9, c_k=  2, M_bf=0.015945, mean=0.015896, SE=0.000038, |diff|/SE=1.2871 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k=  3, M_bf=0.022719, mean=0.022707, SE=0.000049, |diff|/SE=0.2457 -> PASS
+    [(c) KN Q2] k=2, e= 7, c_k=  1, M_bf=0.005681, mean=0.005681, SE=0.000000, |diff|/SE=0.0000 -> PASS
+    [(c) KN Q2] k=3, e=15, c_k=  3, M_bf=0.027729, mean=0.027656, SE=0.000109, |diff|/SE=0.6796 -> PASS
+    [(c) KN Q2] k=3, e=16, c_k=  4, M_bf=0.032697, mean=0.032647, SE=0.000081, |diff|/SE=0.6110 -> PASS
+    [(c) KN Q2] k=3, e= 8, c_k=  1, M_bf=0.005681, mean=0.005695, SE=0.000013, |diff|/SE=1.1269 -> PASS
+
+=== Graph 2 (seed=103, E=48, V=5), K=3, D=32.0 ===
+  Brute-force N_walks = 189
+  [Exact Check] fwd_diff=1.49e-08, count_err=0.0, Z_bf=6.522828, Z_fb=6.522828 (rel_err=0.00e+00), M_rel_err=1.57e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=189, exp=1058.20, min_obs=977, max_obs=1156, invalid=0, chi2=186.54, df=188, p=0.516314 -> PASS
+  [(b) KN Q1] Z_bf=6.522828, mean=6.543483, SE=0.019841, |diff|/SE=1.0410 -> PASS
+  [(b) CT Q1] Z_bf=6.522828, mean=7.222823, SE=0.433202, valid_frac=0.001865 (n_valid=373), |diff|/SE=1.6159 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 11, M_bf=0.388649, mean=0.388852, SE=0.000667, |diff|/SE=0.3037 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=  8, M_bf=0.307249, mean=0.306938, SE=0.000512, |diff|/SE=0.6078 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  2, M_bf=0.083382, mean=0.083353, SE=0.000264, |diff|/SE=0.1106 -> PASS
+    [(c) KN Q2] k=1, e= 1, c_k=  3, M_bf=0.099297, mean=0.099290, SE=0.000080, |diff|/SE=0.0911 -> PASS
+    [(c) KN Q2] k=1, e= 3, c_k=  6, M_bf=0.243364, mean=0.242978, SE=0.000236, |diff|/SE=1.6330 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  2, M_bf=0.083382, mean=0.083378, SE=0.000006, |diff|/SE=0.7902 -> PASS
+    [(c) KN Q2] k=2, e= 6, c_k=  2, M_bf=0.083791, mean=0.083891, SE=0.000040, |diff|/SE=2.4595 -> PASS
+    [(c) KN Q2] k=2, e= 8, c_k=  2, M_bf=0.118867, mean=0.118858, SE=0.000040, |diff|/SE=0.2103 -> PASS
+    [(c) KN Q2] k=2, e= 3, c_k=  1, M_bf=0.017055, mean=0.017082, SE=0.000038, |diff|/SE=0.6976 -> PASS
+
+=== Graph 2 (seed=103, E=48, V=5), K=4, D=38.0 ===
+  Brute-force N_walks = 562
+  [Exact Check] fwd_diff=1.12e-08, count_err=0.0, Z_bf=3.868031, Z_fb=3.868031 (rel_err=6.16e-08), M_rel_err=1.97e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=562, exp=355.87, min_obs=302, max_obs=406, invalid=0, chi2=588.02, df=561, p=0.207879 -> PASS
+  [(b) KN Q1] Z_bf=3.868031, mean=3.892930, SE=0.015100, |diff|/SE=1.6490 -> PASS
+  [(b) CT Q1] Z_bf=3.868031, mean=3.648202, SE=0.944320, valid_frac=0.000095 (n_valid=19), |diff|/SE=0.2328 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 26, M_bf=0.214715, mean=0.214524, SE=0.000400, |diff|/SE=0.4771 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k= 18, M_bf=0.137284, mean=0.137019, SE=0.000259, |diff|/SE=1.0251 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k= 10, M_bf=0.088953, mean=0.088662, SE=0.000294, |diff|/SE=0.9901 -> PASS
+    [(c) KN Q2] k=1, e= 1, c_k=  8, M_bf=0.085604, mean=0.085697, SE=0.000087, |diff|/SE=1.0690 -> PASS
+    [(c) KN Q2] k=1, e= 3, c_k= 22, M_bf=0.117615, mean=0.117602, SE=0.000119, |diff|/SE=0.1056 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  7, M_bf=0.071047, mean=0.071105, SE=0.000068, |diff|/SE=0.8412 -> PASS
+    [(c) KN Q2] k=2, e= 3, c_k=  3, M_bf=0.024098, mean=0.024047, SE=0.000055, |diff|/SE=0.9329 -> PASS
+    [(c) KN Q2] k=2, e= 6, c_k=  8, M_bf=0.047888, mean=0.047839, SE=0.000044, |diff|/SE=1.1128 -> PASS
+    [(c) KN Q2] k=2, e= 8, c_k=  6, M_bf=0.041539, mean=0.041564, SE=0.000029, |diff|/SE=0.8723 -> PASS
+    [(c) KN Q2] k=3, e=11, c_k=  2, M_bf=0.008198, mean=0.008180, SE=0.000037, |diff|/SE=0.4987 -> PASS
+    [(c) KN Q2] k=3, e=12, c_k=  4, M_bf=0.034794, mean=0.034560, SE=0.000174, |diff|/SE=1.3426 -> PASS
+    [(c) KN Q2] k=3, e= 6, c_k=  1, M_bf=0.008748, mean=0.008776, SE=0.000020, |diff|/SE=1.4268 -> PASS
+
+=== Graph 3 (seed=104, E=58, V=6), K=3, D=34.0 ===
+  Brute-force N_walks = 272
+  [Exact Check] fwd_diff=2.61e-08, count_err=0.0, Z_bf=8.262624, Z_fb=8.262624 (rel_err=0.00e+00), M_rel_err=1.00e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=272, exp=735.29, min_obs=656, max_obs=801, invalid=0, chi2=236.30, df=271, p=0.937050 -> PASS
+  [(b) KN Q1] Z_bf=8.262624, mean=8.211666, SE=0.026932, |diff|/SE=1.8921 -> PASS
+  [(b) CT Q1] Z_bf=8.262624, mean=8.113285, SE=0.559220, valid_frac=0.001390 (n_valid=278), |diff|/SE=0.2670 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 10, M_bf=0.283604, mean=0.283792, SE=0.000433, |diff|/SE=0.4339 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k= 10, M_bf=0.136706, mean=0.136779, SE=0.000331, |diff|/SE=0.2208 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k= 12, M_bf=0.515157, mean=0.514968, SE=0.000338, |diff|/SE=0.5586 -> PASS
+    [(c) KN Q2] k=1, e= 3, c_k=  2, M_bf=0.017179, mean=0.017184, SE=0.000007, |diff|/SE=0.6262 -> PASS
+    [(c) KN Q2] k=1, e= 8, c_k=  3, M_bf=0.093534, mean=0.093520, SE=0.000052, |diff|/SE=0.2781 -> PASS
+    [(c) KN Q2] k=1, e= 9, c_k=  6, M_bf=0.233921, mean=0.234046, SE=0.000159, |diff|/SE=0.7843 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k=  3, M_bf=0.076704, mean=0.076675, SE=0.000032, |diff|/SE=0.8914 -> PASS
+    [(c) KN Q2] k=2, e=12, c_k=  3, M_bf=0.129900, mean=0.129968, SE=0.000109, |diff|/SE=0.6251 -> PASS
+    [(c) KN Q2] k=2, e=13, c_k=  3, M_bf=0.090154, mean=0.089974, SE=0.000359, |diff|/SE=0.5013 -> PASS
+
+=== Graph 3 (seed=104, E=58, V=6), K=4, D=40.0 ===
+  Brute-force N_walks = 929
+  [Exact Check] fwd_diff=7.45e-09, count_err=0.0, Z_bf=7.164321, Z_fb=7.164321 (rel_err=0.00e+00), M_rel_err=1.27e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=929, exp=215.29, min_obs=174, max_obs=265, invalid=0, chi2=955.52, df=928, p=0.258484 -> PASS
+  [(b) KN Q1] Z_bf=7.164321, mean=7.181554, SE=0.036648, |diff|/SE=0.4702 -> PASS
+  [(b) CT Q1] Z_bf=7.164321, mean=5.911624, SE=1.566382, valid_frac=0.000090 (n_valid=18), |diff|/SE=0.7997 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 51, M_bf=0.355728, mean=0.356302, SE=0.001008, |diff|/SE=0.5698 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k= 51, M_bf=0.276246, mean=0.276934, SE=0.000722, |diff|/SE=0.9540 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k= 55, M_bf=0.467393, mean=0.469659, SE=0.001044, |diff|/SE=2.1708 -> PASS
+    [(c) KN Q2] k=1, e= 3, c_k= 10, M_bf=0.031171, mean=0.031082, SE=0.000053, |diff|/SE=1.6808 -> PASS
+    [(c) KN Q2] k=1, e= 8, c_k=  9, M_bf=0.066260, mean=0.066310, SE=0.000104, |diff|/SE=0.4802 -> PASS
+    [(c) KN Q2] k=1, e= 9, c_k= 18, M_bf=0.135160, mean=0.135184, SE=0.000210, |diff|/SE=0.1146 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k=  3, M_bf=0.038214, mean=0.038150, SE=0.000035, |diff|/SE=1.8246 -> PASS
+    [(c) KN Q2] k=2, e=12, c_k=  3, M_bf=0.020467, mean=0.020491, SE=0.000028, |diff|/SE=0.8664 -> PASS
+    [(c) KN Q2] k=2, e=13, c_k= 18, M_bf=0.102479, mean=0.102600, SE=0.000425, |diff|/SE=0.2863 -> PASS
+    [(c) KN Q2] k=3, e=15, c_k=  3, M_bf=0.010287, mean=0.010186, SE=0.000090, |diff|/SE=1.1217 -> PASS
+    [(c) KN Q2] k=3, e=17, c_k=  6, M_bf=0.046110, mean=0.045832, SE=0.000183, |diff|/SE=1.5209 -> PASS
+    [(c) KN Q2] k=3, e=20, c_k=  3, M_bf=0.019460, mean=0.019632, SE=0.000172, |diff|/SE=0.9983 -> PASS
+
+=== Graph 4 (seed=105, E=68, V=6), K=3, D=30.0 ===
+  Brute-force N_walks = 278
+  [Exact Check] fwd_diff=3.73e-08, count_err=0.0, Z_bf=9.184059, Z_fb=9.184059 (rel_err=0.00e+00), M_rel_err=1.89e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=278, exp=719.42, min_obs=637, max_obs=788, invalid=0, chi2=313.29, df=277, p=0.065851 -> PASS
+  [(b) KN Q1] Z_bf=9.184059, mean=9.167605, SE=0.041827, |diff|/SE=0.3934 -> PASS
+  [(b) CT Q1] Z_bf=9.184059, mean=8.735016, SE=0.738028, valid_frac=0.000935 (n_valid=187), |diff|/SE=0.6084 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k=  5, M_bf=0.180809, mean=0.181172, SE=0.000276, |diff|/SE=1.3119 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=  5, M_bf=0.060713, mean=0.060616, SE=0.000115, |diff|/SE=0.8443 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  3, M_bf=0.045610, mean=0.045627, SE=0.000024, |diff|/SE=0.7326 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  2, M_bf=0.027961, mean=0.027960, SE=0.000004, |diff|/SE=0.4835 -> PASS
+    [(c) KN Q2] k=1, e= 5, c_k=  3, M_bf=0.146176, mean=0.146390, SE=0.000168, |diff|/SE=1.2738 -> PASS
+    [(c) KN Q2] k=1, e= 6, c_k=  3, M_bf=0.065925, mean=0.065960, SE=0.000074, |diff|/SE=0.4671 -> PASS
+    [(c) KN Q2] k=2, e=10, c_k=  2, M_bf=0.080186, mean=0.080311, SE=0.000076, |diff|/SE=1.6458 -> PASS
+    [(c) KN Q2] k=2, e=11, c_k=  2, M_bf=0.057913, mean=0.058024, SE=0.000040, |diff|/SE=2.7502 -> PASS
+    [(c) KN Q2] k=2, e= 5, c_k=  1, M_bf=0.013177, mean=0.013177, SE=0.000000, |diff|/SE=0.0000 -> PASS
+
+=== Graph 4 (seed=105, E=68, V=6), K=4, D=46.0 ===
+  Brute-force N_walks = 1294
+  [Exact Check] fwd_diff=7.45e-09, count_err=0.0, Z_bf=10.325068, Z_fb=10.325068 (rel_err=0.00e+00), M_rel_err=1.57e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=1294, exp=154.56, min_obs=120, max_obs=199, invalid=0, chi2=1199.38, df=1293, p=0.969556 -> PASS
+  [(b) KN Q1] Z_bf=10.325068, mean=10.342679, SE=0.055229, |diff|/SE=0.3189 -> PASS
+  [(b) CT Q1] Z_bf=10.325068, mean=4.684865, SE=1.940861, valid_frac=0.000040 (n_valid=8), |diff|/SE=2.9060 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 32, M_bf=0.220896, mean=0.221180, SE=0.000430, |diff|/SE=0.6587 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k= 32, M_bf=0.193242, mean=0.193935, SE=0.000388, |diff|/SE=1.7872 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k= 28, M_bf=0.285482, mean=0.285349, SE=0.000611, |diff|/SE=0.2183 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  5, M_bf=0.051488, mean=0.051480, SE=0.000045, |diff|/SE=0.1582 -> PASS
+    [(c) KN Q2] k=1, e= 5, c_k= 21, M_bf=0.209977, mean=0.210005, SE=0.000320, |diff|/SE=0.0888 -> PASS
+    [(c) KN Q2] k=1, e= 6, c_k=  6, M_bf=0.032750, mean=0.032749, SE=0.000029, |diff|/SE=0.0566 -> PASS
+    [(c) KN Q2] k=2, e= 5, c_k=  3, M_bf=0.030123, mean=0.030083, SE=0.000029, |diff|/SE=1.3976 -> PASS
+    [(c) KN Q2] k=2, e= 8, c_k=  8, M_bf=0.061872, mean=0.061867, SE=0.000036, |diff|/SE=0.1356 -> PASS
+    [(c) KN Q2] k=2, e= 9, c_k= 10, M_bf=0.115763, mean=0.115748, SE=0.000122, |diff|/SE=0.1247 -> PASS
+    [(c) KN Q2] k=3, e=10, c_k=  2, M_bf=0.018792, mean=0.018794, SE=0.000011, |diff|/SE=0.1837 -> PASS
+    [(c) KN Q2] k=3, e=11, c_k=  2, M_bf=0.012003, mean=0.012010, SE=0.000008, |diff|/SE=0.8767 -> PASS
+    [(c) KN Q2] k=3, e= 8, c_k=  1, M_bf=0.004124, mean=0.004124, SE=0.000000, |diff|/SE=0.0000 -> PASS
+
+=== Graph 5 (seed=106, E=78, V=7), K=3, D=32.0 ===
+  Brute-force N_walks = 310
+  [Exact Check] fwd_diff=1.49e-08, count_err=0.0, Z_bf=9.456381, Z_fb=9.456381 (rel_err=0.00e+00), M_rel_err=5.52e-09, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=310, exp=645.16, min_obs=574, max_obs=706, invalid=0, chi2=319.19, df=309, p=0.332767 -> PASS
+  [(b) KN Q1] Z_bf=9.456381, mean=9.400888, SE=0.037382, |diff|/SE=1.4845 -> PASS
+  [(b) CT Q1] Z_bf=9.456381, mean=9.460371, SE=0.988976, valid_frac=0.000610 (n_valid=122), |diff|/SE=0.0040 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k=  3, M_bf=0.169097, mean=0.169441, SE=0.000255, |diff|/SE=1.3503 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k= 10, M_bf=0.403896, mean=0.403858, SE=0.000404, |diff|/SE=0.0948 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k=  1, M_bf=0.021686, mean=0.021686, SE=0.000000, |diff|/SE=0.0000 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k=  2, M_bf=0.059623, mean=0.059661, SE=0.000041, |diff|/SE=0.9213 -> PASS
+    [(c) KN Q2] k=1, e= 8, c_k=  2, M_bf=0.072500, mean=0.072497, SE=0.000003, |diff|/SE=1.0453 -> PASS
+    [(c) KN Q2] k=1, e= 7, c_k=  1, M_bf=0.032625, mean=0.032625, SE=0.000000, |diff|/SE=0.0000 -> PASS
+    [(c) KN Q2] k=2, e=13, c_k=  4, M_bf=0.118463, mean=0.117955, SE=0.000263, |diff|/SE=1.9279 -> PASS
+    [(c) KN Q2] k=2, e=16, c_k=  2, M_bf=0.053733, mean=0.053754, SE=0.000170, |diff|/SE=0.1237 -> PASS
+    [(c) KN Q2] k=2, e=17, c_k=  7, M_bf=0.202929, mean=0.203270, SE=0.000375, |diff|/SE=0.9085 -> PASS
+
+=== Graph 5 (seed=106, E=78, V=7), K=4, D=52.0 ===
+  Brute-force N_walks = 2420
+  [Exact Check] fwd_diff=3.73e-09, count_err=0.0, Z_bf=16.771490, Z_fb=16.771490 (rel_err=0.00e+00), M_rel_err=1.15e-08, grad_cos=1.000000 -> PASS
+  [(a) ST Uniformity] N_draws=200000, N_walks=2420, exp=82.64, min_obs=55, max_obs=112, invalid=0, chi2=2295.59, df=2419, p=0.963729 -> PASS
+  [(b) KN Q1] Z_bf=16.771490, mean=16.734783, SE=0.092716, |diff|/SE=0.3959 -> PASS
+  [(b) CT Q1] Z_bf=16.771490, mean=19.678281, SE=5.320975, valid_frac=0.000090 (n_valid=18), |diff|/SE=0.5463 -> PASS
+    [(c) KN Q2] k=0, e= 0, c_k= 33, M_bf=0.257031, mean=0.256790, SE=0.000566, |diff|/SE=0.4262 -> PASS
+    [(c) KN Q2] k=0, e= 1, c_k=156, M_bf=0.951693, mean=0.950183, SE=0.002722, |diff|/SE=0.5548 -> PASS
+    [(c) KN Q2] k=0, e= 2, c_k= 44, M_bf=0.380289, mean=0.380094, SE=0.000484, |diff|/SE=0.4025 -> PASS
+    [(c) KN Q2] k=1, e= 4, c_k= 10, M_bf=0.042553, mean=0.042514, SE=0.000023, |diff|/SE=1.6904 -> PASS
+    [(c) KN Q2] k=1, e= 7, c_k=  7, M_bf=0.060929, mean=0.060986, SE=0.000034, |diff|/SE=1.6613 -> PASS
+    [(c) KN Q2] k=1, e= 8, c_k= 10, M_bf=0.038714, mean=0.038705, SE=0.000014, |diff|/SE=0.6232 -> PASS
+    [(c) KN Q2] k=2, e=13, c_k= 20, M_bf=0.066404, mean=0.066621, SE=0.000175, |diff|/SE=1.2455 -> PASS
+    [(c) KN Q2] k=2, e=16, c_k= 12, M_bf=0.123154, mean=0.123248, SE=0.000455, |diff|/SE=0.2068 -> PASS
+    [(c) KN Q2] k=2, e=17, c_k= 14, M_bf=0.138737, mean=0.139320, SE=0.000365, |diff|/SE=1.5984 -> PASS
+    [(c) KN Q2] k=3, e=17, c_k=  2, M_bf=0.027282, mean=0.027470, SE=0.000264, |diff|/SE=0.7101 -> PASS
+    [(c) KN Q2] k=3, e=18, c_k=  7, M_bf=0.071527, mean=0.071389, SE=0.000396, |diff|/SE=0.3480 -> PASS
+    [(c) KN Q2] k=3, e=19, c_k= 11, M_bf=0.060830, mean=0.060638, SE=0.000238, |diff|/SE=0.8089 -> PASS
+
+=== SUMMARY ===
+All tests passed: True
+Elapsed: 3.74s
+torch.cuda.max_memory_allocated() = 74119680 (70.69 MB)

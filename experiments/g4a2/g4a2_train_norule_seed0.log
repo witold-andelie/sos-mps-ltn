@@ -1,0 +1,17 @@
+Device: cuda | args={'quick': False, 'mode': 'norule', 'S': 8, 'seed': 0}
+
+[Run] mode=norule, S=8, seed=0, pos_weight=100.0, num_steps=30, E=5,078,345 (train=3,047,007, val=1,015,669, test=1,015,669)
+  Train positives=2,298, negatives=3,044,709
+  Prepared G_train & G_val indices/counts in 13.70s
+  step   1/30: loss=2.26470, step_s=0.11s
+  step   5/30: loss=2.07450, val_PR-AUC=0.00223, step_s=0.02s, eval_s=0.17s *BEST*
+  step  10/30: loss=1.91108, val_PR-AUC=0.00332, step_s=0.02s, eval_s=0.17s *BEST*
+  step  15/30: loss=1.80833, val_PR-AUC=0.00432, step_s=0.03s, eval_s=0.20s *BEST*
+  step  20/30: loss=1.73225, val_PR-AUC=0.00536, step_s=0.03s, eval_s=0.21s *BEST*
+  step  25/30: loss=1.66495, val_PR-AUC=0.00650, step_s=0.03s, eval_s=0.20s *BEST*
+  step  30/30: loss=1.60489, val_PR-AUC=0.00760, step_s=0.03s, eval_s=0.20s *BEST*
+  Saved best checkpoint (step=30, val_PR-AUC=0.00760) to ckpt/best_norule_seed0.pt
+  Test (norule): F1=0.0285, P=0.0149, R=0.3205, PR-AUC=0.0119, ROC-AUC=0.8822
+  Mean step wall time: 0.030s; test eval in 14.68s
+Saved results_train_norule_seed0.json in 33.77s.
+torch.cuda.max_memory_allocated() = 1837284864

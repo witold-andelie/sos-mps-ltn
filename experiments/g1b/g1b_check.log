@@ -1,0 +1,6 @@
+PASS | Form S check 1 (means vs brute force, N=7, K=3, d=4): max_abs_diff=6.939e-18 (mean_A diff=0.000e+00, mean_AB diff=6.939e-18)
+PASS | Form S check 2 (sat contraction vs brute force): abs_diff=2.220e-16 (contract=0.954210076602, brute=0.954210076602)
+PASS | Form S check 3 (d(sat)/dW autograd vs central FD, 20 entries, eps=1e-06): max_abs_diff=5.903e-11
+PASS | Form P check 1 (means vs brute force, N=7, K=3, d=4): max_abs_diff=3.469e-18 (mean_A diff=3.469e-18, mean_AB diff=2.602e-18)
+PASS | Form P check 2 (sat contraction vs brute force): abs_diff=0.000e+00 (contract=0.986783192774, brute=0.986783192774)
+PASS | Form P check 3 (d(sat)/dW autograd vs central FD, 20 entries, eps=1e-06): max_abs_diff=7.388e-11

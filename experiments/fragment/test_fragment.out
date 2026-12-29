@@ -1,0 +1,20 @@
+T1 formulas: 108 cases, worst |value error| 1.0e-15, worst relative gradient error 1.8e-14, dimension bound holds: True
+     cartesian p=1      n= 12  value 3.9e-16  gradient 1.1e-15
+     cartesian p=2      n= 12  value 2.2e-16  gradient 3.0e-15
+     cartesian p=3      n= 12  value 4.4e-16  gradient 7.1e-15
+     graph p=1          n= 12  value 2.2e-16  gradient 8.1e-16
+     graph p=2          n= 12  value 4.4e-16  gradient 1.1e-15
+     graph p=3          n= 12  value 1.0e-15  gradient 1.1e-14
+     temporal p=1       n= 12  value 4.4e-16  gradient 2.6e-15
+     temporal p=2       n= 12  value 1.1e-16  gradient 9.5e-15
+     temporal p=3       n= 12  value 3.3e-16  gradient 1.8e-14
+T2 automaton guards: 68 cases, worst |value error| 5.6e-16, worst relative gradient error 3.4e-14
+T3 clauses over unary atoms: 75 cases (p in 1, 1.7, 2, 3.4, 6), worst value 1.1e-16, gradient 8.3e-16; p = inf (max-product) 0.0e+00
+T4 one-free-variable blocks: 40 cases, block values 1.6e-14, outer exponent 1.7 4.4e-16, reused as an atom 2.2e-16, gradient 6.8e-15
+T5 nested quantifiers of one kind: 40 cases, worst value 1.4e-15; largest difference nested - tuple 0.723
+T6 gradient bounds: all hold True; largest l1 norm 1.0000; largest ratio ||grad Q|| / max ||grad G|| 0.699 (bound 1 per occurrence)
+T7 rank of the 8 x 8 truth matrix of two unary atoms: {'product': 1, 'Goedel min': 8, 'Lukasiewicz': 8, 'Reichenbach 1-a+ab': 2, '(1-t)^2, t=1-a+ab': 1, 'mean of two atoms, power 1.5': 8}
+T7 rank of the 32 x 32 truth matrix of two unary atoms: {'product': 1, 'Goedel min': 32, 'Lukasiewicz': 32, 'Reichenbach 1-a+ab': 2, '(1-t)^2, t=1-a+ab': 1, 'mean of two atoms, power 1.5': 12}
+T7 rank of the 128 x 128 truth matrix of two unary atoms: {'product': 1, 'Goedel min': 128, 'Lukasiewicz': 128, 'Reichenbach 1-a+ab': 2, '(1-t)^2, t=1-a+ab': 1, 'mean of two atoms, power 1.5': 15}
+T8 (C and C) -> B, C of dimension 2, p = 2: rank 5 (one occurrence would give at most 4); nested quantifiers with real p: 60 cases, worst value 1.1e-16
+ALL PASSED: True

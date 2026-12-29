@@ -1,0 +1,9 @@
+K=3 D=    60 walks         178,612 | clause_recursion 0.0369 s 1.88 GB value 0.86638329 | clause_enumeration 0.0242 s 1.91 GB value 0.86638329 (list, grad diff 1.1e-07) | atomic_recursion 2.0194 s 2.46 GB value 0.04007410 | atomic_enumeration 0.7255 s 1.76 GB value 0.04007410
+K=3 D=   360 walks       3,803,394 | clause_recursion 0.0331 s 1.88 GB value 0.86656933 | clause_enumeration 0.0432 s 1.96 GB value 0.86656933 (list, grad diff 1.1e-07) | atomic_recursion 2.0191 s 2.51 GB value 0.04149056 | atomic_enumeration 3.4252 s 2.23 GB value 0.04149056
+K=3 D=  1440 walks      27,440,166 | clause_recursion 0.0330 s 1.88 GB value 0.86666015 | clause_enumeration 0.1778 s 2.24 GB value 0.86666015 (list, grad diff 1.9e-07) | atomic_recursion 2.0189 s 2.79 GB value 0.04121027 | atomic_enumeration 24.1179 s 2.52 GB value 0.04121027
+K=3 D=  4320 walks     134,674,147 | clause_recursion 0.0329 s 1.88 GB value 0.86655643 | clause_enumeration 1.0319 s 3.53 GB value 0.86655643 (list, grad diff 1.5e-07) | atomic_recursion 2.0240 s 4.08 GB value 0.04298783
+K=3 D= 10080 walks     193,444,113 | clause_recursion 0.0329 s 1.88 GB value 0.86643923 | clause_enumeration 1.7021 s 4.23 GB value 0.86643923 (list, grad diff 1.1e-07) | atomic_recursion 2.0213 s 4.78 GB value 0.04268875
+K=3 D=   inf walks     193,444,113 | clause_recursion 0.0331 s 1.88 GB value 0.86643923 | clause_enumeration 1.7030 s 4.23 GB value 0.86643923 (list, grad diff 1.1e-07) | atomic_recursion 2.0209 s 4.78 GB value 0.04268875
+K=5 D=  1440 walks      55,587,346 | clause_recursion 0.0403 s 1.88 GB value 0.86644548 | clause_enumeration 0.4551 s 3.02 GB value 0.86644548 (list, grad diff 1.5e-07)
+K=5 D= 10080 walks   1,027,220,247 | clause_recursion 0.0398 s 1.88 GB value 0.86614007
+K=5 D=   inf walks   1,027,220,247 | clause_recursion 0.0398 s 1.88 GB value 0.86614007

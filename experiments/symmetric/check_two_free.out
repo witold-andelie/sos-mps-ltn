@@ -1,0 +1,13 @@
+p=1 N=4: rank 2, positive eigenvalues 1
+p=1 N=8: rank 2, positive eigenvalues 1
+p=1 N=16: rank 2, positive eigenvalues 1
+p=2 N=4: rank 4, positive eigenvalues 1
+p=2 N=8: rank 8, positive eigenvalues 1
+p=2 N=16: rank 16, positive eigenvalues 1
+p=3 N=4: rank 4, positive eigenvalues 1
+p=3 N=8: rank 8, positive eigenvalues 1
+p=3 N=16: rank 16, positive eigenvalues 1
+p=6 N=4: rank 4, positive eigenvalues 1
+p=6 N=8: rank 8, positive eigenvalues 1
+p=6 N=16: rank 16, positive eigenvalues 1
+constant violation: s_eff = 1, value exact in every batch; gradient: exact 1.0e-05, mean of batches 9.4e-06, batches with gradient zero 0.991, relative sd 9.7

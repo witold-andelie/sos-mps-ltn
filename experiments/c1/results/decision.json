@@ -1,0 +1,13 @@
+{
+  "rule": "GO if R_G <= 1.15 * R_LSTM else NO-GO, using mean test RMSE on capped truth",
+  "R_LSTM_test_capped_mean": 15.014923413594564,
+  "R_G_test_capped_mean": 19.321741739908855,
+  "ratio_test": 1.286836,
+  "threshold": 1.15,
+  "R_LSTM_val": 12.966756019753907,
+  "R_G_val": 21.28568329226849,
+  "ratio_val": 1.641404,
+  "decision": "NO-GO",
+  "R_N_test_capped_mean": 19.579668680826824,
+  "R_D_test_capped_mean": 20.554642995198567
+}

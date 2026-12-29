@@ -1,0 +1,26 @@
+index check on 2000 random training edges: 0 mismatching successor sets (38161 successors)
+train: E=3,047,007 walks=27,440,166 (6.0 s)
+val: E=4,062,676 walks=31,369,989 (10.0 s)
+test: E=5,078,345 walks=48,137,379 (15.9 s)
+train: |S| = 40,376, N_w = 27,440,166
+exact_s0               Sat 0.764739 (colab 0.764739)  test PR-AUC 0.02004 (colab 0.02004)  max|diff| 8.39e-07
+exact_s1               Sat 0.760611 (colab 0.760611)  test PR-AUC 0.01853 (colab 0.01846)  max|diff| 6.08e-05
+exact_s2               Sat 0.763288 (colab 0.763288)  test PR-AUC 0.02369 (colab 0.02369)  max|diff| 1.07e-06
+exact_s3               Sat 0.757315 (colab 0.757315)  test PR-AUC 0.01788 (colab 0.01787)  max|diff| 3.48e-06
+exact_s4               Sat 0.766333 (colab 0.766333)  test PR-AUC 0.02006 (colab 0.02006)  max|diff| 1.49e-06
+stratified_B1024_s0    Sat 0.748380 (colab 0.748380)  test PR-AUC 0.02461 (colab 0.02461)  max|diff| 1.14e-06
+stratified_B1024_s1    Sat 0.710717 (colab 0.710717)  test PR-AUC 0.07433 (colab 0.07432)  max|diff| 7.42e-06
+stratified_B1024_s2    Sat 0.750596 (colab 0.750596)  test PR-AUC 0.02181 (colab 0.02181)  max|diff| 3.56e-07
+stratified_B1024_s3    Sat 0.744271 (colab 0.744271)  test PR-AUC 0.04628 (colab 0.04627)  max|diff| 2.45e-06
+stratified_B1024_s4    Sat 0.748785 (colab 0.748785)  test PR-AUC 0.01913 (colab 0.01912)  max|diff| 4.83e-06
+uniform_B1024_s0       Sat 0.547811 (colab 0.547811)  test PR-AUC 0.02242 (colab 0.02242)  max|diff| 5.65e-07
+uniform_B1024_s1       Sat 0.516311 (colab 0.516311)  test PR-AUC 0.05686 (colab 0.05684)  max|diff| 2.23e-05
+uniform_B1024_s2       Sat 0.568172 (colab 0.568172)  test PR-AUC 0.05042 (colab 0.05039)  max|diff| 2.91e-05
+uniform_B1024_s3       Sat 0.558279 (colab 0.558279)  test PR-AUC 0.06873 (colab 0.06871)  max|diff| 2.22e-05
+uniform_B1024_s4       Sat 0.553317 (colab 0.553317)  test PR-AUC 0.11572 (colab 0.11572)  max|diff| 7.19e-06
+uniform_B8192_s0       Sat 0.674046 (colab 0.674046)  test PR-AUC 0.02666 (colab 0.02666)  max|diff| 7.78e-07
+uniform_B8192_s1       Sat 0.699599 (colab 0.699599)  test PR-AUC 0.02181 (colab 0.02181)  max|diff| 5.52e-06
+uniform_B8192_s2       Sat 0.694445 (colab 0.694445)  test PR-AUC 0.03069 (colab 0.03069)  max|diff| 2.18e-06
+uniform_B8192_s3       Sat 0.672630 (colab 0.672630)  test PR-AUC 0.02829 (colab 0.02828)  max|diff| 8.38e-06
+uniform_B8192_s4       Sat 0.692964 (colab 0.692964)  test PR-AUC 0.02942 (colab 0.02941)  max|diff| 3.86e-07
+max |brute force - colab| over runs: {'A1': '4.83e-08', 'A2': '4.89e-08', 'Sat': '6.25e-08', 'val_pr_auc': '8.60e-06', 'val_roc_auc': '4.55e-09', 'test_pr_auc': '6.08e-05', 'test_roc_auc': '3.84e-09'}

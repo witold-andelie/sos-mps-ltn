@@ -1,0 +1,16 @@
+p=1 none     B=     0  A_rule 0.9967  A_pos 0.914  A_neg 0.753  Sat 0.8881 +- 0.0165  minus exact +0.0242 [+0.0104, +0.0379]  violation -17.8 %  | test PR-AUC 0.0271 +- 0.0019 +0.0012 [-0.0045, +0.0070] | step 3.2 ms
+p=1 exact    B=     0  A_rule 0.9987  A_pos 0.800  A_neg 0.793  Sat 0.8640 +- 0.0231                                                                | test PR-AUC 0.0259 +- 0.0041 | step 37.4 ms
+p=1 uniform  B=  1024  A_rule 0.9988  A_pos 0.796  A_neg 0.790  Sat 0.8616 +- 0.0222  minus exact -0.0024 [-0.0078, +0.0030]  violation +1.8 %  | test PR-AUC 0.0261 +- 0.0032 +0.0002 [-0.0034, +0.0038] | step 3.7 ms
+p=1 uniform  B=  8192  A_rule 0.9986  A_pos 0.807  A_neg 0.788  Sat 0.8647 +- 0.0263  minus exact +0.0007 [-0.0053, +0.0068]  violation -0.5 %  | test PR-AUC 0.0262 +- 0.0026 +0.0003 [-0.0036, +0.0043] | step 3.9 ms
+p=1 uniform  B= 65536  A_rule 0.9985  A_pos 0.821  A_neg 0.785  Sat 0.8680 +- 0.0307  minus exact +0.0041 [-0.0088, +0.0169]  violation -3.0 %  | test PR-AUC 0.0249 +- 0.0039 -0.0010 [-0.0039, +0.0019] | step 5.6 ms
+p=2 none     B=     0  A_rule 0.9593  A_pos 0.914  A_neg 0.753  Sat 0.8757 +- 0.0174  minus exact +0.0097 [-0.0017, +0.0211]  violation -7.2 %  | test PR-AUC 0.0271 +- 0.0019 +0.0004 [-0.0073, +0.0082] | step 3.2 ms
+p=2 exact    B=     0  A_rule 0.9760  A_pos 0.830  A_neg 0.792  Sat 0.8660 +- 0.0246                                                                | test PR-AUC 0.0266 +- 0.0058 | step 37.8 ms
+p=2 uniform  B=  1024  A_rule 0.9752  A_pos 0.783  A_neg 0.785  Sat 0.8477 +- 0.0193  minus exact -0.0183 [-0.0322, -0.0044]  violation +13.7 %  | test PR-AUC 0.0255 +- 0.0040 -0.0011 [-0.0060, +0.0037] | step 3.7 ms
+p=2 uniform  B=  8192  A_rule 0.9750  A_pos 0.827  A_neg 0.786  Sat 0.8625 +- 0.0229  minus exact -0.0035 [-0.0098, +0.0028]  violation +2.6 %  | test PR-AUC 0.0289 +- 0.0061 +0.0023 [-0.0020, +0.0066] | step 3.9 ms
+p=2 uniform  B= 65536  A_rule 0.9766  A_pos 0.821  A_neg 0.793  Sat 0.8633 +- 0.0200  minus exact -0.0027 [-0.0141, +0.0087]  violation +2.0 %  | test PR-AUC 0.0273 +- 0.0046 +0.0006 [-0.0034, +0.0046] | step 5.6 ms
+p=6 none     B=     0  A_rule 0.6975  A_pos 0.914  A_neg 0.753  Sat 0.7884 +- 0.0189  minus exact -0.0254 [-0.0339, -0.0169]  violation +13.6 %  | test PR-AUC 0.0271 +- 0.0019 -0.0046 [-0.0137, +0.0045] | step 3.2 ms
+p=6 exact    B=     0  A_rule 0.8426  A_pos 0.766  A_neg 0.833  Sat 0.8138 +- 0.0145                                                                | test PR-AUC 0.0317 +- 0.0070 | step 51.0 ms
+p=6 uniform  B=  1024  A_rule 0.8433  A_pos 0.545  A_neg 0.851  Sat 0.7464 +- 0.0120  minus exact -0.0675 [-0.0776, -0.0573]  violation +36.2 %  | test PR-AUC 0.0431 +- 0.0070 +0.0113 [-0.0001, +0.0228] | step 3.7 ms
+p=6 uniform  B=  8192  A_rule 0.8477  A_pos 0.648  A_neg 0.823  Sat 0.7728 +- 0.0156  minus exact -0.0410 [-0.0534, -0.0286]  violation +22.0 %  | test PR-AUC 0.0431 +- 0.0064 +0.0114 [+0.0052, +0.0175] | step 4.0 ms
+p=6 uniform  B= 65536  A_rule 0.8516  A_pos 0.698  A_neg 0.822  Sat 0.7906 +- 0.0134  minus exact -0.0233 [-0.0290, -0.0175]  violation +12.5 %  | test PR-AUC 0.0346 +- 0.0037 +0.0029 [-0.0058, +0.0116] | step 5.7 ms
+largest differences: recursion - enumeration 4.7e-14 (15 exact runs), recomputed - logged A_rule 3.9e-14, test PR-AUC 0.0e+00

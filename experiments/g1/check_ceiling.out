@@ -1,0 +1,2 @@
+C=3: 1/C = 0.3333; exact maximum over all same-class triples 0.2754; over the 2,000 test triples 0.2812; largest |cosine| between two classes 0.445; mean within-class lambda_max 0.931
+C=6: 1/C = 0.1667; exact maximum over all same-class triples 0.1452; over the 2,000 test triples 0.1565; largest |cosine| between two classes 0.419; mean within-class lambda_max 0.938

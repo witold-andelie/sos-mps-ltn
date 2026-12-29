@@ -1,0 +1,6 @@
+rows (20631, 26) (13096, 26) 100 engines 100 100
+windows (17731, 30, 14) (100, 30, 14) test RUL > cap: 11
+LSTM 64/64 on raw 30x14 windows: test RMSE (capped truth) 22.467 +- 15.602  seeds [13.236, 13.685, 40.482]
+MLP on 84 block averages (continuous): test RMSE (capped truth) 14.382 +- 0.405  seeds [13.935, 14.489, 14.724]
+MLP on 84 x 10-bin one-hot (the MPS input): test RMSE (capped truth) 12.778 +- 0.286  seeds [12.54, 13.096, 12.699]
+peak GPU 0.12 GB

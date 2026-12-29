@@ -1,0 +1,127 @@
+{
+  "quick": true,
+  "E_target": 200000,
+  "D": 1440.0,
+  "K": 3,
+  "d": 8,
+  "q": 2,
+  "m": 2,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_limit_bytes": 7000000000,
+  "max_cuda_memory_allocated_bytes": 1933941760,
+  "results": [
+    {
+      "status": "OK",
+      "chunk_size": 100000,
+      "wall_time_sec": 0.2986436000001049,
+      "forward_p2_only_time_sec": 0.15611330000001544,
+      "peak_gpu_memory_bytes": 136524288,
+      "N_w": 3365,
+      "Z": 97.71603393554688,
+      "Z2": 5.977688789367676,
+      "forall1": 0.029038940248305164,
+      "forall2": 0.02855849266052246,
+      "p1_wall_time_sec": 0.15523989999996957,
+      "p1_peak_gpu_memory_bytes": 75724288,
+      "ratio_to_p1": 1.923755426279993,
+      "ratio_forward_p2_only_to_p1": 1.0056261309112287,
+      "E": 200000,
+      "chi": 2,
+      "with_grad": false,
+      "chunk_attempts": [
+        {
+          "chunk_size": 100000,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "status": "OK",
+      "chunk_size": 100000,
+      "wall_time_sec": 0.676383800000167,
+      "forward_p2_only_time_sec": null,
+      "peak_gpu_memory_bytes": 173100544,
+      "N_w": 3365,
+      "Z": 97.71603393554688,
+      "Z2": 5.977688789367676,
+      "forall1": 0.029038940248305164,
+      "forall2": 0.02855849266052246,
+      "grad_U_norm": 0.005203955341130495,
+      "grad_Theta_norms": [
+        0.002343465806916356,
+        0.0035277388524264097,
+        0.0026496676728129387
+      ],
+      "p1_wall_time_sec": 0.28638530000011997,
+      "p1_peak_gpu_memory_bytes": 101897216,
+      "ratio_to_p1": 2.3617965028228878,
+      "ratio_forward_p2_only_to_p1": null,
+      "E": 200000,
+      "chi": 2,
+      "with_grad": true,
+      "chunk_attempts": [
+        {
+          "chunk_size": 100000,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "status": "OK",
+      "chunk_size": 100000,
+      "wall_time_sec": 1.9337622999998985,
+      "forward_p2_only_time_sec": 1.6842537999998513,
+      "peak_gpu_memory_bytes": 1792773632,
+      "N_w": 3365,
+      "Z": 106.1578598022461,
+      "Z2": 4.663619041442871,
+      "forall1": 0.031547655216120685,
+      "forall2": 0.03134596347808838,
+      "p1_wall_time_sec": 0.2499104000000898,
+      "p1_peak_gpu_memory_bytes": 165045760,
+      "ratio_to_p1": 7.737822435557718,
+      "ratio_forward_p2_only_to_p1": 6.7394306119283,
+      "E": 200000,
+      "chi": 4,
+      "with_grad": false,
+      "chunk_attempts": [
+        {
+          "chunk_size": 100000,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "status": "OK",
+      "chunk_size": 100000,
+      "wall_time_sec": 4.02638960000013,
+      "forward_p2_only_time_sec": null,
+      "peak_gpu_memory_bytes": 1933941760,
+      "N_w": 3365,
+      "Z": 106.1578598022461,
+      "Z2": 4.663619041442871,
+      "forall1": 0.031547655216120685,
+      "forall2": 0.03134596347808838,
+      "grad_U_norm": 0.005046243313699961,
+      "grad_Theta_norms": [
+        0.0017271495889872313,
+        0.0035804540384560823,
+        0.003655672073364258
+      ],
+      "p1_wall_time_sec": 0.45398870000008174,
+      "p1_peak_gpu_memory_bytes": 213847552,
+      "ratio_to_p1": 8.86892030572436,
+      "ratio_forward_p2_only_to_p1": null,
+      "E": 200000,
+      "chi": 4,
+      "with_grad": true,
+      "chunk_attempts": [
+        {
+          "chunk_size": 100000,
+          "status": "OK"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+K=3 D=    60  small budget     93  large budget     63  pooled     85  95% [57, 122]  n ST 21 KN 40
+K=3 D=   360  small budget     57  large budget     69  pooled     59  95% [32, 94]  n ST 10 KN 28
+K=3 D=  1440  small budget     64  large budget     25  pooled     51  95% [21, 124]  n ST 6 KN 6
+K=3 D=  4320  small budget     69  large budget     76  pooled     71  95% [32, 151]  n ST 7 KN 8
+K=3 D= 10080  small budget    143  large budget     98  pooled    127  95% [63, 265]  n ST 9 KN 8
+K=4 D=    60  small budget    502  large budget    448  pooled    465  95% [150, 1442]  n ST 4 KN 4
+K=4 D=   360  small budget    190  large budget    115  pooled    151  95% [49, 469]  n ST 4 KN 4
+K=4 D=  1440  small budget     88  large budget    374  pooled    300  95% [97, 929]  n ST 4 KN 4
+K=4 D=  4320  small budget    229  large budget    485  pooled    379  95% [157, 915]  n ST 6 KN 6
+K=4 D= 10080  small budget    394  large budget    192  pooled    317  95% [129, 837]  n ST 6 KN 5
+smallest pooled 51.39218629215821 smallest lower limit 21.303192098559396

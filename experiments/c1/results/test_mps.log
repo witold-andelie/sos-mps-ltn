@@ -1,0 +1,9 @@
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+PASS  kind=born y_site=5  Z_rel=1.240e-15  joint=9.714e-17  cond=9.437e-16  amp=2.711e-19  max=1.240e-15
+PASS  kind=born y_site=3  Z_rel=1.240e-15  joint=9.714e-17  cond=1.332e-15  amp=1.897e-19  max=1.332e-15
+PASS  kind=nn   y_site=5  Z_rel=7.440e-16  joint=3.036e-18  cond=2.220e-16  amp=3.411e-13  max=3.411e-13
+PASS  kind=nn   y_site=3  Z_rel=7.440e-16  joint=3.036e-18  cond=3.331e-16  amp=2.842e-13  max=2.842e-13
+Z_brute (last born/end) reference printed above
+OVERALL PASS  max_err=3.411e-13  tol=1e-08
+torch.cuda.max_memory_allocated() = 9323008 (0.0087 GiB)
+host RSS = 941559808 (0.8769 GiB)  peak working set = 941563904 (0.8769 GiB)

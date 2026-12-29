@@ -1,0 +1,18 @@
+{
+  "ncp/JF17K-3": 0.003,
+  "ncp/JF17K-4": 0.003,
+  "ncp/WikiPeople-3": 0.003,
+  "ncp/WikiPeople-4": 0.001,
+  "formn/JF17K-3": 0.001,
+  "formn/JF17K-4": 0.003,
+  "formn/WikiPeople-3": 0.001,
+  "formn/WikiPeople-4": 0.003,
+  "mlp/JF17K-3": 0.003,
+  "mlp/JF17K-4": 0.003,
+  "mlp/WikiPeople-3": 0.003,
+  "mlp/WikiPeople-4": 0.003,
+  "forms/JF17K-3": 0.003,
+  "forms/JF17K-4": 0.003,
+  "forms/WikiPeople-3": 0.003,
+  "forms/WikiPeople-4": 0.001
+}

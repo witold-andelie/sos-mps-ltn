@@ -1,0 +1,143 @@
+=== ncp JF17K-3
+dataset=JF17K-3 model=ncp n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.001 loss=l2 tau=0.1 ls=0.1 seed=0 split_cut=0
+n_params=2222528
+epoch 1/2  loss=9.35366  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0004
+  valid MRR=0.0004 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=9.35359  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0004
+  valid MRR=0.0004 H1=0.0000 H3=0.0000 H10=0.0000
+wrote ckpt_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.1_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0002
+TEST MRR=0.0014 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.1_s0_quick.json
+torch.cuda.max_memory_allocated() 65265664
+  done results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.1_s0_quick.json: valid 0.0004 test 0.0014 stopped=max_epochs 3s
+dataset=JF17K-3 model=ncp n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.003 loss=l2 tau=0.1 ls=0.1 seed=0 split_cut=0
+n_params=2222528
+epoch 1/2  loss=9.35366  elapsed=0.0s
+    eval 8/32 facts  running_mrr=0.0004
+  valid MRR=0.0004 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=9.35337  elapsed=0.0s
+    eval 8/32 facts  running_mrr=0.0003
+  valid MRR=0.0004 H1=0.0000 H3=0.0000 H10=0.0000
+wrote ckpt_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0002
+TEST MRR=0.0012 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s0_quick.json
+torch.cuda.max_memory_allocated() 65265664
+  done results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s0_quick.json: valid 0.0004 test 0.0012 stopped=max_epochs 0s
+  chosen lr 0.001 (valid 0.0004 vs [0.0004, 0.0004])
+=== formn JF17K-3
+dataset=JF17K-3 model=formn n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=32 dr=16 chi=8 q=2 m=1 lr=0.001 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=377256
+epoch 1/2  loss=9.35403  elapsed=0.1s
+    eval 8/32 facts  running_mrr=0.0006
+  valid MRR=0.0008 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=9.34875  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0007
+  valid MRR=0.0008 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+wrote ckpt_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.001_l2_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0003
+TEST MRR=0.0006 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.001_l2_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 39663616
+  done results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.001_l2_t0.05_s0_quick.json: valid 0.0008 test 0.0006 stopped=max_epochs 0s
+dataset=JF17K-3 model=formn n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=32 dr=16 chi=8 q=2 m=1 lr=0.003 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=377256
+epoch 1/2  loss=9.35391  elapsed=0.1s
+    eval 8/32 facts  running_mrr=0.0007
+  valid MRR=0.0008 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=9.33823  elapsed=0.1s
+    eval 8/32 facts  running_mrr=0.0008
+  valid MRR=0.0014 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+wrote ckpt_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.003_l2_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0003
+TEST MRR=0.0005 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.003_l2_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 39663616
+  done results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.003_l2_t0.05_s0_quick.json: valid 0.0014 test 0.0005 stopped=max_epochs 0s
+  chosen lr 0.003 (valid 0.0014 vs [0.0008, 0.0014])
+=== mlp JF17K-3
+dataset=JF17K-3 model=mlp n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.001 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=757889
+epoch 1/2  loss=9.35610  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0004
+  valid MRR=0.0003 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=9.32268  elapsed=0.5s
+    eval 8/32 facts  running_mrr=0.0012
+  valid MRR=0.0006 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+wrote ckpt_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0005
+TEST MRR=0.0003 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 818491904
+  done results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.05_s0_quick.json: valid 0.0006 test 0.0003 stopped=max_epochs 1s
+dataset=JF17K-3 model=mlp n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.003 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=757889
+epoch 1/2  loss=9.35573  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0014
+  valid MRR=0.0008 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=9.24728  elapsed=0.4s
+    eval 8/32 facts  running_mrr=0.0054
+  valid MRR=0.0062 H1=0.0000 H3=0.0104 H10=0.0104
+  new best valid MRR
+wrote ckpt_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0005
+TEST MRR=0.0006 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 818491904
+  done results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.05_s0_quick.json: valid 0.0062 test 0.0006 stopped=max_epochs 0s
+  chosen lr 0.003 (valid 0.0062 vs [0.0006, 0.0062])
+=== forms JF17K-3
+dataset=JF17K-3 model=forms n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=32 dr=16 chi=8 q=2 m=4 lr=0.001 loss=l1 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=383520
+epoch 1/2  loss=0.00091  elapsed=0.1s
+    eval 8/32 facts  running_mrr=0.0002
+  valid MRR=0.0003 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=0.00089  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0002
+  valid MRR=0.0003 H1=0.0000 H3=0.0000 H10=0.0000
+wrote ckpt_uniform\u_forms_JF17K-3_d32_chi8_m4_lr0.001_l1_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0004
+TEST MRR=0.0004 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_forms_JF17K-3_d32_chi8_m4_lr0.001_l1_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 117486592
+  done results_uniform\u_forms_JF17K-3_d32_chi8_m4_lr0.001_l1_t0.05_s0_quick.json: valid 0.0003 test 0.0004 stopped=max_epochs 0s
+dataset=JF17K-3 model=forms n_ent=11541 n_rel=104 K=3 train=128 valid=32 test=32 device=cuda
+hparams d=32 dr=16 chi=8 q=2 m=4 lr=0.003 loss=l1 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=383520
+epoch 1/2  loss=0.00091  elapsed=0.1s
+    eval 8/32 facts  running_mrr=0.0007
+  valid MRR=0.0009 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=0.00088  elapsed=0.2s
+    eval 8/32 facts  running_mrr=0.0047
+  valid MRR=0.0015 H1=0.0000 H3=0.0000 H10=0.0104
+  new best valid MRR
+wrote ckpt_uniform\u_forms_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0003
+TEST MRR=0.0004 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results_uniform\u_forms_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 117486592
+  done results_uniform\u_forms_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_quick.json: valid 0.0015 test 0.0004 stopped=max_epochs 0s
+  chosen lr 0.003 (valid 0.0015 vs [0.0003, 0.0015])
+all done in 5s
+torch.cuda.max_memory_allocated() 117486592

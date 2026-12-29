@@ -1,0 +1,24 @@
+
+--- Testing random_multigraph_0_D20 (E=250, D=20.0) ---
+  Validity: 10700 walks valid. Active (e,k)=535, variable=503, max_const_err=4.34e-16, max_z=2.8644 (2.05s)
+  Largest z details: {'k': 1, 'edge': 184, 'c_k': 3.0, 'exact_M': 0.08741753566579398, 'mean_est': 0.08708197349780455, 'se': 0.00011714979588840695, 'z': 2.864385425895842}
+
+--- Testing random_multigraph_1_D60 (E=250, D=60.0) ---
+  Validity: 11260 walks valid. Active (e,k)=563, variable=548, max_const_err=1.44e-15, max_z=3.5924 (0.31s)
+  Largest z details: {'k': 2, 'edge': 185, 'c_k': 4.0, 'exact_M': 0.1035620640930104, 'mean_est': 0.10541751592907983, 'se': 0.0005164869519603627, 'z': 3.5924466804571376}
+
+Dataset summary: E_full=5,078,345, total_positives=5,177
+
+--- Testing real_slice_2539172_2540672 (E=1500, D=1440.0) ---
+  Validity: 80 walks valid. Active (e,k)=4, variable=3, max_const_err=5.20e-18, max_z=0.3794 (0.04s)
+  Largest z details: {'k': 2, 'edge': 804, 'c_k': 2.0, 'exact_M': 0.034525404886004425, 'mean_est': 0.03446686112981969, 'se': 0.00015429285441763687, 'z': 0.3794327119405606}
+
+--- Testing Uniformity (chi-square) on small enumerable graph ---
+  Enumerated 24 total 3-walks on 10-edge graph.
+  Brute-force vs forward_backward max |diff| = 1.11e-16
+  k=1, edge=0: 12 distinct walks, 20000 draws, chi2=12.8128, p=0.3057, obs=[1598..1736] (exp=1666.7)
+  k=2, edge=2: 10 distinct walks, 20000 draws, chi2=2.7050, p=0.9749, obs=[1967..2037] (exp=2000.0)
+  k=3, edge=8: 6 distinct walks, 20000 draws, chi2=2.3788, p=0.7946, obs=[3279..3386] (exp=3333.3)
+
+ALL TESTS PASSED: True in 2.53s
+torch.cuda.max_memory_allocated() = 0

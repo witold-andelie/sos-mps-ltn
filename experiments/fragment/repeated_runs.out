@@ -1,0 +1,36 @@
+two premises, 1,000 steps, runs per seed [5, 5, 5, 4, 4]: largest difference with the same seed in Sat 0.0111, clause 0.0243, labeled laundering transfers 0.0731, other labeled transfers 0.0202
+   seed 0: aml_clause_train 0.7975  shift_noise 0.7913  equal_time 0.7976  share_over_time 0.7951  exact_networks 0.7925
+   seed 1: aml_clause_train 0.8208  shift_noise 0.8224  equal_time 0.8212  share_over_time 0.8311  exact_networks 0.8320
+   seed 2: aml_clause_train 0.7998  shift_noise 0.7948  equal_time 0.7986  share_over_time 0.7939  exact_networks 0.8006
+   seed 3: aml_clause_train 0.8309  shift_noise 0.8330  equal_time 0.8313  exact_networks 0.8324
+   seed 4: aml_clause_train 0.8201  shift_noise 0.8192  equal_time 0.8198  exact_networks 0.8194
+two premises, 2,000 steps, runs per seed [3, 3, 3, 2, 2]: largest difference with the same seed in Sat 0.0126, clause 0.0101, labeled laundering transfers 0.0416, other labeled transfers 0.0110
+   seed 0: equal_time 0.8085  share_over_time 0.8034  exact_networks 0.7994
+   seed 1: equal_time 0.8316  share_over_time 0.8440  exact_networks 0.8442
+   seed 2: equal_time 0.8102  share_over_time 0.8038  exact_networks 0.8118
+   seed 3: equal_time 0.8427  exact_networks 0.8456
+   seed 4: equal_time 0.8276  exact_networks 0.8287
+two premises, 5,000 steps, runs per seed [3, 3, 3, 2, 2]: largest difference with the same seed in Sat 0.0121, clause 0.0210, labeled laundering transfers 0.0529, other labeled transfers 0.0183
+   seed 0: equal_time 0.8184  share_over_time 0.8141  exact_networks 0.8159
+   seed 1: equal_time 0.8431  share_over_time 0.8552  exact_networks 0.8550
+   seed 2: equal_time 0.8201  share_over_time 0.8141  exact_networks 0.8216
+   seed 3: equal_time 0.8502  exact_networks 0.8583
+   seed 4: equal_time 0.8399  exact_networks 0.8379
+four premises, 1,000 steps, runs per seed [2, 2, 2, 2, 2]: largest difference with the same seed in Sat 0.0018, clause 0.0056, labeled laundering transfers 0.0092, other labeled transfers 0.0053
+   seed 0: long_clause 0.8452  exact_networks 0.8459
+   seed 1: long_clause 0.8583  exact_networks 0.8566
+   seed 2: long_clause 0.8299  exact_networks 0.8304
+   seed 3: long_clause 0.8756  exact_networks 0.8774
+   seed 4: long_clause 0.8744  exact_networks 0.8734
+four premises, 2,000 steps, runs per seed [2, 2, 2, 2, 2]: largest difference with the same seed in Sat 0.0052, clause 0.0093, labeled laundering transfers 0.0111, other labeled transfers 0.0129
+   seed 0: long_clause 0.8547  exact_networks 0.8560
+   seed 1: long_clause 0.8712  exact_networks 0.8669
+   seed 2: long_clause 0.8391  exact_networks 0.8386
+   seed 3: long_clause 0.8857  exact_networks 0.8909
+   seed 4: long_clause 0.8820  exact_networks 0.8813
+four premises, 5,000 steps, runs per seed [2, 2, 2, 2, 2]: largest difference with the same seed in Sat 0.0033, clause 0.0042, labeled laundering transfers 0.0212, other labeled transfers 0.0087
+   seed 0: long_clause 0.8679  exact_networks 0.8688
+   seed 1: long_clause 0.8840  exact_networks 0.8821
+   seed 2: long_clause 0.8476  exact_networks 0.8477
+   seed 3: long_clause 0.8969  exact_networks 0.8990
+   seed 4: long_clause 0.8938  exact_networks 0.8905

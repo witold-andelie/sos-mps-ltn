@@ -1,0 +1,19 @@
+PASS  S1 enough  smallest margin 2.00e-05
+PASS  S2 too small  26360 sets, smallest margin -1.11e-16
+PASS  S7 S1 with the constant divided by 2p must fail in some cases  1459 violations
+PASS  S7 S2 without xi must fail  4102 violations
+PASS  S7 S2 with s' in place of B s' must fail  4065 violations
+PASS  S3 products on a Cartesian product  largest deviation 8.9e-16
+PASS  S7 S3 on a restricted set of tuples must fail  228 deviations
+PASS  S4 effect of the constant in the root  margins 0.0e+00, 2.0e-44
+      delta = 1e-09, p = 2: at most 3.16e-05
+      delta = 1e-30, p = 6: at most 1.00e-05
+      delta = 1e-30, p = 2: at most 1.00e-15
+PASS  S5 bi-affine interpolation of the Boolean tables = product connectives  2.2e-16
+S6    chi = 4: r^p [16, 256, 4096]  1 + r + ... + r^p [17, 273, 4369]  (p+1)^3 [8, 27, 64]  two relations [289, 74529, 19088161]
+PASS  S8 estimate from the batch itself  smallest estimate 1.000000, 660 batches with B s_eff < 0.1 among them
+PASS  S9 s_eff does not increase with p  largest relative increase 4.4e-16
+PASS  S9 control: a further premise on the same variable can raise s_eff  2772 of 20000 cases
+PASS  S10 draws in proportion to Y have no variance  6.7e-16
+PASS  S10 control: draws in proportion to the violation can have a large one  largest relative variance 3.6
+ALL PASSED: True

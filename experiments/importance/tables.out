@@ -1,0 +1,27 @@
+(a) trainings of equal length
+four premises, exact                                         1 - Sat 0.122 |       --      | 0.972 0.838 0.824
+four premises, importance sampling                           1 - Sat 0.112 |  -7.4 +- 21.5 | 0.965 0.844 0.855
+four premises, falling rate, exact                           1 - Sat 0.119 |       --      | 0.971 0.846 0.827
+four premises, falling rate, moving average, B = 1,048,576   1 - Sat 0.141 | +19.7 +- 12.5 | 0.955 0.829 0.792
+four premises, falling rate, moving average, B = 65,536      1 - Sat 0.129 | +10.0 +- 20.1 | 0.962 0.821 0.830
+four premises, falling rate, importance sampling             1 - Sat 0.097 | -19.3 +- 18.8 | 0.989 0.861 0.858
+two premises, exact                                          1 - Sat 0.166 |       --      | 0.834 0.814 0.855
+two premises, importance sampling                            1 - Sat 0.192 | +15.7 +-  8.8 | 0.867 0.662 0.896
+
+(b) walks on which all premises hold
+four premises, exact                                             911 (437 to 1,083) | middle transfer too  96 % | laundering transfers  55 %
+four premises, one batch, B = 1,048,576                        1,930 (398 to 5,391) | middle transfer too  82 % | laundering transfers  62 %
+four premises, moving average, B = 1,048,576                   1,150 (587 to 1,818) | middle transfer too  76 % | laundering transfers  63 %
+four premises, importance sampling                               240 (36 to 412) | middle transfer too  86 % | laundering transfers  45 %
+four premises, labels alone                                      151 (26 to 381) | middle transfer too  35 % | laundering transfers  43 %
+four premises, labels alone, then exact                          192 (82 to 562) | middle transfer too  62 % | laundering transfers  46 %
+four premises, labels alone, then one batch                      233 (25 to 507) | middle transfer too  50 % | laundering transfers  48 %
+four premises, labels alone, then moving average                 239 (65 to 526) | middle transfer too  65 % | laundering transfers  47 %
+four premises, falling rate, exact                             1,438 (778 to 2,042) | middle transfer too  96 % | laundering transfers  57 %
+four premises, falling rate, moving average, B = 1,048,576     2,401 (1,575 to 3,445) | middle transfer too  78 % | laundering transfers  67 %
+four premises, falling rate, moving average, B = 65,536        1,090 (233 to 1,920) | middle transfer too  84 % | laundering transfers  56 %
+four premises, falling rate, importance sampling                 280 (86 to 442) | middle transfer too  92 % | laundering transfers  45 %
+two premises, exact                                            7,881 (5,509 to 10,153) | middle transfer too   6 % | laundering transfers  49 %
+two premises, importance sampling                              2,307 (1,236 to 4,139) | middle transfer too   5 % | laundering transfers  36 %
+two premises, labels alone, then exact                         7,060 (2,838 to 14,060) | middle transfer too   5 % | laundering transfers  47 %
+two premises, labels alone, then moving average                7,497 (1,960 to 12,686) | middle transfer too   5 % | laundering transfers  47 %

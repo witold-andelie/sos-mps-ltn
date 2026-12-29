@@ -1,0 +1,6 @@
+embeddings per position identical: True (60, 8) norms 2.3841858e-07
+C = 3, all same-class triples: 24000 triples, largest mean 0.27535 (attained: 0.27535), largest single value there 0.940
+C = 3, same-class test triples: 2000 triples, largest mean 0.28122 (attained: 0.28122), largest single value there 0.938
+embeddings per position identical: True (60, 8) norms 2.3841858e-07
+C = 6, all same-class triples: 6000 triples, largest mean 0.14516 (attained: 0.14516), largest single value there 0.951
+C = 6, same-class test triples: 2000 triples, largest mean 0.15654 (attained: 0.15654), largest single value there 0.951

@@ -1,0 +1,18 @@
+kg_prep.py quick=False
+JF17K-3: train=27635 valid=3454 test=3455 n_ent=11541 n_rel=104 K=3 sep=space
+JF17K-3: counts match expected (27635, 3454, 3455, 11541, 104)
+JF17K-3: relations with >=30 train and >=10 test: 22/104; train rel min/max 1/6985
+wrote prep\JF17K-3.npz keys=['train', 'valid', 'test', 'n_ent', 'n_rel', 'K', 'n_train_rel', 'n_valid_rel', 'n_test_rel']
+JF17K-4: train=7607 valid=951 test=951 n_ent=6536 n_rel=23 K=4 sep=tab
+JF17K-4: counts match expected (7607, 951, 951, 6536, 23)
+JF17K-4: relations with >=30 train and >=10 test: 10/23; train rel min/max 2/2287
+wrote prep\JF17K-4.npz keys=['train', 'valid', 'test', 'n_ent', 'n_rel', 'K', 'n_train_rel', 'n_valid_rel', 'n_test_rel']
+WikiPeople-3: train=20656 valid=2582 test=2582 n_ent=12270 n_rel=66 K=3 sep=space
+WikiPeople-3: counts match expected (20656, 2582, 2582, 12270, 66)
+WikiPeople-3: relations with >=30 train and >=10 test: 16/66; train rel min/max 1/9783
+wrote prep\WikiPeople-3.npz keys=['train', 'valid', 'test', 'n_ent', 'n_rel', 'K', 'n_train_rel', 'n_valid_rel', 'n_test_rel']
+WikiPeople-4: train=12150 valid=1519 test=1519 n_ent=9528 n_rel=50 K=4 sep=tab
+WikiPeople-4: counts match expected (12150, 1519, 1519, 9528, 50)
+WikiPeople-4: relations with >=30 train and >=10 test: 12/50; train rel min/max 1/7846
+wrote prep\WikiPeople-4.npz keys=['train', 'valid', 'test', 'n_ent', 'n_rel', 'K', 'n_train_rel', 'n_valid_rel', 'n_test_rel']
+done

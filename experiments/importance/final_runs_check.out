@@ -1,0 +1,8 @@
+clause4 B=1024, proposal 0 steps old: batch mean / exact mean 1.0000 +- 0.0001 (standard error), relative sd of one batch 0.001; gradient on exact gradient 0.9973 +- 0.0047, sd 0.094; uniform batches 2.3847, sd 1.710
+clause4 B=1024, proposal 10 steps old: batch mean / exact mean 0.9997 +- 0.0003 (standard error), relative sd of one batch 0.007; gradient on exact gradient 0.9986 +- 0.0065, sd 0.130; uniform batches -0.0247, sd 2.098
+clause4 B=1024, proposal 100 steps old: batch mean / exact mean 0.9998 +- 0.0014 (standard error), relative sd of one batch 0.028; gradient on exact gradient 0.9982 +- 0.0028, sd 0.055; uniform batches 0.6263, sd 0.594
+clause4 B=16384, proposal 100 steps old: batch mean / exact mean 1.0005 +- 0.0003 (standard error), relative sd of one batch 0.006; gradient on exact gradient 0.9974 +- 0.0020, sd 0.040; uniform batches 0.6041, sd 2.110
+clause B=1024, proposal 0 steps old: batch mean / exact mean 0.9999 +- 0.0001 (standard error), relative sd of one batch 0.003; gradient on exact gradient 0.9961 +- 0.0103, sd 0.205; uniform batches 0.9322, sd 3.235
+clause B=1024, proposal 10 steps old: batch mean / exact mean 0.9998 +- 0.0005 (standard error), relative sd of one batch 0.010; gradient on exact gradient 0.9999 +- 0.0077, sd 0.154; uniform batches 1.0675, sd 3.199
+clause B=1024, proposal 100 steps old: batch mean / exact mean 0.9984 +- 0.0019 (standard error), relative sd of one batch 0.038; gradient on exact gradient 1.0124 +- 0.0117, sd 0.234; uniform batches 1.3211, sd 3.040
+clause B=16384, proposal 100 steps old: batch mean / exact mean 1.0001 +- 0.0003 (standard error), relative sd of one batch 0.006; gradient on exact gradient 0.9953 +- 0.0024, sd 0.048; uniform batches 0.9424, sd 1.324

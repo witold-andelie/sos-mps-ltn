@@ -1,0 +1,78 @@
+p2b_train.py (quick=False, device=cuda, steps=1000, seeds=[0, 1, 2, 3, 4])
+
+=== cfgA: K=3 C=4 N=120 d=8 chi=[1, 4, 4, 4] q=2 m=2 | within_cos=0.811466, between_cos=0.074505 ===
+  [cfgA][seed=0][exact               ] Sat=0.73053 A1=0.58577 A2=0.87530 AUC=0.99959 abs=0.0000 med=14.60ms tot=15.34s
+  [cfgA][seed=0][uniform_masked_B64  ] Sat=0.72254 A1=0.57382 A2=0.87125 AUC=0.99952 abs=0.0110 med=3.23ms tot=3.73s
+  [cfgA][seed=0][uniform_masked_B256 ] Sat=0.72637 A1=0.57351 A2=0.87923 AUC=0.99959 abs=0.0000 med=3.25ms tot=3.78s
+  [cfgA][seed=0][uniform_masked_B1024] Sat=0.73135 A1=0.58872 A2=0.87399 AUC=0.99968 abs=0.0000 med=3.22ms tot=3.74s
+  [cfgA][seed=0][stratified_B64      ] Sat=0.72162 A1=0.57914 A2=0.86410 AUC=0.99931 abs=0.0000 med=3.04ms tot=3.62s
+  [cfgA][seed=0][stratified_B256     ] Sat=0.73253 A1=0.58894 A2=0.87612 AUC=0.99955 abs=0.0000 med=3.75ms tot=4.48s
+  [cfgA][seed=0][stratified_B1024    ] Sat=0.71293 A1=0.53054 A2=0.89532 AUC=0.99916 abs=0.0000 med=3.29ms tot=3.97s
+  [cfgA][seed=1][exact               ] Sat=0.73171 A1=0.58890 A2=0.87451 AUC=0.99960 abs=0.0000 med=14.83ms tot=15.43s
+  [cfgA][seed=1][uniform_masked_B64  ] Sat=0.72413 A1=0.57278 A2=0.87548 AUC=0.99949 abs=0.0130 med=3.24ms tot=3.70s
+  [cfgA][seed=1][uniform_masked_B256 ] Sat=0.73002 A1=0.58002 A2=0.88002 AUC=0.99966 abs=0.0000 med=3.22ms tot=3.67s
+  [cfgA][seed=1][uniform_masked_B1024] Sat=0.73120 A1=0.58143 A2=0.88097 AUC=0.99971 abs=0.0000 med=3.19ms tot=3.62s
+  [cfgA][seed=1][stratified_B64      ] Sat=0.73017 A1=0.57997 A2=0.88037 AUC=0.99966 abs=0.0000 med=2.87ms tot=3.29s
+  [cfgA][seed=1][stratified_B256     ] Sat=0.73277 A1=0.58559 A2=0.87996 AUC=0.99968 abs=0.0000 med=2.96ms tot=3.38s
+  [cfgA][seed=1][stratified_B1024    ] Sat=0.73427 A1=0.58918 A2=0.87936 AUC=0.99969 abs=0.0000 med=3.08ms tot=3.50s
+  [cfgA][seed=2][exact               ] Sat=0.73338 A1=0.58764 A2=0.87912 AUC=0.99966 abs=0.0000 med=14.70ms tot=15.28s
+  [cfgA][seed=2][uniform_masked_B64  ] Sat=0.71190 A1=0.54169 A2=0.88212 AUC=0.99911 abs=0.0130 med=3.19ms tot=3.63s
+  [cfgA][seed=2][uniform_masked_B256 ] Sat=0.69811 A1=0.53469 A2=0.86154 AUC=0.99558 abs=0.0000 med=3.20ms tot=3.63s
+  [cfgA][seed=2][uniform_masked_B1024] Sat=0.73063 A1=0.58935 A2=0.87191 AUC=0.99964 abs=0.0000 med=3.14ms tot=3.54s
+  [cfgA][seed=2][stratified_B64      ] Sat=0.73066 A1=0.58676 A2=0.87456 AUC=0.99966 abs=0.0000 med=2.86ms tot=3.27s
+  [cfgA][seed=2][stratified_B256     ] Sat=0.73280 A1=0.58563 A2=0.87997 AUC=0.99974 abs=0.0000 med=2.98ms tot=3.42s
+  [cfgA][seed=2][stratified_B1024    ] Sat=0.73269 A1=0.58741 A2=0.87797 AUC=0.99962 abs=0.0000 med=3.09ms tot=3.50s
+  [cfgA][seed=3][exact               ] Sat=0.73492 A1=0.59112 A2=0.87873 AUC=0.99970 abs=0.0000 med=14.87ms tot=15.54s
+  [cfgA][seed=3][uniform_masked_B64  ] Sat=0.70607 A1=0.53757 A2=0.87457 AUC=0.99876 abs=0.0130 med=3.15ms tot=3.53s
+  [cfgA][seed=3][uniform_masked_B256 ] Sat=0.72386 A1=0.57517 A2=0.87256 AUC=0.99955 abs=0.0000 med=3.17ms tot=3.57s
+  [cfgA][seed=3][uniform_masked_B1024] Sat=0.72944 A1=0.58766 A2=0.87122 AUC=0.99957 abs=0.0000 med=3.14ms tot=3.54s
+  [cfgA][seed=3][stratified_B64      ] Sat=0.73242 A1=0.58635 A2=0.87848 AUC=0.99967 abs=0.0000 med=2.86ms tot=3.27s
+  [cfgA][seed=3][stratified_B256     ] Sat=0.73010 A1=0.58918 A2=0.87102 AUC=0.99959 abs=0.0000 med=2.99ms tot=3.42s
+  [cfgA][seed=3][stratified_B1024    ] Sat=0.73150 A1=0.58596 A2=0.87704 AUC=0.99970 abs=0.0000 med=3.12ms tot=3.58s
+  [cfgA][seed=4][exact               ] Sat=0.73443 A1=0.59112 A2=0.87774 AUC=0.99973 abs=0.0000 med=14.76ms tot=15.33s
+  [cfgA][seed=4][uniform_masked_B64  ] Sat=0.71867 A1=0.56173 A2=0.87561 AUC=0.99961 abs=0.0180 med=3.18ms tot=3.59s
+  [cfgA][seed=4][uniform_masked_B256 ] Sat=0.73005 A1=0.58112 A2=0.87899 AUC=0.99960 abs=0.0000 med=3.17ms tot=3.58s
+  [cfgA][seed=4][uniform_masked_B1024] Sat=0.73321 A1=0.58796 A2=0.87846 AUC=0.99970 abs=0.0000 med=3.14ms tot=3.54s
+  [cfgA][seed=4][stratified_B64      ] Sat=0.72415 A1=0.58092 A2=0.86738 AUC=0.99904 abs=0.0000 med=2.88ms tot=3.29s
+  [cfgA][seed=4][stratified_B256     ] Sat=0.72961 A1=0.58127 A2=0.87795 AUC=0.99968 abs=0.0000 med=2.91ms tot=3.33s
+  [cfgA][seed=4][stratified_B1024    ] Sat=0.72749 A1=0.56972 A2=0.88526 AUC=0.99969 abs=0.0000 med=3.06ms tot=3.45s
+
+=== cfgB: K=4 C=8 N=64 d=8 chi=[1, 4, 4, 4, 4] q=2 m=2 | within_cos=0.794145, between_cos=0.080774 ===
+  [cfgB][seed=0][exact               ] Sat=0.64577 A1=0.34956 A2=0.94198 AUC=0.99628 abs=0.0000 med=33.64ms tot=35.62s
+  [cfgB][seed=0][uniform_masked_B64  ] Sat=0.49996 A1=0.00008 A2=0.99984 AUC=0.51049 abs=0.8980 med=3.12ms tot=4.77s
+  [cfgB][seed=0][uniform_masked_B256 ] Sat=0.54312 A1=0.09847 A2=0.98777 AUC=0.66239 abs=0.5790 med=3.24ms tot=4.93s
+  [cfgB][seed=0][uniform_masked_B1024] Sat=0.60208 A1=0.23962 A2=0.96455 AUC=0.87772 abs=0.1510 med=3.61ms tot=5.10s
+  [cfgB][seed=0][stratified_B64      ] Sat=0.63472 A1=0.33130 A2=0.93815 AUC=0.98562 abs=0.0000 med=3.23ms tot=4.83s
+  [cfgB][seed=0][stratified_B256     ] Sat=0.64481 A1=0.35274 A2=0.93687 AUC=0.99466 abs=0.0000 med=3.24ms tot=4.83s
+  [cfgB][seed=0][stratified_B1024    ] Sat=0.63837 A1=0.34047 A2=0.93626 AUC=0.98451 abs=0.0000 med=3.37ms tot=4.90s
+  [cfgB][seed=1][exact               ] Sat=0.62894 A1=0.31737 A2=0.94051 AUC=0.94627 abs=0.0000 med=33.80ms tot=35.82s
+  [cfgB][seed=1][uniform_masked_B64  ] Sat=0.49996 A1=0.00009 A2=0.99983 AUC=0.50798 abs=0.8650 med=3.13ms tot=4.80s
+  [cfgB][seed=1][uniform_masked_B256 ] Sat=0.51956 A1=0.04413 A2=0.99500 AUC=0.49701 abs=0.5920 med=3.19ms tot=4.89s
+  [cfgB][seed=1][uniform_masked_B1024] Sat=0.61216 A1=0.27431 A2=0.95002 AUC=0.82276 abs=0.1590 med=3.58ms tot=5.07s
+  [cfgB][seed=1][stratified_B64      ] Sat=0.62824 A1=0.31804 A2=0.93843 AUC=0.91614 abs=0.0000 med=3.20ms tot=4.82s
+  [cfgB][seed=1][stratified_B256     ] Sat=0.63144 A1=0.32314 A2=0.93974 AUC=0.93147 abs=0.0000 med=3.28ms tot=4.87s
+  [cfgB][seed=1][stratified_B1024    ] Sat=0.64067 A1=0.34165 A2=0.93968 AUC=0.98852 abs=0.0000 med=3.36ms tot=4.86s
+  [cfgB][seed=2][exact               ] Sat=0.64219 A1=0.34085 A2=0.94353 AUC=0.90131 abs=0.0000 med=33.68ms tot=35.66s
+  [cfgB][seed=2][uniform_masked_B64  ] Sat=0.49996 A1=0.00011 A2=0.99982 AUC=0.50989 abs=0.8750 med=3.10ms tot=4.76s
+  [cfgB][seed=2][uniform_masked_B256 ] Sat=0.53619 A1=0.08587 A2=0.98651 AUC=0.52976 abs=0.5780 med=3.25ms tot=4.93s
+  [cfgB][seed=2][uniform_masked_B1024] Sat=0.59554 A1=0.22946 A2=0.96162 AUC=0.72959 abs=0.1320 med=3.58ms tot=5.07s
+  [cfgB][seed=2][stratified_B64      ] Sat=0.63646 A1=0.33407 A2=0.93884 AUC=0.98994 abs=0.0000 med=3.28ms tot=4.89s
+  [cfgB][seed=2][stratified_B256     ] Sat=0.64353 A1=0.34758 A2=0.93948 AUC=0.98986 abs=0.0000 med=3.30ms tot=4.93s
+  [cfgB][seed=2][stratified_B1024    ] Sat=0.64327 A1=0.34836 A2=0.93819 AUC=0.99002 abs=0.0000 med=3.43ms tot=4.96s
+  [cfgB][seed=3][exact               ] Sat=0.63396 A1=0.33262 A2=0.93531 AUC=0.98872 abs=0.0000 med=33.70ms tot=35.59s
+  [cfgB][seed=3][uniform_masked_B64  ] Sat=0.49996 A1=0.00010 A2=0.99982 AUC=0.50607 abs=0.8800 med=3.11ms tot=4.75s
+  [cfgB][seed=3][uniform_masked_B256 ] Sat=0.50227 A1=0.00551 A2=0.99904 AUC=0.52813 abs=0.6250 med=3.14ms tot=4.87s
+  [cfgB][seed=3][uniform_masked_B1024] Sat=0.58535 A1=0.21846 A2=0.95225 AUC=0.86296 abs=0.1490 med=3.60ms tot=5.07s
+  [cfgB][seed=3][stratified_B64      ] Sat=0.63322 A1=0.32824 A2=0.93819 AUC=0.89946 abs=0.0000 med=3.19ms tot=4.78s
+  [cfgB][seed=3][stratified_B256     ] Sat=0.62522 A1=0.30705 A2=0.94339 AUC=0.81286 abs=0.0000 med=3.22ms tot=4.81s
+  [cfgB][seed=3][stratified_B1024    ] Sat=0.63235 A1=0.32285 A2=0.94185 AUC=0.90012 abs=0.0000 med=3.35ms tot=4.88s
+  [cfgB][seed=4][exact               ] Sat=0.63825 A1=0.33536 A2=0.94114 AUC=0.88969 abs=0.0000 med=33.57ms tot=35.46s
+  [cfgB][seed=4][uniform_masked_B64  ] Sat=0.49996 A1=0.00009 A2=0.99984 AUC=0.50753 abs=0.8980 med=3.16ms tot=4.81s
+  [cfgB][seed=4][uniform_masked_B256 ] Sat=0.53797 A1=0.08666 A2=0.98929 AUC=0.57440 abs=0.5660 med=3.27ms tot=4.97s
+  [cfgB][seed=4][uniform_masked_B1024] Sat=0.59309 A1=0.23392 A2=0.95227 AUC=0.73440 abs=0.1430 med=3.60ms tot=5.06s
+  [cfgB][seed=4][stratified_B64      ] Sat=0.62824 A1=0.31306 A2=0.94342 AUC=0.88405 abs=0.0000 med=3.19ms tot=4.77s
+  [cfgB][seed=4][stratified_B256     ] Sat=0.64645 A1=0.35604 A2=0.93685 AUC=0.99326 abs=0.0000 med=3.21ms tot=4.80s
+  [cfgB][seed=4][stratified_B1024    ] Sat=0.60839 A1=0.27588 A2=0.94090 AUC=0.95904 abs=0.0000 med=3.35ms tot=4.84s
+
+Completed 70 runs in 510.07s
+torch.cuda.max_memory_allocated() = 1266688000

@@ -1,0 +1,2 @@
+seeds 5 | B * s_eff per seed [0.73, 0.65, 0.52, 1.81, 0.95]
+mean B * s_eff 0.93 | reported share of the violation 0.93 | lower bound 0.52

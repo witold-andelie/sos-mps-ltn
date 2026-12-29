@@ -1,0 +1,112 @@
+{
+  "random_multigraphs": [
+    {
+      "name": "random_multigraph_0_D20",
+      "E": 250,
+      "D": 20.0,
+      "walks_checked": 10700,
+      "active_pairs": 535,
+      "variable_pairs": 503,
+      "max_const_err": 4.3368086899420177e-16,
+      "max_z": 2.864385425895842,
+      "max_z_info": {
+        "k": 1,
+        "edge": 184,
+        "c_k": 3.0,
+        "exact_M": 0.08741753566579398,
+        "mean_est": 0.08708197349780455,
+        "se": 0.00011714979588840695,
+        "z": 2.864385425895842
+      },
+      "passed_validity": true,
+      "passed_unbiased": true,
+      "time_s": 2.452844500003266
+    },
+    {
+      "name": "random_multigraph_1_D60",
+      "E": 250,
+      "D": 60.0,
+      "walks_checked": 11260,
+      "active_pairs": 563,
+      "variable_pairs": 548,
+      "max_const_err": 1.4432899320127035e-15,
+      "max_z": 3.5924466804571376,
+      "max_z_info": {
+        "k": 2,
+        "edge": 185,
+        "c_k": 4.0,
+        "exact_M": 0.1035620640930104,
+        "mean_est": 0.10541751592907983,
+        "se": 0.0005164869519603627,
+        "z": 3.5924466804571376
+      },
+      "passed_validity": true,
+      "passed_unbiased": true,
+      "time_s": 0.576377000004868
+    }
+  ],
+  "real_slice": {
+    "name": "real_slice_2539172_2540672",
+    "E": 1500,
+    "D": 1440.0,
+    "walks_checked": 80,
+    "active_pairs": 4,
+    "variable_pairs": 3,
+    "max_const_err": 5.204170427930421e-18,
+    "max_z": 0.3794327119405606,
+    "max_z_info": {
+      "k": 2,
+      "edge": 804,
+      "c_k": 2.0,
+      "exact_M": 0.034525404886004425,
+      "mean_est": 0.03446686112981969,
+      "se": 0.00015429285441763687,
+      "z": 0.3794327119405606
+    },
+    "passed_validity": true,
+    "passed_unbiased": true,
+    "time_s": 0.05255590000160737
+  },
+  "uniformity": {
+    "max_fb_err": 1.1102230246251565e-16,
+    "chi_square_tests": [
+      {
+        "k": 1,
+        "edge": 0,
+        "num_walks": 12,
+        "n_samples": 20000,
+        "chi2": 12.812800000000001,
+        "p_value": 0.30573665547069134,
+        "obs_min": 1598,
+        "obs_max": 1736,
+        "passed": true
+      },
+      {
+        "k": 2,
+        "edge": 2,
+        "num_walks": 10,
+        "n_samples": 20000,
+        "chi2": 2.705,
+        "p_value": 0.9748528109037428,
+        "obs_min": 1967,
+        "obs_max": 2037,
+        "passed": true
+      },
+      {
+        "k": 3,
+        "edge": 8,
+        "num_walks": 6,
+        "n_samples": 20000,
+        "chi2": 2.3788,
+        "p_value": 0.7946269780739459,
+        "obs_min": 3279,
+        "obs_max": 3386,
+        "passed": true
+      }
+    ]
+  },
+  "dataset_E_full": 5078345,
+  "dataset_positives": 5177,
+  "all_passed": true,
+  "total_time_s": 3.2824172000036924
+}

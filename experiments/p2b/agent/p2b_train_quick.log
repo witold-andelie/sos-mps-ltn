@@ -1,0 +1,20 @@
+p2b_train.py (quick=True, device=cuda, steps=100, seeds=[0, 1])
+
+=== cfgA: K=3 C=4 N=120 d=8 chi=[1, 4, 4, 4] q=2 m=2 | within_cos=0.811466, between_cos=0.074505 ===
+  [cfgA][seed=0][exact               ] Sat=0.65588 A1=0.46292 A2=0.84884 AUC=0.98303 abs=0.0000 med=14.37ms tot=1.80s
+  [cfgA][seed=0][uniform_masked_B64  ] Sat=0.66988 A1=0.48718 A2=0.85258 AUC=0.99392 abs=0.0000 med=3.17ms tot=0.55s
+  [cfgA][seed=0][uniform_masked_B256 ] Sat=0.69862 A1=0.52471 A2=0.87253 AUC=0.99871 abs=0.0000 med=3.14ms tot=0.42s
+  [cfgA][seed=0][uniform_masked_B1024] Sat=0.70779 A1=0.54204 A2=0.87354 AUC=0.99919 abs=0.0000 med=3.09ms tot=0.40s
+  [cfgA][seed=0][stratified_B64      ] Sat=0.64304 A1=0.41946 A2=0.86662 AUC=0.96030 abs=0.0000 med=2.84ms tot=0.38s
+  [cfgA][seed=0][stratified_B256     ] Sat=0.70120 A1=0.53918 A2=0.86321 AUC=0.99811 abs=0.0000 med=2.88ms tot=0.38s
+  [cfgA][seed=0][stratified_B1024    ] Sat=0.67201 A1=0.47185 A2=0.87216 AUC=0.99503 abs=0.0000 med=3.07ms tot=0.40s
+  [cfgA][seed=1][exact               ] Sat=0.67253 A1=0.46938 A2=0.87567 AUC=0.99322 abs=0.0000 med=14.50ms tot=1.56s
+  [cfgA][seed=1][uniform_masked_B64  ] Sat=0.63502 A1=0.39595 A2=0.87409 AUC=0.93854 abs=0.0100 med=3.08ms tot=0.41s
+  [cfgA][seed=1][uniform_masked_B256 ] Sat=0.68502 A1=0.49452 A2=0.87552 AUC=0.99768 abs=0.0000 med=3.05ms tot=0.40s
+  [cfgA][seed=1][uniform_masked_B1024] Sat=0.70893 A1=0.54096 A2=0.87689 AUC=0.99941 abs=0.0000 med=3.12ms tot=0.40s
+  [cfgA][seed=1][stratified_B64      ] Sat=0.67622 A1=0.48116 A2=0.87127 AUC=0.99177 abs=0.0000 med=2.92ms tot=0.38s
+  [cfgA][seed=1][stratified_B256     ] Sat=0.70343 A1=0.53817 A2=0.86869 AUC=0.99921 abs=0.0000 med=2.99ms tot=0.39s
+  [cfgA][seed=1][stratified_B1024    ] Sat=0.72298 A1=0.56528 A2=0.88068 AUC=0.99961 abs=0.0000 med=3.10ms tot=0.40s
+
+Completed 14 runs in 9.90s
+torch.cuda.max_memory_allocated() = 293254144

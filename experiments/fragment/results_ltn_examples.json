@@ -1,0 +1,216 @@
+{
+ "rows": [
+  {
+   "eq": "39",
+   "sentence": "exists d1..d2: sum = n. conjunction of digit atoms",
+   "p": 1.0,
+   "variables": 2,
+   "groundings": 10,
+   "dimension": 11,
+   "error": 0.0
+  },
+  {
+   "eq": "39",
+   "sentence": "exists d1..d2: sum = n. conjunction of digit atoms",
+   "p": 2.5,
+   "variables": 2,
+   "groundings": 6,
+   "dimension": 11,
+   "error": 4.336808689942018e-19
+  },
+  {
+   "eq": "39",
+   "sentence": "exists d1..d2: sum = n. conjunction of digit atoms",
+   "p": 6.0,
+   "variables": 2,
+   "groundings": 2,
+   "dimension": 11,
+   "error": 1.0842021724855044e-19
+  },
+  {
+   "eq": "40",
+   "sentence": "exists d1..d4: sum = n. conjunction of digit atoms",
+   "p": 1.0,
+   "variables": 4,
+   "groundings": 57,
+   "dimension": 11,
+   "error": 3.3881317890172014e-21
+  },
+  {
+   "eq": "40",
+   "sentence": "exists d1..d4: sum = n. conjunction of digit atoms",
+   "p": 2.5,
+   "variables": 4,
+   "groundings": 99,
+   "dimension": 11,
+   "error": 2.168404344971009e-19
+  },
+  {
+   "eq": "40",
+   "sentence": "exists d1..d4: sum = n. conjunction of digit atoms",
+   "p": 6.0,
+   "variables": 4,
+   "groundings": 83,
+   "dimension": 11,
+   "error": 5.421010862427522e-20
+  },
+  {
+   "eq": "42",
+   "sentence": "forall_4 of exists over the other variable",
+   "p": "4 / 1",
+   "variables": 2,
+   "groundings": 160,
+   "dimension": 1,
+   "error": 0.0
+  },
+  {
+   "eq": "42",
+   "sentence": "forall_4 of exists over the other variable",
+   "p": "4 / 6",
+   "variables": 2,
+   "groundings": 160,
+   "dimension": 1,
+   "error": 0.0
+  },
+  {
+   "eq": "43",
+   "sentence": "forall_4 of exists over the other variable",
+   "p": "4 / 1",
+   "variables": 2,
+   "groundings": 160,
+   "dimension": 1,
+   "error": 0.0
+  },
+  {
+   "eq": "43",
+   "sentence": "forall_4 of exists over the other variable",
+   "p": "4 / 6",
+   "variables": 2,
+   "groundings": 160,
+   "dimension": 1,
+   "error": 1.1102230246251565e-16
+  },
+  {
+   "eq": "44",
+   "sentence": "forall (c, x, y : distance). C(x,c) <-> C(y,c)",
+   "p": 4,
+   "variables": 3,
+   "groundings": 312,
+   "dimension": 9,
+   "error": 7.771561172376096e-16
+  },
+  {
+   "eq": "45",
+   "sentence": "forall (c, x, y : distance). not (C(x,c) and C(y,c))",
+   "p": 4,
+   "variables": 3,
+   "groundings": 3776,
+   "dimension": 1,
+   "error": 0.0
+  },
+  {
+   "eq": "45",
+   "sentence": "forall (c, x, y : distance). not (C(x,c) and C(y,c))",
+   "p": 2.5,
+   "variables": 3,
+   "groundings": 3776,
+   "dimension": 1,
+   "error": 0.0
+  },
+  {
+   "eq": "53",
+   "sentence": "forall x, y. F(x,y) -> F(y,x)",
+   "p": 2,
+   "variables": 2,
+   "groundings": 196,
+   "dimension": 441,
+   "error": 0.0
+  },
+  {
+   "eq": "55",
+   "sentence": "forall x, y. (F(x,y) and S(x)) -> S(y)",
+   "p": 2,
+   "variables": 2,
+   "groundings": 196,
+   "dimension": 189,
+   "error": 0.0
+  },
+  {
+   "eq": "59",
+   "sentence": "forall x, y. (C(x) or C(y)) -> F(x,y)",
+   "p": 2,
+   "variables": 2,
+   "groundings": 196,
+   "dimension": 189,
+   "error": 1.1102230246251565e-16
+  },
+  {
+   "eq": "55",
+   "sentence": "the same with the plain connectives",
+   "p": 2,
+   "variables": 2,
+   "groundings": 196,
+   "dimension": 16,
+   "error": 0.0
+  },
+  {
+   "eq": "54",
+   "sentence": "forall_2 x. exists y. F(x,y)",
+   "p": "2 / 1",
+   "variables": 2,
+   "groundings": 196,
+   "dimension": 4,
+   "error": 0.0
+  },
+  {
+   "eq": "54",
+   "sentence": "forall_2 x. exists y. F(x,y)",
+   "p": "2 / 2",
+   "variables": 2,
+   "groundings": 196,
+   "dimension": 16,
+   "error": 0.0
+  }
+ ],
+ "growth": [
+  {
+   "digits": 1,
+   "tuples": "1e2",
+   "guarded": 10,
+   "seconds_value_and_gradient": 0.0004549000004772097
+  },
+  {
+   "digits": 2,
+   "tuples": "1e4",
+   "guarded": 63,
+   "seconds_value_and_gradient": 0.0009436999971512705
+  },
+  {
+   "digits": 4,
+   "tuples": "1e8",
+   "guarded": 6223,
+   "seconds_value_and_gradient": 0.0016905999946175143
+  },
+  {
+   "digits": 8,
+   "tuples": "1e16",
+   "guarded": 62222223,
+   "seconds_value_and_gradient": 0.0025637000071583316
+  },
+  {
+   "digits": 16,
+   "tuples": "1e32",
+   "guarded": 6222222222222223,
+   "seconds_value_and_gradient": 0.00457740000274498
+  }
+ ],
+ "negative_controls": {
+  "sum n + 1": -0.004346752219524804,
+  "S(x), S(y) exchanged": -0.008823697445375922,
+  "F(y,x) read as F(x,y)": 0.01988896364583237,
+  "exponent 1 for 2": 0.015378867096122684,
+  "relation close for distant": -0.024804518385240837
+ },
+ "worst": 7.771561172376096e-16,
+ "passed": true
+}

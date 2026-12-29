@@ -1,0 +1,8 @@
+E_train 3047007, U (3047007, 8), row norms 1.0000..1.0000
+1. N_walks 27440166; count_walks 0.0367 s; c_1 quantiles 50/90/99/99.9 % [8, 39, 131, 11911] max 59864
+   Z exact 1.260365e+06; Z / N_walks 0.045931; forward_backward (no grad) 15.58 s
+2. ST rep 0: N = 2000000, walks valid True, Z_hat 1.260044e+06, rel. error 0.00025, 0.56 s
+2. ST rep 1: N = 2000000, walks valid True, Z_hat 1.259644e+06, rel. error 0.00057, 0.43 s
+2. ST rep 2: N = 2000000, walks valid True, Z_hat 1.260013e+06, rel. error 0.00028, 0.43 s
+3. CT: P(valid tuple) = N_walks / E^K = 9.700e-13; expected valid tuples in 2e9 draws = 0.0019
+peak GPU 5.57 GB

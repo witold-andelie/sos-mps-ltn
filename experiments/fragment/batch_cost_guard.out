@@ -1,0 +1,16 @@
+{'arm': 'exact', 'B': None, 'median_ms': 46.885, 'min_ms': 39.988, 'max_ms': 53.151, 'peak_gb': 0.019}
+{'arm': 'plugin', 'B': 64, 'median_ms': 3.604, 'min_ms': 3.273, 'max_ms': 4.319, 'peak_gb': 0.018}
+{'arm': 'plugin', 'B': 128, 'median_ms': 3.643, 'min_ms': 3.273, 'max_ms': 4.518, 'peak_gb': 0.018}
+{'arm': 'plugin', 'B': 256, 'median_ms': 3.632, 'min_ms': 3.277, 'max_ms': 4.882, 'peak_gb': 0.018}
+{'arm': 'plugin', 'B': 512, 'median_ms': 3.621, 'min_ms': 3.361, 'max_ms': 4.354, 'peak_gb': 0.018}
+{'arm': 'plugin', 'B': 1024, 'median_ms': 3.56, 'min_ms': 3.374, 'max_ms': 4.126, 'peak_gb': 0.018}
+{'arm': 'plugin', 'B': 2048, 'median_ms': 3.754, 'min_ms': 3.511, 'max_ms': 4.165, 'peak_gb': 0.019}
+{'arm': 'plugin', 'B': 4096, 'median_ms': 5.083, 'min_ms': 4.23, 'max_ms': 5.736, 'peak_gb': 0.021}
+{'arm': 'plugin', 'B': 8192, 'median_ms': 5.991, 'min_ms': 5.74, 'max_ms': 7.118, 'peak_gb': 0.025}
+{'arm': 'plugin', 'B': 16384, 'median_ms': 9.486, 'min_ms': 9.078, 'max_ms': 10.545, 'peak_gb': 0.033}
+{'arm': 'plugin', 'B': 32768, 'median_ms': 16.14, 'min_ms': 15.772, 'max_ms': 17.585, 'peak_gb': 0.05}
+{'arm': 'plugin', 'B': 65536, 'median_ms': 30.092, 'min_ms': 29.625, 'max_ms': 30.855, 'peak_gb': 0.082}
+{'arm': 'plugin', 'B': 131072, 'median_ms': 60.266, 'min_ms': 59.784, 'max_ms': 60.817, 'peak_gb': 0.147}
+{'arm': 'plugin', 'B': 262144, 'median_ms': 119.698, 'min_ms': 118.679, 'max_ms': 121.172, 'peak_gb': 0.277}
+{'arm': 'exact', 'B': None, 'median_ms': 65.348, 'min_ms': 53.447, 'max_ms': 71.423, 'peak_gb': 0.019}
+exact step 56.1 ms; break-even batch 122,060 tuples

@@ -1,0 +1,66 @@
+four premises
+   labels first, then exact           violation 0.1038  clause 0.9153  laundering 0.9253  other 0.8480
+   after phase one                    violation 0.1143  clause 0.8935  laundering 0.9282  other 0.8353
+   labels first, then plugin          violation 0.1347  clause 0.8987  laundering 0.8588  other 0.8384
+   labels first, then running         violation 0.1319  clause 0.9083  laundering 0.8524  other 0.8437
+   exact throughout                   violation 0.1220  clause 0.9724  laundering 0.8377  other 0.8239
+   labels alone throughout            violation 0.1048  clause 0.9004  laundering 0.9287  other 0.8566
+   plugin 1,048,576 throughout        violation 0.1400  clause 0.9446  laundering 0.8258  other 0.8096
+   running 1,048,576 throughout       violation 0.1427  clause 0.9396  laundering 0.8401  other 0.7920
+   plugin 65,536 throughout           violation 0.1650  clause 0.9083  laundering 0.7383  other 0.8585
+   running 65,536 throughout          violation 0.2030  clause 0.9647  laundering 0.5400  other 0.8864
+   plugin 1,024 throughout            violation 0.2522  clause 0.9720  laundering 0.3335  other 0.9379
+   running 1,024 throughout           violation 0.2407  clause 0.9948  laundering 0.3487  other 0.9344
+   labels first, then exact minus after phase one: Sat +0.0105 [-0.0003, +0.0213]; A_rule +0.0218 [+0.0103, +0.0333]; A_pos -0.0029 [-0.0054, -0.0005]; A_neg +0.0127 [-0.0152, +0.0406]; violation -9.0 % [-16.7, -1.2]
+   labels first, then exact minus labels first, then plugin: Sat +0.0309 [+0.0051, +0.0567]; A_rule +0.0166 [+0.0085, +0.0248]; A_pos +0.0665 [-0.0132, +0.1462]; A_neg +0.0095 [+0.0030, +0.0160]; violation -21.9 % [-39.3, -4.5]
+   labels first, then exact minus labels first, then running: Sat +0.0280 [-0.0044, +0.0605]; A_rule +0.0070 [-0.0079, +0.0220]; A_pos +0.0728 [-0.0371, +0.1828]; A_neg +0.0043 [-0.0001, +0.0086]; violation -20.2 % [-42.1, +1.6]
+   labels first, then exact minus exact throughout: Sat +0.0181 [+0.0099, +0.0264]; A_rule -0.0571 [-0.0851, -0.0292]; A_pos +0.0875 [+0.0294, +0.1456]; A_neg +0.0241 [-0.0066, +0.0547]; violation -14.8 % [-20.8, -8.8]
+   labels first, then exact minus labels alone throughout: Sat +0.0009 [-0.0022, +0.0041]; A_rule +0.0149 [+0.0019, +0.0279]; A_pos -0.0034 [-0.0052, -0.0016]; A_neg -0.0087 [-0.0142, -0.0031]; violation -0.9 % [-3.9, +2.0]
+   labels first, then exact minus plugin 1,048,576 throughout: Sat +0.0362 [+0.0254, +0.0470]; A_rule -0.0292 [-0.0520, -0.0064]; A_pos +0.0995 [+0.0644, +0.1346]; A_neg +0.0384 [+0.0192, +0.0576]; violation -26.0 % [-32.5, -19.4]
+   labels first, then exact minus running 1,048,576 throughout: Sat +0.0389 [+0.0205, +0.0573]; A_rule -0.0243 [-0.0498, +0.0011]; A_pos +0.0851 [+0.0016, +0.1687]; A_neg +0.0559 [+0.0187, +0.0932]; violation -27.0 % [-36.9, -17.0]
+   labels first, then exact minus plugin 65,536 throughout: Sat +0.0611 [+0.0382, +0.0840]; A_rule +0.0070 [-0.0038, +0.0179]; A_pos +0.1869 [+0.1379, +0.2360]; A_neg -0.0106 [-0.0372, +0.0161]; violation -37.0 % [-48.9, -25.0]
+   labels first, then exact minus running 65,536 throughout: Sat +0.0991 [+0.0750, +0.1233]; A_rule -0.0494 [-0.0828, -0.0160]; A_pos +0.3852 [+0.3143, +0.4561]; A_neg -0.0384 [-0.0676, -0.0093]; violation -48.8 % [-59.6, -38.0]
+   labels first, then exact minus plugin 1,024 throughout: Sat +0.1484 [+0.0720, +0.2248]; A_rule -0.0567 [-0.1137, +0.0002]; A_pos +0.5918 [+0.2409, +0.9427]; A_neg -0.0899 [-0.1714, -0.0085]; violation -56.2 % [-75.5, -36.8]
+   labels first, then exact minus running 1,024 throughout: Sat +0.1369 [+0.0985, +0.1753]; A_rule -0.0794 [-0.1031, -0.0558]; A_pos +0.5766 [+0.4090, +0.7442]; A_neg -0.0865 [-0.1584, -0.0145]; violation -56.6 % [-65.9, -47.3]
+   labels first, then plugin minus labels first, then exact: Sat -0.0309 [-0.0567, -0.0051]; A_rule -0.0166 [-0.0248, -0.0085]; A_pos -0.0665 [-0.1462, +0.0132]; A_neg -0.0095 [-0.0160, -0.0030]; violation +31.3 % [+2.4, +60.3]
+   labels first, then plugin minus after phase one: Sat -0.0204 [-0.0548, +0.0141]; A_rule +0.0052 [-0.0014, +0.0117]; A_pos -0.0694 [-0.1470, +0.0081]; A_neg +0.0032 [-0.0295, +0.0359]; violation +20.2 % [-11.9, +52.2]
+   labels first, then plugin minus labels first, then running: Sat -0.0028 [-0.0292, +0.0236]; A_rule -0.0096 [-0.0221, +0.0029]; A_pos +0.0063 [-0.0734, +0.0861]; A_neg -0.0052 [-0.0144, +0.0039]; violation +2.2 % [-17.6, +22.1]
+   labels first, then plugin minus exact throughout: Sat -0.0127 [-0.0398, +0.0144]; A_rule -0.0738 [-0.0973, -0.0502]; A_pos +0.0210 [-0.0573, +0.0993]; A_neg +0.0145 [-0.0134, +0.0425]; violation +11.7 % [-12.8, +36.2]
+   labels first, then plugin minus labels alone throughout: Sat -0.0299 [-0.0569, -0.0029]; A_rule -0.0017 [-0.0091, +0.0057]; A_pos -0.0699 [-0.1482, +0.0084]; A_neg -0.0182 [-0.0285, -0.0079]; violation +30.2 % [+0.7, +59.7]
+   labels first, then plugin minus plugin 1,048,576 throughout: Sat +0.0053 [-0.0261, +0.0367]; A_rule -0.0459 [-0.0665, -0.0253]; A_pos +0.0330 [-0.0607, +0.1267]; A_neg +0.0289 [+0.0120, +0.0457]; violation -2.8 % [-24.8, +19.1]
+   labels first, then plugin minus running 1,048,576 throughout: Sat +0.0080 [-0.0176, +0.0337]; A_rule -0.0410 [-0.0643, -0.0176]; A_pos +0.0186 [-0.0530, +0.0903]; A_neg +0.0464 [+0.0095, +0.0833]; violation -4.8 % [-23.8, +14.2]
+   labels first, then plugin minus plugin 65,536 throughout: Sat +0.0303 [+0.0005, +0.0600]; A_rule -0.0096 [-0.0176, -0.0016]; A_pos +0.1204 [+0.0348, +0.2061]; A_neg -0.0201 [-0.0491, +0.0090]; violation -18.1 % [-34.8, -1.4]
+   labels first, then plugin minus running 65,536 throughout: Sat +0.0683 [+0.0265, +0.1101]; A_rule -0.0660 [-0.0941, -0.0380]; A_pos +0.3187 [+0.2133, +0.4242]; A_neg -0.0479 [-0.0781, -0.0178]; violation -33.0 % [-51.3, -14.8]
+   labels first, then plugin minus plugin 1,024 throughout: Sat +0.1175 [+0.0513, +0.1838]; A_rule -0.0733 [-0.1291, -0.0176]; A_pos +0.5253 [+0.2009, +0.8497]; A_neg -0.0994 [-0.1821, -0.0167]; violation -44.3 % [-60.5, -28.2]
+   labels first, then plugin minus running 1,024 throughout: Sat +0.1060 [+0.0562, +0.1558]; A_rule -0.0961 [-0.1166, -0.0755]; A_pos +0.5101 [+0.3128, +0.7074]; A_neg -0.0960 [-0.1722, -0.0198]; violation -43.3 % [-57.7, -29.0]
+   labels first, then running minus labels first, then exact: Sat -0.0280 [-0.0605, +0.0044]; A_rule -0.0070 [-0.0220, +0.0079]; A_pos -0.0728 [-0.1828, +0.0371]; A_neg -0.0043 [-0.0086, +0.0001]; violation +30.9 % [-8.1, +69.8]
+   labels first, then running minus after phase one: Sat -0.0175 [-0.0537, +0.0187]; A_rule +0.0147 [+0.0073, +0.0222]; A_pos -0.0758 [-0.1837, +0.0322]; A_neg +0.0084 [-0.0178, +0.0347]; violation +19.3 % [-18.8, +57.4]
+   labels first, then running minus labels first, then plugin: Sat +0.0028 [-0.0236, +0.0292]; A_rule +0.0096 [-0.0029, +0.0221]; A_pos -0.0063 [-0.0861, +0.0734]; A_neg +0.0052 [-0.0039, +0.0144]; violation -0.4 % [-17.6, +16.7]
+   labels first, then running minus exact throughout: Sat -0.0099 [-0.0456, +0.0258]; A_rule -0.0642 [-0.0877, -0.0407]; A_pos +0.0147 [-0.1249, +0.1543]; A_neg +0.0198 [-0.0136, +0.0531]; violation +11.2 % [-20.3, +42.7]
+   labels first, then running minus labels alone throughout: Sat -0.0271 [-0.0593, +0.0051]; A_rule +0.0079 [-0.0031, +0.0188]; A_pos -0.0762 [-0.1846, +0.0321]; A_neg -0.0129 [-0.0211, -0.0048]; violation +29.6 % [-9.6, +68.8]
+   labels first, then running minus plugin 1,048,576 throughout: Sat +0.0082 [-0.0278, +0.0441]; A_rule -0.0363 [-0.0594, -0.0132]; A_pos +0.0267 [-0.1126, +0.1659]; A_neg +0.0341 [+0.0121, +0.0561]; violation -3.6 % [-30.3, +23.1]
+   labels first, then running minus running 1,048,576 throughout: Sat +0.0109 [-0.0238, +0.0455]; A_rule -0.0314 [-0.0536, -0.0091]; A_pos +0.0123 [-0.1236, +0.1482]; A_neg +0.0517 [+0.0142, +0.0891]; violation -5.2 % [-32.3, +21.9]
+   labels first, then running minus plugin 65,536 throughout: Sat +0.0331 [+0.0076, +0.0586]; A_rule -0.0000 [-0.0085, +0.0085]; A_pos +0.1141 [+0.0116, +0.2166]; A_neg -0.0148 [-0.0447, +0.0150]; violation -19.4 % [-34.1, -4.6]
+   labels first, then running minus running 65,536 throughout: Sat +0.0711 [+0.0411, +0.1010]; A_rule -0.0564 [-0.0776, -0.0353]; A_pos +0.3124 [+0.2149, +0.4099]; A_neg -0.0427 [-0.0721, -0.0133]; violation -34.6 % [-46.8, -22.4]
+   labels first, then running minus plugin 1,024 throughout: Sat +0.1203 [+0.0402, +0.2005]; A_rule -0.0638 [-0.1085, -0.0190]; A_pos +0.5190 [+0.1582, +0.8797]; A_neg -0.0942 [-0.1770, -0.0114]; violation -44.3 % [-65.1, -23.5]
+   labels first, then running minus running 1,024 throughout: Sat +0.1088 [+0.0597, +0.1579]; A_rule -0.0865 [-0.1051, -0.0679]; A_pos +0.5038 [+0.2920, +0.7155]; A_neg -0.0908 [-0.1632, -0.0184]; violation -44.2 % [-57.1, -31.4]
+two premises
+   labels first, then exact           violation 0.1539  clause 0.7711  laundering 0.9223  other 0.8449
+   after phase one                    violation 0.1559  clause 0.7641  laundering 0.9273  other 0.8410
+   labels first, then running         violation 0.1546  clause 0.7708  laundering 0.9228  other 0.8424
+   exact throughout                   violation 0.1657  clause 0.8343  laundering 0.8138  other 0.8549
+   labels alone throughout            violation 0.1505  clause 0.7703  laundering 0.9280  other 0.8503
+   plugin 65,536 throughout           violation 0.1798  clause 0.8408  laundering 0.7480  other 0.8718
+   running 65,536 throughout          violation 0.1555  clause 0.8269  laundering 0.8430  other 0.8638
+   labels first, then exact minus after phase one: Sat +0.0020 [-0.0021, +0.0060]; A_rule +0.0070 [+0.0011, +0.0128]; A_pos -0.0050 [-0.0088, -0.0012]; A_neg +0.0039 [-0.0004, +0.0082]; violation -1.3 % [-4.2, +1.5]
+   labels first, then exact minus labels first, then running: Sat +0.0007 [-0.0073, +0.0088]; A_rule +0.0003 [-0.0132, +0.0137]; A_pos -0.0006 [-0.0056, +0.0045]; A_neg +0.0025 [-0.0114, +0.0164]; violation -0.6 % [-6.1, +4.8]
+   labels first, then exact minus exact throughout: Sat +0.0117 [-0.0026, +0.0261]; A_rule -0.0633 [-0.1302, +0.0036]; A_pos +0.1085 [+0.0131, +0.2038]; A_neg -0.0100 [-0.0522, +0.0322]; violation -7.2 % [-16.1, +1.6]
+   labels first, then exact minus labels alone throughout: Sat -0.0034 [-0.0102, +0.0034]; A_rule +0.0008 [-0.0096, +0.0113]; A_pos -0.0057 [-0.0088, -0.0025]; A_neg -0.0054 [-0.0140, +0.0032]; violation +2.2 % [-2.5, +6.9]
+   labels first, then exact minus plugin 65,536 throughout: Sat +0.0259 [-0.0037, +0.0555]; A_rule -0.0698 [-0.1201, -0.0194]; A_pos +0.1743 [+0.0340, +0.3146]; A_neg -0.0269 [-0.0588, +0.0050]; violation -13.8 % [-28.2, +0.5]
+   labels first, then exact minus running 65,536 throughout: Sat +0.0015 [-0.0112, +0.0143]; A_rule -0.0558 [-0.0997, -0.0119]; A_pos +0.0793 [+0.0215, +0.1371]; A_neg -0.0189 [-0.0424, +0.0046]; violation -1.2 % [-9.5, +7.1]
+   labels first, then running minus labels first, then exact: Sat -0.0007 [-0.0088, +0.0073]; A_rule -0.0003 [-0.0137, +0.0132]; A_pos +0.0006 [-0.0045, +0.0056]; A_neg -0.0025 [-0.0164, +0.0114]; violation +0.8 % [-5.0, +6.6]
+   labels first, then running minus after phase one: Sat +0.0012 [-0.0032, +0.0056]; A_rule +0.0067 [-0.0015, +0.0149]; A_pos -0.0045 [-0.0129, +0.0039]; A_neg +0.0014 [-0.0084, +0.0113]; violation -0.6 % [-3.5, +2.3]
+   labels first, then running minus exact throughout: Sat +0.0110 [-0.0005, +0.0226]; A_rule -0.0635 [-0.1250, -0.0020]; A_pos +0.1090 [+0.0110, +0.2071]; A_neg -0.0124 [-0.0521, +0.0272]; violation -6.7 % [-13.4, +0.1]
+   labels first, then running minus labels alone throughout: Sat -0.0042 [-0.0089, +0.0005]; A_rule +0.0005 [-0.0090, +0.0101]; A_pos -0.0051 [-0.0127, +0.0024]; A_neg -0.0079 [-0.0139, -0.0019]; violation +2.9 % [-0.6, +6.4]
+   labels first, then running minus plugin 65,536 throughout: Sat +0.0251 [+0.0029, +0.0474]; A_rule -0.0700 [-0.1230, -0.0171]; A_pos +0.1748 [+0.0315, +0.3182]; A_neg -0.0294 [-0.0696, +0.0108]; violation -13.5 % [-24.0, -3.1]
+   labels first, then running minus running 65,536 throughout: Sat +0.0008 [-0.0050, +0.0066]; A_rule -0.0561 [-0.0988, -0.0134]; A_pos +0.0799 [+0.0201, +0.1396]; A_neg -0.0214 [-0.0462, +0.0035]; violation -0.7 % [-4.4, +3.1]

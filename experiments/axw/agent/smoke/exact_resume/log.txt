@@ -1,0 +1,14 @@
+=== axw_train: method=exact B=1024 seed=0 steps=20 prefix=200000 chunk_size=100000 device=cuda resuming=False ===
+Training prefix: E=200,000, N_w=3,365, |S|=0
+  step=   0 A1=nan A2=0.964244 Sat=0.964244
+  step=  10 loss=0.000402 A1=nan A2=0.999605 Sat=0.999605 dt=3.7134s
+Stopped after step 10 as requested (checkpoint saved).
+=== axw_train: method=exact B=1024 seed=0 steps=20 prefix=200000 chunk_size=100000 device=cuda resuming=True ===
+Training prefix: E=200,000, N_w=3,365, |S|=0
+Resumed from smoke/exact_resume\ckpt.pt at step 10
+  step=  20 loss=0.000219 A1=nan A2=0.999794 Sat=0.999794 dt=3.7160s
+torch.cuda.max_memory_allocated(): 2671399424
+Final train: A1=nan A2=0.999794 Sat=0.999794
+Val  [n_train:n_val]: PR-AUC=0.001073 ROC-AUC=0.511574
+Test [n_val:E]:       PR-AUC=0.001741 ROC-AUC=0.497242
+GPU=NVIDIA GeForce RTX 4060 Laptop GPU torch=2.12.0+cu126 peak_mem=2547.6 MB median_step=3.7218s total=124.80s

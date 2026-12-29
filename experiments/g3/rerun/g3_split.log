@@ -1,0 +1,416 @@
+g3_split.py Parts B and C
+quick=False ckpt_dir=ckpts
+
+[1/64] R1 beta=0 dseed=0 mseed=0
+  R1    beta=0 d0 m0 cut=1  mean|dG|=2.904543e-01  max|dG|=8.858193e-01  bound=3.034903e+00  viol=False  acc 1.0000->0.6675 drop=0.3325  p1=0.562106 sep=False
+  R1    beta=0 d0 m0 cut=2  mean|dG|=2.372906e-02  max|dG|=1.467100e-01  bound=1.574995e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.882066 sep=True
+  R1    beta=0 d0 m0 cut=3  mean|dG|=2.813384e-01  max|dG|=9.806426e-01  bound=3.338831e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.470009 sep=False
+
+[2/64] R1 beta=0 dseed=0 mseed=1
+  R1    beta=0 d0 m1 cut=1  mean|dG|=2.986128e-01  max|dG|=7.799413e-01  bound=3.001850e+00  viol=False  acc 1.0000->0.5725 drop=0.4275  p1=0.551471 sep=False
+  R1    beta=0 d0 m1 cut=2  mean|dG|=2.415065e-02  max|dG|=1.554588e-01  bound=1.579158e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.875874 sep=True
+  R1    beta=0 d0 m1 cut=3  mean|dG|=2.795886e-01  max|dG|=9.799431e-01  bound=3.279521e+00  viol=False  acc 1.0000->0.6636 drop=0.3364  p1=0.464656 sep=False
+
+[3/64] R1 beta=0 dseed=1 mseed=0
+  R1    beta=0 d1 m0 cut=1  mean|dG|=2.899567e-01  max|dG|=9.639520e-01  bound=2.845616e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.657862 sep=False
+  R1    beta=0 d1 m0 cut=2  mean|dG|=3.868197e-04  max|dG|=3.463720e-03  bound=6.805575e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999804 sep=True
+  R1    beta=0 d1 m0 cut=3  mean|dG|=3.007113e-01  max|dG|=9.900878e-01  bound=3.440666e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.499812 sep=False
+
+[4/64] R1 beta=0 dseed=1 mseed=1
+  R1    beta=0 d1 m1 cut=1  mean|dG|=2.924141e-01  max|dG|=9.820281e-01  bound=2.830105e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.665794 sep=False
+  R1    beta=0 d1 m1 cut=2  mean|dG|=5.986224e-04  max|dG|=5.411631e-03  bound=7.935223e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999737 sep=True
+  R1    beta=0 d1 m1 cut=3  mean|dG|=2.975974e-01  max|dG|=9.903739e-01  bound=3.462581e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.499724 sep=False
+
+[5/64] R1 beta=0.03 dseed=0 mseed=0
+  R1    beta=0.03 d0 m0 cut=1  mean|dG|=2.796027e-01  max|dG|=9.781494e-01  bound=2.828499e+00  viol=False  acc 1.0000->0.6679 drop=0.3321  p1=0.666516 sep=False
+  R1    beta=0.03 d0 m0 cut=2  mean|dG|=9.141970e-04  max|dG|=7.102644e-03  bound=6.258762e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999837 sep=True
+  R1    beta=0.03 d0 m0 cut=3  mean|dG|=2.783536e-01  max|dG|=9.782649e-01  bound=3.463362e+00  viol=False  acc 1.0000->0.6636 drop=0.3364  p1=0.500013 sep=False
+
+[6/64] R1 beta=0.03 dseed=0 mseed=1
+  R1    beta=0.03 d0 m1 cut=1  mean|dG|=2.758644e-01  max|dG|=9.707305e-01  bound=2.828592e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.666539 sep=False
+  R1    beta=0.03 d0 m1 cut=2  mean|dG|=4.687716e-04  max|dG|=3.563395e-03  bound=7.238018e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999782 sep=True
+  R1    beta=0.03 d0 m1 cut=3  mean|dG|=2.812579e-01  max|dG|=9.863540e-01  bound=3.463675e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.499990 sep=False
+
+[7/64] R1 beta=0.03 dseed=1 mseed=0
+  R1    beta=0.03 d1 m0 cut=1  mean|dG|=2.923897e-01  max|dG|=9.820444e-01  bound=2.827797e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.666799 sep=False
+  R1    beta=0.03 d1 m0 cut=2  mean|dG|=3.168942e-04  max|dG|=2.391535e-03  bound=3.253331e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999956 sep=True
+  R1    beta=0.03 d1 m0 cut=3  mean|dG|=2.971801e-01  max|dG|=9.897417e-01  bound=3.462657e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.500392 sep=False
+
+[8/64] R1 beta=0.03 dseed=1 mseed=1
+  R1    beta=0.03 d1 m1 cut=1  mean|dG|=2.910936e-01  max|dG|=9.831508e-01  bound=2.823566e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.666747 sep=False
+  R1    beta=0.03 d1 m1 cut=2  mean|dG|=7.177425e-04  max|dG|=4.838835e-03  bound=7.985668e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999733 sep=True
+  R1    beta=0.03 d1 m1 cut=3  mean|dG|=2.754929e-01  max|dG|=9.946085e-01  bound=3.463826e+00  viol=False  acc 1.0000->0.6735 drop=0.3265  p1=0.498478 sep=False
+
+[9/64] R2 beta=0 dseed=0 mseed=0
+  R2    beta=0 d0 m0 cut=1  mean|dG|=2.735406e-01  max|dG|=7.489305e-01  bound=2.720425e+00  viol=False  acc 1.0000->0.5122 drop=0.4878  p1=0.534701 sep=False
+  R2    beta=0 d0 m0 cut=2  mean|dG|=2.891182e-01  max|dG|=9.881359e-01  bound=3.232731e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.342952 sep=False
+  R2    beta=0 d0 m0 cut=3  mean|dG|=3.032532e-01  max|dG|=9.687788e-01  bound=3.024600e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.424833 sep=False
+  C R2 beta=0 d0 m0 r=1  unw mean=2.891182e-01 max=9.881359e-01  w mean=2.860061e-01 max=9.739936e-01  w_better=True
+  C R2 beta=0 d0 m0 r=2  unw mean=1.485367e-01 max=9.881307e-01  w mean=1.369018e-01 max=9.739693e-01  w_better=True
+  C R2 beta=0 d0 m0 r=4  unw mean=3.755275e-04 max=4.625260e-03  w mean=1.961298e-04 max=4.666082e-03  w_better=True
+
+[10/64] R2 beta=0 dseed=0 mseed=1
+  R2    beta=0 d0 m1 cut=1  mean|dG|=2.876674e-01  max|dG|=9.718893e-01  bound=3.191927e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.432015 sep=False
+  R2    beta=0 d0 m1 cut=2  mean|dG|=2.932117e-01  max|dG|=9.822582e-01  bound=3.248618e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.411661 sep=False
+  R2    beta=0 d0 m1 cut=3  mean|dG|=2.955178e-01  max|dG|=9.722240e-01  bound=3.170575e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.439589 sep=False
+  C R2 beta=0 d0 m1 r=1  unw mean=2.932117e-01 max=9.822582e-01  w mean=2.875278e-01 max=9.854617e-01  w_better=True
+  C R2 beta=0 d0 m1 r=2  unw mean=1.514371e-01 max=9.796665e-01  w mean=1.374092e-01 max=9.852656e-01  w_better=True
+  C R2 beta=0 d0 m1 r=4  unw mean=2.572774e-04 max=4.242241e-03  w mean=5.176730e-05 max=1.931331e-03  w_better=True
+
+[11/64] R2 beta=0 dseed=1 mseed=0
+  R2    beta=0 d1 m0 cut=1  mean|dG|=2.849093e-01  max|dG|=7.960675e-01  bound=2.240396e+00  viol=False  acc 1.0000->0.6382 drop=0.3618  p1=0.680947 sep=False
+  R2    beta=0 d1 m0 cut=2  mean|dG|=3.022649e-01  max|dG|=9.890747e-01  bound=2.787856e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.505969 sep=False
+  R2    beta=0 d1 m0 cut=3  mean|dG|=2.939377e-01  max|dG|=9.660510e-01  bound=2.752347e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.518474 sep=False
+  C R2 beta=0 d1 m0 r=1  unw mean=3.022649e-01 max=9.890747e-01  w mean=2.852904e-01 max=9.815185e-01  w_better=True
+  C R2 beta=0 d1 m0 r=2  unw mean=1.457581e-01 max=9.661178e-01  w mean=1.396939e-01 max=9.815180e-01  w_better=True
+  C R2 beta=0 d1 m0 r=4  unw mean=8.329850e-05 max=9.633567e-04  w mean=3.014483e-05 max=1.033135e-03  w_better=True
+
+[12/64] R2 beta=0 dseed=1 mseed=1
+  R2    beta=0 d1 m1 cut=1  mean|dG|=2.696404e-01  max|dG|=8.087146e-01  bound=2.770755e+00  viol=False  acc 1.0000->0.6656 drop=0.3344  p1=0.493268 sep=False
+  R2    beta=0 d1 m1 cut=2  mean|dG|=3.058446e-01  max|dG|=9.775220e-01  bound=2.962697e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.420629 sep=False
+  R2    beta=0 d1 m1 cut=3  mean|dG|=2.956109e-01  max|dG|=9.649653e-01  bound=2.928000e+00  viol=False  acc 1.0000->0.6725 drop=0.3275  p1=0.434120 sep=False
+  C R2 beta=0 d1 m1 r=1  unw mean=3.058446e-01 max=9.775220e-01  w mean=2.886393e-01 max=9.886910e-01  w_better=True
+  C R2 beta=0 d1 m1 r=2  unw mean=1.616306e-01 max=7.303850e-01  w mean=1.429841e-01 max=9.869473e-01  w_better=True
+  C R2 beta=0 d1 m1 r=4  unw mean=3.273649e-04 max=2.809780e-03  w mean=6.836978e-05 max=1.971139e-03  w_better=True
+
+[13/64] R2 beta=0.03 dseed=0 mseed=0
+  R2    beta=0.03 d0 m0 cut=1  mean|dG|=2.381054e-01  max|dG|=8.799801e-01  bound=1.316850e+00  viol=False  acc 0.9952->0.6573 drop=0.3380  p1=0.785754 sep=False
+  R2    beta=0.03 d0 m0 cut=2  mean|dG|=2.692754e-01  max|dG|=9.863560e-01  bound=1.443262e+00  viol=False  acc 0.9952->0.6593 drop=0.3360  p1=0.742646 sep=False
+  R2    beta=0.03 d0 m0 cut=3  mean|dG|=2.692236e-01  max|dG|=9.860989e-01  bound=1.443243e+00  viol=False  acc 0.9952->0.6593 drop=0.3360  p1=0.742653 sep=False
+  C R2 beta=0.03 d0 m0 r=1  unw mean=2.692754e-01 max=9.863560e-01  w mean=2.692766e-01 max=9.863522e-01  w_better=False
+  C R2 beta=0.03 d0 m0 r=2  unw mean=1.312792e-01 max=9.095620e-01  w mean=1.278661e-01 max=9.672473e-01  w_better=True
+  C R2 beta=0.03 d0 m0 r=4  unw mean=6.994233e-05 max=2.439037e-03  w mean=2.375276e-05 max=1.092811e-03  w_better=True
+
+[14/64] R2 beta=0.03 dseed=0 mseed=1
+  R2    beta=0.03 d0 m1 cut=1  mean|dG|=2.681809e-01  max|dG|=9.675427e-01  bound=1.463987e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.881852 sep=False
+  R2    beta=0.03 d0 m1 cut=2  mean|dG|=2.684323e-01  max|dG|=9.678943e-01  bound=1.464095e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.881834 sep=False
+  R2    beta=0.03 d0 m1 cut=3  mean|dG|=2.681734e-01  max|dG|=9.675218e-01  bound=1.463812e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.881880 sep=False
+  C R2 beta=0.03 d0 m1 r=1  unw mean=2.684323e-01 max=9.678943e-01  w mean=2.686357e-01 max=9.676990e-01  w_better=False
+  C R2 beta=0.03 d0 m1 r=2  unw mean=1.401209e-01 max=9.365156e-01  w mean=1.286117e-01 max=9.676978e-01  w_better=True
+  C R2 beta=0.03 d0 m1 r=4  unw mean=3.807427e-05 max=4.947683e-04  w mean=2.001649e-05 max=3.701074e-04  w_better=True
+
+[15/64] R2 beta=0.03 dseed=1 mseed=0
+  R2    beta=0.03 d1 m0 cut=1  mean|dG|=2.929159e-01  max|dG|=9.846519e-01  bound=1.433713e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.886128 sep=False
+  R2    beta=0.03 d1 m0 cut=2  mean|dG|=2.934239e-01  max|dG|=9.860441e-01  bound=1.433706e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.886129 sep=False
+  R2    beta=0.03 d1 m0 cut=3  mean|dG|=2.868290e-01  max|dG|=9.455143e-01  bound=1.418277e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.888567 sep=False
+  C R2 beta=0.03 d1 m0 r=1  unw mean=2.934239e-01 max=9.860441e-01  w mean=2.834350e-01 max=9.816166e-01  w_better=True
+  C R2 beta=0.03 d1 m0 r=2  unw mean=1.535745e-01 max=9.860406e-01  w mean=1.435568e-01 max=9.816166e-01  w_better=True
+  C R2 beta=0.03 d1 m0 r=4  unw mean=2.481279e-05 max=9.121942e-04  w mean=1.517667e-05 max=4.220457e-04  w_better=True
+
+[16/64] R2 beta=0.03 dseed=1 mseed=1
+  R2    beta=0.03 d1 m1 cut=1  mean|dG|=1.877193e-01  max|dG|=7.386920e-01  bound=1.420893e+00  viol=False  acc 0.9879->0.7143 drop=0.2736  p1=0.859527 sep=False
+  R2    beta=0.03 d1 m1 cut=2  mean|dG|=2.962209e-01  max|dG|=9.846116e-01  bound=2.353809e+00  viol=False  acc 0.9879->0.6492 drop=0.3386  p1=0.614511 sep=False
+  R2    beta=0.03 d1 m1 cut=3  mean|dG|=3.035360e-01  max|dG|=9.659700e-01  bound=2.054699e+00  viol=False  acc 0.9879->0.6713 drop=0.3166  p1=0.706258 sep=False
+  C R2 beta=0.03 d1 m1 r=1  unw mean=2.962209e-01 max=9.846116e-01  w mean=2.947617e-01 max=9.846061e-01  w_better=True
+  C R2 beta=0.03 d1 m1 r=2  unw mean=1.566312e-01 max=9.846115e-01  w mean=1.395832e-01 max=9.764279e-01  w_better=True
+  C R2 beta=0.03 d1 m1 r=4  unw mean=1.285862e-04 max=1.746972e-03  w mean=2.776612e-05 max=1.223744e-03  w_better=True
+
+[17/64] R3 beta=0 dseed=0 mseed=0
+  R3    beta=0 d0 m0 cut=1  mean|dG|=5.817677e-04  max|dG|=6.484058e-03  bound=1.167010e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999054 sep=True
+  R3    beta=0 d0 m0 cut=2  mean|dG|=2.654408e-01  max|dG|=7.959512e-01  bound=2.367837e+00  viol=False  acc 1.0000->0.6599 drop=0.3401  p1=0.610688 sep=False
+  R3    beta=0 d0 m0 cut=3  mean|dG|=2.893346e-01  max|dG|=9.793218e-01  bound=2.604792e+00  viol=False  acc 1.0000->0.6623 drop=0.3377  p1=0.528870 sep=False
+
+[18/64] R3 beta=0 dseed=0 mseed=1
+  R3    beta=0 d0 m1 cut=1  mean|dG|=6.148485e-04  max|dG|=8.658309e-03  bound=1.538011e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.998712 sep=True
+  R3    beta=0 d0 m1 cut=2  mean|dG|=2.897484e-01  max|dG|=9.417557e-01  bound=3.154670e+00  viol=False  acc 1.0000->0.6623 drop=0.3377  p1=0.457923 sep=False
+  R3    beta=0 d0 m1 cut=3  mean|dG|=2.970173e-01  max|dG|=9.141507e-01  bound=3.117221e+00  viol=False  acc 1.0000->0.6623 drop=0.3377  p1=0.470716 sep=False
+
+[19/64] R3 beta=0 dseed=1 mseed=0
+  R3    beta=0 d1 m0 cut=1  mean|dG|=2.532732e-04  max|dG|=2.139244e-03  bound=1.447858e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999052 sep=True
+  R3    beta=0 d1 m0 cut=2  mean|dG|=3.038000e-01  max|dG|=9.797117e-01  bound=2.882680e+00  viol=False  acc 1.0000->0.6706 drop=0.3294  p1=0.624297 sep=False
+  R3    beta=0 d1 m0 cut=3  mean|dG|=2.988547e-01  max|dG|=9.644573e-01  bound=2.863650e+00  viol=False  acc 1.0000->0.6706 drop=0.3294  p1=0.629241 sep=False
+
+[20/64] R3 beta=0 dseed=1 mseed=1
+  R3    beta=0 d1 m1 cut=1  mean|dG|=1.269525e-04  max|dG|=2.414726e-03  bound=7.298574e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999777 sep=True
+  R3    beta=0 d1 m1 cut=2  mean|dG|=3.015085e-01  max|dG|=9.755523e-01  bound=2.824836e+00  viol=False  acc 1.0000->0.6706 drop=0.3294  p1=0.666651 sep=False
+  R3    beta=0 d1 m1 cut=3  mean|dG|=2.968650e-01  max|dG|=9.635555e-01  bound=2.798032e+00  viol=False  acc 1.0000->0.6706 drop=0.3294  p1=0.672947 sep=False
+
+[21/64] R3 beta=0.03 dseed=0 mseed=0
+  R3    beta=0.03 d0 m0 cut=1  mean|dG|=6.611390e-04  max|dG|=5.865911e-03  bound=4.832614e-02  viol=False  acc 0.9935->0.9935 drop=0.0000  p1=0.999858 sep=True
+  R3    beta=0.03 d0 m0 cut=2  mean|dG|=2.265561e-01  max|dG|=9.265573e-01  bound=1.752518e+00  viol=False  acc 0.9935->0.6556 drop=0.3379  p1=0.813083 sep=False
+  R3    beta=0.03 d0 m0 cut=3  mean|dG|=2.874144e-01  max|dG|=9.780137e-01  bound=2.135365e+00  viol=False  acc 0.9935->0.6558 drop=0.3377  p1=0.722497 sep=False
+
+[22/64] R3 beta=0.03 dseed=0 mseed=1
+  R3    beta=0.03 d0 m1 cut=1  mean|dG|=2.371221e-02  max|dG|=1.099112e-01  bound=3.750291e-01  viol=False  acc 0.9940->0.9939 drop=0.0001  p1=0.990277 sep=True
+  R3    beta=0.03 d0 m1 cut=2  mean|dG|=2.099286e-01  max|dG|=9.458583e-01  bound=1.499770e+00  viol=False  acc 0.9940->0.6717 drop=0.3223  p1=0.844505 sep=False
+  R3    beta=0.03 d0 m1 cut=3  mean|dG|=2.662177e-01  max|dG|=9.652062e-01  bound=1.982987e+00  viol=False  acc 0.9940->0.6704 drop=0.3236  p1=0.728163 sep=False
+
+[23/64] R3 beta=0.03 dseed=1 mseed=0
+  R3    beta=0.03 d1 m0 cut=1  mean|dG|=2.853975e-02  max|dG|=9.226618e-02  bound=3.417990e-01  viol=False  acc 0.9956->0.9956 drop=0.0000  p1=0.991861 sep=True
+  R3    beta=0.03 d1 m0 cut=2  mean|dG|=2.336970e-01  max|dG|=9.164175e-01  bound=1.523360e+00  viol=False  acc 0.9956->0.6606 drop=0.3350  p1=0.838333 sep=False
+  R3    beta=0.03 d1 m0 cut=3  mean|dG|=2.880821e-01  max|dG|=9.865253e-01  bound=2.000238e+00  viol=False  acc 0.9956->0.6604 drop=0.3352  p1=0.721272 sep=False
+
+[24/64] R3 beta=0.03 dseed=1 mseed=1
+  R3    beta=0.03 d1 m1 cut=1  mean|dG|=6.411098e-02  max|dG|=2.583124e-01  bound=6.977875e-01  viol=False  acc 1.0000->0.9848 drop=0.0152  p1=0.961313 sep=True
+  R3    beta=0.03 d1 m1 cut=2  mean|dG|=2.527666e-01  max|dG|=9.567021e-01  bound=1.530212e+00  viol=False  acc 1.0000->0.6576 drop=0.3424  p1=0.813952 sep=False
+  R3    beta=0.03 d1 m1 cut=3  mean|dG|=2.811349e-01  max|dG|=9.633102e-01  bound=1.764649e+00  viol=False  acc 1.0000->0.6630 drop=0.3370  p1=0.752578 sep=False
+
+[25/64] R4 beta=0 dseed=0 mseed=0
+  R4    beta=0 d0 m0 cut=1  mean|dG|=1.359743e-01  max|dG|=3.816384e-01  bound=3.146912e+00  viol=False  acc 0.9353->0.6119 drop=0.3234  p1=0.550443 sep=False
+  R4    beta=0 d0 m0 cut=2  mean|dG|=3.056578e-01  max|dG|=6.252618e-01  bound=3.989459e+00  viol=False  acc 0.9353->0.5495 drop=0.3858  p1=0.277491 sep=False
+  R4    beta=0 d0 m0 cut=3  mean|dG|=1.311265e-01  max|dG|=5.188231e-01  bound=2.727557e+00  viol=False  acc 0.9353->0.5960 drop=0.3393  p1=0.662275 sep=False
+  C R4 beta=0 d0 m0 r=1  unw mean=3.056578e-01 max=6.252618e-01  w mean=3.059350e-01 max=6.692610e-01  w_better=False
+  C R4 beta=0 d0 m0 r=2  unw mean=2.382613e-01 max=5.629599e-01  w mean=2.232729e-01 max=6.223021e-01  w_better=True
+  C R4 beta=0 d0 m0 r=4  unw mean=7.880014e-02 max=2.925660e-01  w mean=7.480585e-02 max=3.322827e-01  w_better=True
+
+[26/64] R4 beta=0 dseed=0 mseed=1
+  R4    beta=0 d0 m1 cut=1  mean|dG|=9.627055e-02  max|dG|=4.643684e-01  bound=2.589628e+00  viol=False  acc 0.8898->0.7090 drop=0.1808  p1=0.696653 sep=False
+  R4    beta=0 d0 m1 cut=2  mean|dG|=2.972775e-01  max|dG|=7.090486e-01  bound=3.982850e+00  viol=False  acc 0.8898->0.5000 drop=0.3898  p1=0.282449 sep=False
+  R4    beta=0 d0 m1 cut=3  mean|dG|=9.865335e-02  max|dG|=4.670930e-01  bound=2.510418e+00  viol=False  acc 0.8898->0.6816 drop=0.2081  p1=0.714926 sep=False
+  C R4 beta=0 d0 m1 r=1  unw mean=2.972775e-01 max=7.090486e-01  w mean=2.895617e-01 max=8.869642e-01  w_better=True
+  C R4 beta=0 d0 m1 r=2  unw mean=1.665957e-01 max=6.878806e-01  w mean=1.516194e-01 max=8.702850e-01  w_better=True
+  C R4 beta=0 d0 m1 r=4  unw mean=4.542214e-02 max=2.073984e-01  w mean=3.522579e-02 max=2.521212e-01  w_better=True
+
+[27/64] R4 beta=0 dseed=1 mseed=0
+  R4    beta=0 d1 m0 cut=1  mean|dG|=1.794295e-01  max|dG|=8.521564e-01  bound=3.259894e+00  viol=False  acc 0.9147->0.7079 drop=0.2069  p1=0.430465 sep=False
+  R4    beta=0 d1 m0 cut=2  mean|dG|=2.976244e-01  max|dG|=6.879229e-01  bound=3.644049e+00  viol=False  acc 0.9147->0.5675 drop=0.3472  p1=0.288324 sep=False
+  R4    beta=0 d1 m0 cut=3  mean|dG|=1.776214e-01  max|dG|=9.250535e-01  bound=2.853111e+00  viol=False  acc 0.9147->0.7530 drop=0.1617  p1=0.563734 sep=False
+  C R4 beta=0 d1 m0 r=1  unw mean=2.976244e-01 max=6.879229e-01  w mean=2.947667e-01 max=6.888204e-01  w_better=True
+  C R4 beta=0 d1 m0 r=2  unw mean=2.303234e-01 max=6.729604e-01  w mean=2.202521e-01 max=6.863921e-01  w_better=True
+  C R4 beta=0 d1 m0 r=4  unw mean=6.388733e-02 max=2.302073e-01  w mean=6.686577e-02 max=2.623559e-01  w_better=False
+
+[28/64] R4 beta=0 dseed=1 mseed=1
+  R4    beta=0 d1 m1 cut=1  mean|dG|=1.700308e-01  max|dG|=4.765228e-01  bound=4.011016e+00  viol=False  acc 0.9265->0.5052 drop=0.4213  p1=0.480193 sep=False
+  R4    beta=0 d1 m1 cut=2  mean|dG|=3.138307e-01  max|dG|=6.781136e-01  bound=4.896745e+00  viol=False  acc 0.9265->0.5000 drop=0.4265  p1=0.225274 sep=False
+  R4    beta=0 d1 m1 cut=3  mean|dG|=1.650156e-01  max|dG|=5.773178e-01  bound=3.601576e+00  viol=False  acc 0.9265->0.5106 drop=0.4159  p1=0.580900 sep=False
+  C R4 beta=0 d1 m1 r=1  unw mean=3.138307e-01 max=6.781136e-01  w mean=2.892372e-01 max=9.131203e-01  w_better=True
+  C R4 beta=0 d1 m1 r=2  unw mean=2.371687e-01 max=6.681751e-01  w mean=2.211647e-01 max=7.970802e-01  w_better=True
+  C R4 beta=0 d1 m1 r=4  unw mean=9.571863e-02 max=3.272299e-01  w mean=8.168099e-02 max=6.012880e-01  w_better=True
+
+[29/64] R4 beta=0.03 dseed=0 mseed=0
+  R4    beta=0.03 d0 m0 cut=1  mean|dG|=7.631658e-03  max|dG|=5.824610e-02  bound=1.776285e+00  viol=False  acc 0.8724->0.8726 drop=-0.0002  p1=0.884176 sep=False
+  R4    beta=0.03 d0 m0 cut=2  mean|dG|=2.883964e-01  max|dG|=7.947247e-01  bound=4.364385e+00  viol=False  acc 0.8724->0.6295 drop=0.2429  p1=0.300774 sep=False
+  R4    beta=0.03 d0 m0 cut=3  mean|dG|=1.592422e-02  max|dG|=1.059324e-01  bound=1.600771e+00  viol=False  acc 0.8724->0.8739 drop=-0.0015  p1=0.905935 sep=False
+  C R4 beta=0.03 d0 m0 r=1  unw mean=2.883964e-01 max=7.947247e-01  w mean=3.387364e-01 max=6.757375e-01  w_better=False
+  C R4 beta=0.03 d0 m0 r=2  unw mean=1.477503e-01 max=7.848801e-01  w mean=1.752082e-01 max=6.180095e-01  w_better=False
+  C R4 beta=0.03 d0 m0 r=4  unw mean=6.965777e-03 max=5.909216e-02  w mean=6.909596e-03 max=5.850589e-02  w_better=True
+
+[30/64] R4 beta=0.03 dseed=0 mseed=1
+  R4    beta=0.03 d0 m1 cut=1  mean|dG|=5.638473e-02  max|dG|=2.846919e-01  bound=1.723034e+00  viol=False  acc 0.9069->0.8077 drop=0.0991  p1=0.864510 sep=False
+  R4    beta=0.03 d0 m1 cut=2  mean|dG|=2.929614e-01  max|dG|=8.061177e-01  bound=3.931401e+00  viol=False  acc 0.9069->0.6035 drop=0.3034  p1=0.294635 sep=False
+  R4    beta=0.03 d0 m1 cut=3  mean|dG|=6.162721e-02  max|dG|=3.302910e-01  bound=1.679557e+00  viol=False  acc 0.9069->0.7931 drop=0.1138  p1=0.871262 sep=False
+  C R4 beta=0.03 d0 m1 r=1  unw mean=2.929614e-01 max=8.061177e-01  w mean=3.022573e-01 max=7.942347e-01  w_better=False
+  C R4 beta=0.03 d0 m1 r=2  unw mean=1.725341e-01 max=8.056344e-01  w mean=1.788389e-01 max=7.906154e-01  w_better=False
+  C R4 beta=0.03 d0 m1 r=4  unw mean=5.745938e-02 max=3.190679e-01  w mean=5.900929e-02 max=3.183638e-01  w_better=False
+
+[31/64] R4 beta=0.03 dseed=1 mseed=0
+  R4    beta=0.03 d1 m0 cut=1  mean|dG|=6.784194e-02  max|dG|=2.807580e-01  bound=1.845519e+00  viol=False  acc 0.9133->0.8766 drop=0.0366  p1=0.840321 sep=False
+  R4    beta=0.03 d1 m0 cut=2  mean|dG|=2.944969e-01  max|dG|=8.801607e-01  bound=3.809913e+00  viol=False  acc 0.9133->0.6136 drop=0.2996  p1=0.319480 sep=False
+  R4    beta=0.03 d1 m0 cut=3  mean|dG|=6.404370e-02  max|dG|=3.442034e-01  bound=1.763757e+00  viol=False  acc 0.9133->0.8500 drop=0.0633  p1=0.854156 sep=False
+  C R4 beta=0.03 d1 m0 r=1  unw mean=2.944969e-01 max=8.801607e-01  w mean=3.181379e-01 max=8.095146e-01  w_better=False
+  C R4 beta=0.03 d1 m0 r=2  unw mean=1.892256e-01 max=7.870055e-01  w mean=1.933886e-01 max=6.963034e-01  w_better=False
+  C R4 beta=0.03 d1 m0 r=4  unw mean=5.618852e-02 max=2.740201e-01  w mean=4.804248e-02 max=3.579092e-01  w_better=True
+
+[32/64] R4 beta=0.03 dseed=1 mseed=1
+  R4    beta=0.03 d1 m1 cut=1  mean|dG|=1.094508e-01  max|dG|=7.174271e-01  bound=1.715340e+00  viol=False  acc 0.9216->0.7739 drop=0.1478  p1=0.855898 sep=False
+  R4    beta=0.03 d1 m1 cut=2  mean|dG|=2.505332e-01  max|dG|=7.891469e-01  bound=2.840816e+00  viol=False  acc 0.9216->0.5767 drop=0.3449  p1=0.604766 sep=False
+  R4    beta=0.03 d1 m1 cut=3  mean|dG|=1.179648e-01  max|dG|=7.174035e-01  bound=2.257401e+00  viol=False  acc 0.9216->0.7768 drop=0.1449  p1=0.750434 sep=False
+  C R4 beta=0.03 d1 m1 r=1  unw mean=2.505332e-01 max=7.891469e-01  w mean=2.512983e-01 max=7.282317e-01  w_better=False
+  C R4 beta=0.03 d1 m1 r=2  unw mean=1.595281e-01 max=7.171859e-01  w mean=1.561344e-01 max=7.171440e-01  w_better=True
+  C R4 beta=0.03 d1 m1 r=4  unw mean=5.464898e-02 max=5.106353e-01  w mean=5.260488e-02 max=5.370566e-01  w_better=True
+
+[33/64] R4p beta=0 dseed=0 mseed=0
+  R4p   beta=0 d0 m0 cut=1  mean|dG|=2.945906e-01  max|dG|=8.919756e-01  bound=2.924524e+00  viol=False  acc 1.0000->0.6639 drop=0.3361  p1=0.594039 sep=False
+  R4p   beta=0 d0 m0 cut=2  mean|dG|=1.898826e-02  max|dG|=1.313811e-01  bound=1.542251e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.887102 sep=True
+  R4p   beta=0 d0 m0 cut=3  mean|dG|=2.821406e-01  max|dG|=9.792839e-01  bound=3.336118e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.471729 sep=False
+
+[34/64] R4p beta=0 dseed=0 mseed=1
+  R4p   beta=0 d0 m1 cut=1  mean|dG|=2.906418e-01  max|dG|=8.803933e-01  bound=3.086444e+00  viol=False  acc 1.0000->0.6639 drop=0.3361  p1=0.544926 sep=False
+  R4p   beta=0 d0 m1 cut=2  mean|dG|=2.702092e-02  max|dG|=1.611862e-01  bound=1.567160e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.882675 sep=True
+  R4p   beta=0 d0 m1 cut=3  mean|dG|=2.808852e-01  max|dG|=9.780374e-01  bound=3.313259e+00  viol=False  acc 1.0000->0.6614 drop=0.3386  p1=0.475584 sep=False
+
+[35/64] R4p beta=0 dseed=1 mseed=0
+  R4p   beta=0 d1 m0 cut=1  mean|dG|=2.921650e-01  max|dG|=9.772536e-01  bound=2.828427e+00  viol=False  acc 1.0000->0.6661 drop=0.3339  p1=0.654746 sep=False
+  R4p   beta=0 d1 m0 cut=2  mean|dG|=2.235751e-04  max|dG|=1.564275e-03  bound=4.069086e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999929 sep=True
+  R4p   beta=0 d1 m0 cut=3  mean|dG|=3.001386e-01  max|dG|=9.846641e-01  bound=3.403536e+00  viol=False  acc 1.0000->0.6626 drop=0.3374  p1=0.500070 sep=False
+
+[36/64] R4p beta=0 dseed=1 mseed=1
+  R4p   beta=0 d1 m1 cut=1  mean|dG|=2.926647e-01  max|dG|=9.796329e-01  bound=2.829826e+00  viol=False  acc 1.0000->0.6661 drop=0.3339  p1=0.665611 sep=False
+  R4p   beta=0 d1 m1 cut=2  mean|dG|=3.865919e-04  max|dG|=3.627593e-03  bound=1.171278e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999427 sep=True
+  R4p   beta=0 d1 m1 cut=3  mean|dG|=3.003821e-01  max|dG|=9.867138e-01  bound=3.462463e+00  viol=False  acc 1.0000->0.6626 drop=0.3374  p1=0.499386 sep=False
+
+[37/64] R4p beta=0.03 dseed=0 mseed=0
+  R4p   beta=0.03 d0 m0 cut=1  mean|dG|=2.814446e-01  max|dG|=9.768593e-01  bound=2.673541e+00  viol=False  acc 1.0000->0.6647 drop=0.3353  p1=0.691096 sep=False
+  R4p   beta=0.03 d0 m0 cut=2  mean|dG|=1.370932e-02  max|dG|=4.116563e-02  bound=2.684166e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.996886 sep=True
+  R4p   beta=0.03 d0 m0 cut=3  mean|dG|=2.805287e-01  max|dG|=9.772290e-01  bound=3.463545e+00  viol=False  acc 1.0000->0.6614 drop=0.3386  p1=0.481568 sep=False
+
+[38/64] R4p beta=0.03 dseed=0 mseed=1
+  R4p   beta=0.03 d0 m1 cut=1  mean|dG|=2.734728e-01  max|dG|=9.670221e-01  bound=2.828591e+00  viol=False  acc 1.0000->0.6679 drop=0.3321  p1=0.666525 sep=False
+  R4p   beta=0.03 d0 m1 cut=2  mean|dG|=6.489997e-04  max|dG|=5.768687e-03  bound=5.515723e-02  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.999873 sep=True
+  R4p   beta=0.03 d0 m1 cut=3  mean|dG|=2.747047e-01  max|dG|=9.671566e-01  bound=3.463566e+00  viol=False  acc 1.0000->0.6694 drop=0.3306  p1=0.500001 sep=False
+
+[39/64] R4p beta=0.03 dseed=1 mseed=0
+  R4p   beta=0.03 d1 m0 cut=1  mean|dG|=2.907422e-01  max|dG|=9.822175e-01  bound=2.611997e+00  viol=False  acc 1.0000->0.6661 drop=0.3339  p1=0.701133 sep=False
+  R4p   beta=0.03 d1 m0 cut=2  mean|dG|=1.990618e-02  max|dG|=5.732082e-02  bound=3.680805e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.994065 sep=True
+  R4p   beta=0.03 d1 m0 cut=3  mean|dG|=2.757037e-01  max|dG|=9.701100e-01  bound=3.464020e+00  viol=False  acc 1.0000->0.6685 drop=0.3315  p1=0.474354 sep=False
+
+[40/64] R4p beta=0.03 dseed=1 mseed=1
+  R4p   beta=0.03 d1 m1 cut=1  mean|dG|=2.600046e-01  max|dG|=9.591156e-01  bound=2.233505e+00  viol=False  acc 1.0000->0.7029 drop=0.2971  p1=0.649522 sep=False
+  R4p   beta=0.03 d1 m1 cut=2  mean|dG|=8.637654e-03  max|dG|=3.908265e-02  bound=2.944989e-01  viol=False  acc 1.0000->0.9999 drop=0.0001  p1=0.993907 sep=True
+  R4p   beta=0.03 d1 m1 cut=3  mean|dG|=2.851018e-01  max|dG|=9.830064e-01  bound=3.026779e+00  viol=False  acc 1.0000->0.6689 drop=0.3311  p1=0.356352 sep=False
+
+[41/64] L0.25 beta=0 dseed=0 mseed=0
+  L0.25 beta=0 d0 m0 cut=1  mean|dG|=2.689539e-01  max|dG|=8.673718e-01  bound=2.897873e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.474262 sep=False
+  L0.25 beta=0 d0 m0 cut=2  mean|dG|=2.817143e-02  max|dG|=1.625068e-01  bound=1.382826e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.880286 sep=False
+  L0.25 beta=0 d0 m0 cut=3  mean|dG|=2.622865e-01  max|dG|=9.827918e-01  bound=2.943243e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.457671 sep=False
+
+[42/64] L0.25 beta=0 dseed=0 mseed=1
+  L0.25 beta=0 d0 m1 cut=1  mean|dG|=2.688256e-01  max|dG|=9.747979e-01  bound=2.780922e+00  viol=False  acc 1.0000->0.5927 drop=0.4073  p1=0.514261 sep=False
+  L0.25 beta=0 d0 m1 cut=2  mean|dG|=3.139597e-02  max|dG|=1.740582e-01  bound=1.387804e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.879029 sep=False
+  L0.25 beta=0 d0 m1 cut=3  mean|dG|=2.618512e-01  max|dG|=9.764903e-01  bound=2.915164e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.466233 sep=False
+
+[43/64] L0.25 beta=0 dseed=1 mseed=0
+  L0.25 beta=0 d1 m0 cut=1  mean|dG|=2.683661e-01  max|dG|=9.836869e-01  bound=2.906176e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.616423 sep=False
+  L0.25 beta=0 d1 m0 cut=2  mean|dG|=2.576568e-02  max|dG|=1.598293e-01  bound=1.190690e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.935612 sep=False
+  L0.25 beta=0 d1 m0 cut=3  mean|dG|=2.704237e-01  max|dG|=9.845198e-01  bound=3.219806e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.529166 sep=False
+
+[44/64] L0.25 beta=0 dseed=1 mseed=1
+  L0.25 beta=0 d1 m1 cut=1  mean|dG|=2.679006e-01  max|dG|=9.832684e-01  bound=2.499348e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.655173 sep=False
+  L0.25 beta=0 d1 m1 cut=2  mean|dG|=3.684280e-02  max|dG|=2.119123e-01  bound=1.194007e+00  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.921302 sep=False
+  L0.25 beta=0 d1 m1 cut=3  mean|dG|=2.704412e-01  max|dG|=9.833811e-01  bound=3.070806e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.479462 sep=False
+
+[45/64] L0.25 beta=0.03 dseed=0 mseed=0
+  L0.25 beta=0.03 d0 m0 cut=1  mean|dG|=2.564755e-01  max|dG|=9.767785e-01  bound=2.546551e+00  viol=False  acc 1.0000->0.6679 drop=0.3321  p1=0.679558 sep=False
+  L0.25 beta=0.03 d0 m0 cut=2  mean|dG|=2.201177e-02  max|dG|=1.633029e-01  bound=3.403741e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.994275 sep=False
+  L0.25 beta=0.03 d0 m0 cut=3  mean|dG|=2.567863e-01  max|dG|=9.768190e-01  bound=3.045868e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.541576 sep=False
+
+[46/64] L0.25 beta=0.03 dseed=0 mseed=1
+  L0.25 beta=0.03 d0 m1 cut=1  mean|dG|=2.636547e-01  max|dG|=9.242903e-01  bound=2.643172e+00  viol=False  acc 1.0000->0.6635 drop=0.3365  p1=0.654865 sep=False
+  L0.25 beta=0.03 d0 m1 cut=2  mean|dG|=2.072941e-02  max|dG|=1.406580e-01  bound=3.334535e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.994507 sep=False
+  L0.25 beta=0.03 d0 m1 cut=3  mean|dG|=2.550563e-01  max|dG|=9.635326e-01  bound=3.129106e+00  viol=False  acc 1.0000->0.6671 drop=0.3329  p1=0.516297 sep=False
+
+[47/64] L0.25 beta=0.03 dseed=1 mseed=0
+  L0.25 beta=0.03 d1 m0 cut=1  mean|dG|=2.641162e-01  max|dG|=9.827646e-01  bound=2.236012e+00  viol=False  acc 1.0000->0.6674 drop=0.3326  p1=0.694231 sep=False
+  L0.25 beta=0.03 d1 m0 cut=2  mean|dG|=2.318987e-02  max|dG|=1.054423e-01  bound=2.123602e-01  viol=False  acc 1.0000->1.0000 drop=0.0000  p1=0.997242 sep=False
+  L0.25 beta=0.03 d1 m0 cut=3  mean|dG|=2.702692e-01  max|dG|=9.822021e-01  bound=3.276952e+00  viol=False  acc 1.0000->0.6643 drop=0.3357  p1=0.343271 sep=False
+
+[48/64] L0.25 beta=0.03 dseed=1 mseed=1
+  L0.25 beta=0.03 d1 m1 cut=1  mean|dG|=2.208643e-01  max|dG|=9.431499e-01  bound=2.105426e+00  viol=False  acc 0.9941->0.6667 drop=0.3274  p1=0.668981 sep=False
+  L0.25 beta=0.03 d1 m1 cut=2  mean|dG|=2.085634e-02  max|dG|=1.528889e-01  bound=4.429666e-01  viol=False  acc 0.9941->0.9994 drop=-0.0052  p1=0.985347 sep=False
+  L0.25 beta=0.03 d1 m1 cut=3  mean|dG|=2.731028e-01  max|dG|=9.456225e-01  bound=2.916940e+00  viol=False  acc 0.9941->0.6590 drop=0.3351  p1=0.364628 sep=False
+
+[49/64] L0.5 beta=0 dseed=0 mseed=0
+  L0.5  beta=0 d0 m0 cut=1  mean|dG|=2.116708e-01  max|dG|=8.336025e-01  bound=2.802772e+00  viol=False  acc 0.7976->0.5554 drop=0.2423  p1=0.407332 sep=False
+  L0.5  beta=0 d0 m0 cut=2  mean|dG|=7.395883e-02  max|dG|=4.755356e-01  bound=1.945220e+00  viol=False  acc 0.7976->0.8701 drop=-0.0725  p1=0.714521 sep=False
+  L0.5  beta=0 d0 m0 cut=3  mean|dG|=2.063833e-01  max|dG|=9.777498e-01  bound=2.582652e+00  viol=False  acc 0.7976->0.6004 drop=0.1973  p1=0.496769 sep=False
+
+[50/64] L0.5 beta=0 dseed=0 mseed=1
+  L0.5  beta=0 d0 m1 cut=1  mean|dG|=2.046139e-01  max|dG|=7.390072e-01  bound=2.861666e+00  viol=False  acc 0.8023->0.5330 drop=0.2692  p1=0.426606 sep=False
+  L0.5  beta=0 d0 m1 cut=2  mean|dG|=7.697279e-02  max|dG|=4.155457e-01  bound=2.032833e+00  viol=False  acc 0.8023->0.8290 drop=-0.0267  p1=0.710653 sep=False
+  L0.5  beta=0 d0 m1 cut=3  mean|dG|=2.062037e-01  max|dG|=9.823896e-01  bound=2.653405e+00  viol=False  acc 0.8023->0.5979 drop=0.2044  p1=0.507028 sep=False
+
+[51/64] L0.5 beta=0 dseed=1 mseed=0
+  L0.5  beta=0 d1 m0 cut=1  mean|dG|=2.129380e-01  max|dG|=9.785249e-01  bound=3.103969e+00  viol=False  acc 0.7937->0.5959 drop=0.1979  p1=0.544829 sep=False
+  L0.5  beta=0 d1 m0 cut=2  mean|dG|=7.304463e-02  max|dG|=4.457181e-01  bound=2.307565e+00  viol=False  acc 0.7937->0.9019 drop=-0.1081  p1=0.748436 sep=False
+  L0.5  beta=0 d1 m0 cut=3  mean|dG|=2.153255e-01  max|dG|=9.850069e-01  bound=3.000934e+00  viol=False  acc 0.7937->0.5995 drop=0.1942  p1=0.574546 sep=False
+
+[52/64] L0.5 beta=0 dseed=1 mseed=1
+  L0.5  beta=0 d1 m1 cut=1  mean|dG|=2.142939e-01  max|dG|=9.776133e-01  bound=2.627603e+00  viol=False  acc 0.7873->0.5935 drop=0.1937  p1=0.526965 sep=False
+  L0.5  beta=0 d1 m1 cut=2  mean|dG|=7.426482e-02  max|dG|=3.929548e-01  bound=1.744447e+00  viol=False  acc 0.7873->0.9666 drop=-0.1794  p1=0.791508 sep=False
+  L0.5  beta=0 d1 m1 cut=3  mean|dG|=2.135573e-01  max|dG|=9.814908e-01  bound=2.585835e+00  viol=False  acc 0.7873->0.5950 drop=0.1923  p1=0.541885 sep=False
+
+[53/64] L0.5 beta=0.03 dseed=0 mseed=0
+  L0.5  beta=0.03 d0 m0 cut=1  mean|dG|=1.614390e-01  max|dG|=9.254733e-01  bound=1.664193e+00  viol=False  acc 0.7759->0.6128 drop=0.1631  p1=0.801839 sep=False
+  L0.5  beta=0.03 d0 m0 cut=2  mean|dG|=7.401397e-02  max|dG|=5.639788e-01  bound=1.090902e+00  viol=False  acc 0.7759->0.7646 drop=0.0112  p1=0.914850 sep=False
+  L0.5  beta=0.03 d0 m0 cut=3  mean|dG|=2.147988e-01  max|dG|=9.741664e-01  bound=2.241744e+00  viol=False  acc 0.7759->0.6014 drop=0.1745  p1=0.640430 sep=False
+
+[54/64] L0.5 beta=0.03 dseed=0 mseed=1
+  L0.5  beta=0.03 d0 m1 cut=1  mean|dG|=1.801483e-01  max|dG|=8.442222e-01  bound=1.994392e+00  viol=False  acc 0.8037->0.6302 drop=0.1735  p1=0.589386 sep=False
+  L0.5  beta=0.03 d0 m1 cut=2  mean|dG|=6.116594e-02  max|dG|=3.325710e-01  bound=8.224540e-01  viol=False  acc 0.8037->0.8144 drop=-0.0106  p1=0.930171 sep=False
+  L0.5  beta=0.03 d0 m1 cut=3  mean|dG|=1.813479e-01  max|dG|=9.594040e-01  bound=2.112654e+00  viol=False  acc 0.8037->0.6268 drop=0.1770  p1=0.539246 sep=False
+
+[55/64] L0.5 beta=0.03 dseed=1 mseed=0
+  L0.5  beta=0.03 d1 m0 cut=1  mean|dG|=2.094233e-01  max|dG|=9.827383e-01  bound=2.128921e+00  viol=False  acc 0.7570->0.6006 drop=0.1564  p1=0.741910 sep=False
+  L0.5  beta=0.03 d1 m0 cut=2  mean|dG|=7.028948e-02  max|dG|=5.774704e-01  bound=1.067705e+00  viol=False  acc 0.7570->0.7766 drop=-0.0196  p1=0.935084 sep=False
+  L0.5  beta=0.03 d1 m0 cut=3  mean|dG|=2.016870e-01  max|dG|=9.827280e-01  bound=2.679001e+00  viol=False  acc 0.7570->0.6074 drop=0.1496  p1=0.591307 sep=False
+
+[56/64] L0.5 beta=0.03 dseed=1 mseed=1
+  L0.5  beta=0.03 d1 m1 cut=1  mean|dG|=2.027694e-01  max|dG|=9.505111e-01  bound=2.164872e+00  viol=False  acc 0.7874->0.6395 drop=0.1479  p1=0.699881 sep=False
+  L0.5  beta=0.03 d1 m1 cut=2  mean|dG|=7.330972e-02  max|dG|=4.260599e-01  bound=7.412587e-01  viol=False  acc 0.7874->0.9176 drop=-0.1302  p1=0.964814 sep=False
+  L0.5  beta=0.03 d1 m1 cut=3  mean|dG|=2.160720e-01  max|dG|=9.840335e-01  bound=2.495992e+00  viol=False  acc 0.7874->0.6255 drop=0.1619  p1=0.601052 sep=False
+
+[57/64] L0.75 beta=0 dseed=0 mseed=0
+  L0.75 beta=0 d0 m0 cut=1  mean|dG|=2.580373e-01  max|dG|=7.443257e-01  bound=3.123360e+00  viol=False  acc 1.0000->0.5131 drop=0.4869  p1=0.384327 sep=False
+  L0.75 beta=0 d0 m0 cut=2  mean|dG|=2.481284e-01  max|dG|=6.743312e-01  bound=3.178343e+00  viol=False  acc 1.0000->0.5035 drop=0.4965  p1=0.362460 sep=False
+  L0.75 beta=0 d0 m0 cut=3  mean|dG|=3.098984e-01  max|dG|=9.020439e-01  bound=3.035522e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.418469 sep=False
+
+[58/64] L0.75 beta=0 dseed=0 mseed=1
+  L0.75 beta=0 d0 m1 cut=1  mean|dG|=2.895667e-01  max|dG|=8.574667e-01  bound=3.156452e+00  viol=False  acc 1.0000->0.6220 drop=0.3780  p1=0.381525 sep=False
+  L0.75 beta=0 d0 m1 cut=2  mean|dG|=2.492269e-01  max|dG|=6.717808e-01  bound=3.037547e+00  viol=False  acc 1.0000->0.6564 drop=0.3436  p1=0.427244 sep=False
+  L0.75 beta=0 d0 m1 cut=3  mean|dG|=2.969664e-01  max|dG|=9.705752e-01  bound=3.089392e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.407526 sep=False
+
+[59/64] L0.75 beta=0 dseed=1 mseed=0
+  L0.75 beta=0 d1 m0 cut=1  mean|dG|=3.033397e-01  max|dG|=9.719355e-01  bound=2.994945e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.583093 sep=False
+  L0.75 beta=0 d1 m0 cut=2  mean|dG|=2.852363e-01  max|dG|=9.037312e-01  bound=2.919665e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.603788 sep=False
+  L0.75 beta=0 d1 m0 cut=3  mean|dG|=2.971629e-01  max|dG|=9.571264e-01  bound=2.754057e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.647461 sep=False
+
+[60/64] L0.75 beta=0 dseed=1 mseed=1
+  L0.75 beta=0 d1 m1 cut=1  mean|dG|=3.035328e-01  max|dG|=9.792298e-01  bound=3.017575e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.587337 sep=False
+  L0.75 beta=0 d1 m1 cut=2  mean|dG|=2.876189e-01  max|dG|=9.229048e-01  bound=2.904978e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.617558 sep=False
+  L0.75 beta=0 d1 m1 cut=3  mean|dG|=2.987455e-01  max|dG|=9.571937e-01  bound=2.765051e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.653514 sep=False
+
+[61/64] L0.75 beta=0.03 dseed=0 mseed=0
+  L0.75 beta=0.03 d0 m0 cut=1  mean|dG|=2.739925e-01  max|dG|=9.840948e-01  bound=1.554438e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.779604 sep=False
+  L0.75 beta=0.03 d0 m0 cut=2  mean|dG|=2.333990e-01  max|dG|=8.305907e-01  bound=1.274537e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.851829 sep=False
+  L0.75 beta=0.03 d0 m0 cut=3  mean|dG|=2.737229e-01  max|dG|=9.836334e-01  bound=1.628160e+00  viol=False  acc 1.0000->0.6640 drop=0.3360  p1=0.758202 sep=False
+
+[62/64] L0.75 beta=0.03 dseed=0 mseed=1
+  L0.75 beta=0.03 d0 m1 cut=1  mean|dG|=2.692781e-01  max|dG|=9.685754e-01  bound=1.544302e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.867463 sep=False
+  L0.75 beta=0.03 d0 m1 cut=2  mean|dG|=2.650897e-01  max|dG|=9.532438e-01  bound=1.506418e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.873886 sep=False
+  L0.75 beta=0.03 d0 m1 cut=3  mean|dG|=2.725939e-01  max|dG|=9.684779e-01  bound=1.553757e+00  viol=False  acc 1.0000->0.6693 drop=0.3307  p1=0.865835 sep=False
+
+[63/64] L0.75 beta=0.03 dseed=1 mseed=0
+  L0.75 beta=0.03 d1 m0 cut=1  mean|dG|=2.989144e-01  max|dG|=9.851535e-01  bound=1.553704e+00  viol=False  acc 0.9995->0.6723 drop=0.3273  p1=0.777650 sep=False
+  L0.75 beta=0.03 d1 m0 cut=2  mean|dG|=2.530379e-01  max|dG|=8.306794e-01  bound=1.275492e+00  viol=False  acc 0.9995->0.6723 drop=0.3273  p1=0.850150 sep=False
+  L0.75 beta=0.03 d1 m0 cut=3  mean|dG|=2.782367e-01  max|dG|=9.448613e-01  bound=1.557597e+00  viol=False  acc 0.9995->0.6716 drop=0.3279  p1=0.776534 sep=False
+
+[64/64] L0.75 beta=0.03 dseed=1 mseed=1
+  L0.75 beta=0.03 d1 m1 cut=1  mean|dG|=2.954298e-01  max|dG|=9.458050e-01  bound=1.823804e+00  viol=False  acc 1.0000->0.6723 drop=0.3277  p1=0.749539 sep=False
+  L0.75 beta=0.03 d1 m1 cut=2  mean|dG|=2.498077e-01  max|dG|=8.288617e-01  bound=1.299801e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.872785 sep=False
+  L0.75 beta=0.03 d1 m1 cut=3  mean|dG|=2.909222e-01  max|dG|=9.456933e-01  bound=1.685633e+00  viol=False  acc 1.0000->0.6727 drop=0.3273  p1=0.786051 sep=False
+
+========== PART B SUMMARY ==========
+n_(model,cut)=192  n_violate=0
+separable-cut acc_drop: n=24  mean=0.000646  max=0.015250  n_drop>0.02=0
+  sep R1 beta=0 cut=2 d0 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=1.4671e-01 p1=0.882066
+  sep R1 beta=0 cut=2 d0 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=1.5546e-01 p1=0.875874
+  sep R1 beta=0 cut=2 d1 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=3.4637e-03 p1=0.999804
+  sep R1 beta=0 cut=2 d1 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=5.4116e-03 p1=0.999737
+  sep R1 beta=0.03 cut=2 d0 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=7.1026e-03 p1=0.999837
+  sep R1 beta=0.03 cut=2 d0 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=3.5634e-03 p1=0.999782
+  sep R1 beta=0.03 cut=2 d1 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=2.3915e-03 p1=0.999956
+  sep R1 beta=0.03 cut=2 d1 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=4.8388e-03 p1=0.999733
+  sep R3 beta=0 cut=1 d0 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=6.4841e-03 p1=0.999054
+  sep R3 beta=0 cut=1 d0 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=8.6583e-03 p1=0.998712
+  sep R3 beta=0 cut=1 d1 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=2.1392e-03 p1=0.999052
+  sep R3 beta=0 cut=1 d1 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=2.4147e-03 p1=0.999777
+  sep R3 beta=0.03 cut=1 d0 m0  drop=0.000000  acc 0.9935->0.9935  max|dG|=5.8659e-03 p1=0.999858
+  sep R3 beta=0.03 cut=1 d0 m1  drop=0.000125  acc 0.9940->0.9939  max|dG|=1.0991e-01 p1=0.990277
+  sep R3 beta=0.03 cut=1 d1 m0  drop=0.000000  acc 0.9956->0.9956  max|dG|=9.2266e-02 p1=0.991861
+  sep R3 beta=0.03 cut=1 d1 m1  drop=0.015250  acc 1.0000->0.9848  max|dG|=2.5831e-01 p1=0.961313
+  sep R4p beta=0 cut=2 d0 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=1.3138e-01 p1=0.887102
+  sep R4p beta=0 cut=2 d0 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=1.6119e-01 p1=0.882675
+  sep R4p beta=0 cut=2 d1 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=1.5643e-03 p1=0.999929
+  sep R4p beta=0 cut=2 d1 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=3.6276e-03 p1=0.999427
+  sep R4p beta=0.03 cut=2 d0 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=4.1166e-02 p1=0.996886
+  sep R4p beta=0.03 cut=2 d0 m1  drop=0.000000  acc 1.0000->1.0000  max|dG|=5.7687e-03 p1=0.999873
+  sep R4p beta=0.03 cut=2 d1 m0  drop=0.000000  acc 1.0000->1.0000  max|dG|=5.7321e-02 p1=0.994065
+  sep R4p beta=0.03 cut=2 d1 m1  drop=0.000125  acc 1.0000->0.9999  max|dG|=3.9083e-02 p1=0.993907
+
+========== PART C SUMMARY (mean over seeds) ==========
+  R2 r=1 beta=0  unw_mean|dG|=2.976098e-01  w_mean|dG|=2.868659e-01  unw_max=9.890747e-01  w_max=9.886910e-01  w_better=True n=4
+  R2 r=2 beta=0  unw_mean|dG|=1.518406e-01  w_mean|dG|=1.392473e-01  unw_max=9.881307e-01  w_max=9.869473e-01  w_better=True n=4
+  R2 r=4 beta=0  unw_mean|dG|=2.608671e-04  w_mean|dG|=8.660292e-05  unw_max=4.625260e-03  w_max=4.666082e-03  w_better=True n=4
+  R2 r=1 beta=0.03  unw_mean|dG|=2.818381e-01  w_mean|dG|=2.790273e-01  unw_max=9.863560e-01  w_max=9.863522e-01  w_better=True n=4
+  R2 r=2 beta=0.03  unw_mean|dG|=1.454014e-01  w_mean|dG|=1.349045e-01  unw_max=9.860406e-01  w_max=9.816166e-01  w_better=True n=4
+  R2 r=4 beta=0.03  unw_mean|dG|=6.535391e-05  w_mean|dG|=2.167801e-05  unw_max=2.439037e-03  w_max=1.223744e-03  w_better=True n=4
+  R4 r=1 beta=0  unw_mean|dG|=3.035976e-01  w_mean|dG|=2.948751e-01  unw_max=7.090486e-01  w_max=9.131203e-01  w_better=True n=4
+  R4 r=2 beta=0  unw_mean|dG|=2.180873e-01  w_mean|dG|=2.040773e-01  unw_max=6.878806e-01  w_max=8.702850e-01  w_better=True n=4
+  R4 r=4 beta=0  unw_mean|dG|=7.095706e-02  w_mean|dG|=6.464460e-02  unw_max=3.272299e-01  w_max=6.012880e-01  w_better=True n=4
+  R4 r=1 beta=0.03  unw_mean|dG|=2.815970e-01  w_mean|dG|=3.026075e-01  unw_max=8.801607e-01  w_max=8.095146e-01  w_better=False n=4
+  R4 r=2 beta=0.03  unw_mean|dG|=1.672595e-01  w_mean|dG|=1.758925e-01  unw_max=8.056344e-01  w_max=7.906154e-01  w_better=False n=4
+  R4 r=4 beta=0.03  unw_mean|dG|=4.381566e-02  w_mean|dG|=4.164156e-02  unw_max=5.106353e-01  w_max=5.370566e-01  w_better=True n=4
+Part C: data-weighted lower mean|dG| in 10/12 (rule,r,beta) cases
+
+TOTAL_SECONDS=13.00
+wrote split results json

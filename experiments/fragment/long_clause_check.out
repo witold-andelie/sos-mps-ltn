@@ -1,0 +1,8 @@
+check seed 0 p=1: 55,587,346 walks enumerated, recursion/enumeration - 1 = -6.5e-13, 4,000,000 draws/recursion - 1 = +2.8e-05 (standard error 2.5e-05)
+check seed 0 p=2: 55,587,346 walks enumerated, recursion/enumeration - 1 = +4.8e-13, 4,000,000 draws/recursion - 1 = +5.5e-05 (standard error 5.0e-05)
+check seed 0 p=6: 55,587,346 walks enumerated, recursion/enumeration - 1 = -1.9e-13, 4,000,000 draws/recursion - 1 = +1.6e-04 (standard error 1.5e-04)
+check seed 0: Sat after three exact steps 0.667049494414, from a loss written out by hand 0.667049494414
+check seed 1 p=1: 55,587,346 walks enumerated, recursion/enumeration - 1 = +2.0e-13, 4,000,000 draws/recursion - 1 = -6.8e-06 (standard error 2.8e-05)
+check seed 1 p=2: 55,587,346 walks enumerated, recursion/enumeration - 1 = -9.7e-13, 4,000,000 draws/recursion - 1 = -1.1e-05 (standard error 5.5e-05)
+check seed 1 p=6: 55,587,346 walks enumerated, recursion/enumeration - 1 = -1.2e-12, 4,000,000 draws/recursion - 1 = +6.0e-06 (standard error 1.7e-04)
+check seed 1: Sat after three exact steps 0.674099178520, from a loss written out by hand 0.674099178520

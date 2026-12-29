@@ -1,0 +1,20 @@
+[PASS] exact_case_01 E=20 D=2.0 chi=1 q=1 d=2 m=1 Nw=36 |S|=16 val_rel=0.00e+00 grad_rel=1.48e-15 score_rel=2.36e-14
+[PASS] exact_case_02 E=20 D=5.0 chi=2 q=2 d=3 m=1 Nw=34 |S|=30 val_rel=1.08e-15 grad_rel=3.54e-15 score_rel=2.64e-15
+[PASS] exact_case_03 E=20 D=inf chi=3 q=1 d=2 m=2 Nw=77 |S|=56 val_rel=6.79e-16 grad_rel=4.13e-15 score_rel=1.87e-15
+[PASS] exact_case_04 E=40 D=2.0 chi=2 q=1 d=3 m=2 Nw=65 |S|=16 val_rel=6.03e-16 grad_rel=8.22e-16 score_rel=3.34e-15
+[PASS] exact_case_05 E=40 D=5.0 chi=3 q=2 d=2 m=1 Nw=50 |S|=22 val_rel=5.00e-16 grad_rel=3.55e-14 score_rel=3.04e-15
+[PASS] exact_case_06 E=40 D=inf chi=1 q=2 d=3 m=1 Nw=201 |S|=70 val_rel=8.84e-16 grad_rel=3.10e-15 score_rel=2.03e-15
+[PASS] exact_case_07 E=80 D=2.0 chi=3 q=1 d=3 m=2 Nw=275 |S|=154 val_rel=2.20e-15 grad_rel=3.86e-15 score_rel=7.58e-15
+[PASS] exact_case_08 E=80 D=5.0 chi=1 q=1 d=2 m=1 Nw=356 |S|=140 val_rel=1.07e-15 grad_rel=2.14e-14 score_rel=5.13e-14
+[PASS] exact_case_09 E=80 D=inf chi=2 q=2 d=2 m=2 Nw=679 |S|=436 val_rel=8.88e-16 grad_rel=2.50e-12 score_rel=5.00e-15
+[PASS] exact_case_10 E=20 D=5.0 chi=3 q=2 d=3 m=2 Nw=18 |S|=10 val_rel=0.00e+00 grad_rel=1.70e-15 score_rel=3.51e-15
+[PASS] exact_case_11 E=40 D=2.0 chi=1 q=2 d=2 m=1 Nw=61 |S|=22 val_rel=7.77e-16 grad_rel=9.56e-13 score_rel=8.88e-16
+[PASS] exact_case_12 E=80 D=5.0 chi=2 q=1 d=3 m=1 Nw=413 |S|=328 val_rel=3.23e-15 grad_rel=6.62e-15 score_rel=1.45e-14
+[PASS] exact_case_13 E=40 D=inf chi=3 q=2 d=3 m=2 Nw=189 |S|=56 val_rel=1.30e-16 grad_rel=2.40e-15 score_rel=2.41e-15
+[PASS] exact_case_14 E=80 D=2.0 chi=2 q=2 d=3 m=2 Nw=291 |S|=94 val_rel=1.11e-15 grad_rel=4.87e-15 score_rel=5.22e-15
+[PASS] sampler_case_01 E=25 D=2.0 Nw=25 |S|=14 chi2=20.11 p=0.6902 S_half_ok=True M_half_ok=True
+[PASS] sampler_case_02 E=35 D=5.0 Nw=83 |S|=15 chi2=84.70 p=0.3971 S_half_ok=True M_half_ok=True
+[PASS] sampler_case_03 E=40 D=inf Nw=228 |S|=141 chi2=230.38 p=0.4250 S_half_ok=True M_half_ok=True
+[PASS] real_prefix_300k Nw_axw=12267 Nw_bf=12267 |S|_axw=0 |S|_bf=0
+[PASS] real_G_train n_train=3047007 Nw=27440166 (expected 27440166) |S|=40376 (expected 40376)
+SUMMARY: PASS=19 FAIL=0 TOTAL=19 (9.26s)

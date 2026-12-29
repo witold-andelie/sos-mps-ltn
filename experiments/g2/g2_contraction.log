@@ -1,0 +1,164 @@
+g2_contraction.py
+numpy 2.1.3  torch_available=False
+dtype=float64  torch.set_num_threads attempted (2)
+NOTE: torch 2.12.0+cu126 failed to load c10.dll (WinError 1114); all numerics use NumPy float64. QR reverse-mode VJP replaces torch autograd; it was checked against finite differences.
+
+========== PART 1: correctness vs brute force ==========
+
+--- C1 Cartesian mean ---
+  C1 seed=101 N=16 K=2 d=4 chi=2 q=1 m=1 n_tuples=256 contract=9.340568580034e-02 brute=9.340568580034e-02 abs=0.000000e+00 rel=0.000000e+00
+  C1 seed=102 N=12 K=3 d=4 chi=2 q=2 m=2 n_tuples=1728 contract=2.538714732765e-01 brute=2.538714732765e-01 abs=0.000000e+00 rel=0.000000e+00
+  C1 seed=103 N=8 K=4 d=8 chi=4 q=1 m=1 n_tuples=4096 contract=2.883856472037e-04 brute=2.883856472037e-04 abs=5.421011e-20 rel=1.879778e-16
+  C1 seed=104 N=6 K=5 d=8 chi=4 q=2 m=4 n_tuples=7776 contract=4.811890112497e-03 brute=4.811890112497e-03 abs=8.673617e-19 rel=1.802539e-16
+  C1 seed=105 N=20 K=3 d=8 chi=2 q=1 m=2 n_tuples=8000 contract=3.109525428672e-03 brute=3.109525428672e-03 abs=4.336809e-19 rel=1.394685e-16
+  C1 seed=106 N=10 K=4 d=4 chi=4 q=2 m=1 n_tuples=10000 contract=3.731764774238e-02 brute=3.731764774238e-02 abs=6.938894e-18 rel=1.859414e-16
+  C1 seed=107 N=7 K=5 d=4 chi=2 q=2 m=1 n_tuples=16807 contract=2.581101512353e-02 brute=2.581101512353e-02 abs=0.000000e+00 rel=0.000000e+00
+  C1 seed=108 N=32 K=2 d=8 chi=4 q=1 m=4 n_tuples=1024 contract=5.822400967996e-02 brute=5.822400967996e-02 abs=6.938894e-18 rel=1.191758e-16
+C1 SUMMARY  n_instances=8  max_abs=6.938894e-18  max_rel=1.879778e-16
+
+--- C2 walks on a graph ---
+  C2 seed=201 N=20 K=2 d=4 chi=2 q=1 m=1 n_walks=60 count_dp=60.0 S_contract=2.604537401120e+00 S_brute=2.604537401120e+00 mean_c=4.340895668534e-02 mean_b=4.340895668534e-02 abs=4.440892e-16 rel=1.705060e-16
+  C2 seed=202 N=20 K=3 d=4 chi=2 q=2 m=2 n_walks=180 count_dp=180.0 S_contract=4.902372983542e+01 S_brute=4.902372983542e+01 mean_c=2.723540546412e-01 mean_b=2.723540546412e-01 abs=1.421085e-14 rel=2.898771e-16
+  C2 seed=203 N=20 K=4 d=8 chi=4 q=1 m=1 n_walks=540 count_dp=540.0 S_contract=2.412874037169e-01 S_brute=2.412874037169e-01 mean_c=4.468285254016e-04 mean_b=4.468285254016e-04 abs=8.326673e-17 rel=3.450936e-16
+  C2 seed=204 N=20 K=5 d=8 chi=4 q=2 m=4 n_walks=1620 count_dp=1620.0 S_contract=6.541922134233e+00 S_brute=6.541922134233e+00 mean_c=4.038223539650e-03 mean_b=4.038223539650e-03 abs=0.000000e+00 rel=0.000000e+00
+  C2 seed=205 N=50 K=2 d=4 chi=4 q=2 m=1 n_walks=150 count_dp=150.0 S_contract=1.596950330512e+01 S_brute=1.596950330512e+01 mean_c=1.064633553675e-01 mean_b=1.064633553675e-01 abs=1.776357e-15 rel=1.112343e-16
+  C2 seed=206 N=50 K=3 d=8 chi=2 q=1 m=2 n_walks=450 count_dp=450.0 S_contract=1.772489706521e+00 S_brute=1.772489706521e+00 mean_c=3.938866014490e-03 mean_b=3.938866014490e-03 abs=2.220446e-16 rel=1.252727e-16
+  C2 seed=207 N=50 K=4 d=4 chi=2 q=2 m=2 n_walks=1350 count_dp=1350.0 S_contract=1.485723584636e+02 S_brute=1.485723584636e+02 mean_c=1.100535988619e-01 mean_b=1.100535988619e-01 abs=0.000000e+00 rel=0.000000e+00
+  C2 seed=208 N=50 K=5 d=8 chi=4 q=1 m=1 n_walks=4050 count_dp=4050.0 S_contract=1.380586549316e-01 S_brute=1.380586549316e-01 mean_c=3.408855677324e-05 mean_b=3.408855677324e-05 abs=0.000000e+00 rel=0.000000e+00
+C2 SUMMARY  n_instances=8  max_abs=1.421085e-14  max_rel=3.450936e-16
+
+--- C2b closed walks ---
+  C2b seed=301 N=8 K=2 d=4 chi=2 q=1 m=1 n_walks=12 count_dp=12.0 S_contract=6.404479652941e-01 S_brute=6.404479652941e-01 mean_c=5.337066377451e-02 mean_b=5.337066377451e-02 abs=0.000000e+00 rel=0.000000e+00
+  C2b seed=302 N=8 K=3 d=4 chi=2 q=2 m=2 n_walks=18 count_dp=18.0 S_contract=5.643826523898e+00 S_brute=5.643826523898e+00 mean_c=3.135459179943e-01 mean_b=3.135459179943e-01 abs=0.000000e+00 rel=0.000000e+00
+  C2b seed=303 N=8 K=4 d=8 chi=4 q=1 m=1 n_walks=76 count_dp=76.0 S_contract=1.034921088915e-02 S_brute=1.034921088915e-02 mean_c=1.361738274888e-04 mean_b=1.361738274888e-04 abs=0.000000e+00 rel=0.000000e+00
+  C2b seed=304 N=10 K=3 d=8 chi=4 q=2 m=4 n_walks=24 count_dp=24.0 S_contract=1.597997131706e+00 S_brute=1.597997131706e+00 mean_c=6.658321382108e-02 mean_b=6.658321382108e-02 abs=2.220446e-16 rel=1.389518e-16
+  C2b seed=305 N=10 K=4 d=4 chi=2 q=1 m=2 n_walks=112 count_dp=112.0 S_contract=8.936803171208e-01 S_brute=8.936803171208e-01 mean_c=7.979288545721e-03 mean_b=7.979288545721e-03 abs=1.110223e-16 rel=1.242304e-16
+  C2b seed=306 N=6 K=5 d=8 chi=4 q=2 m=1 n_walks=240 count_dp=240.0 S_contract=2.466388431160e-01 S_brute=2.466388431160e-01 mean_c=1.027661846317e-03 mean_b=1.027661846317e-03 abs=2.775558e-17 rel=1.125353e-16
+C2b SUMMARY  n_instances=6  max_abs=2.220446e-16  max_rel=1.389518e-16
+
+--- C4a unary factor ---
+  C4a seed=401 N=16 K=2 d=4 chi=2 q=1 m=1 contract=2.042386770241e-02 brute=2.042386770241e-02 abs=3.469447e-18 rel=1.698722e-16
+  C4a seed=402 N=10 K=3 d=4 chi=2 q=2 m=2 contract=1.467461618695e-01 brute=1.467461618695e-01 abs=0.000000e+00 rel=0.000000e+00
+  C4a seed=403 N=8 K=4 d=8 chi=4 q=1 m=1 contract=5.710552339061e-05 brute=5.710552339061e-05 abs=2.710505e-20 rel=4.746486e-16
+  C4a seed=404 N=6 K=5 d=8 chi=4 q=2 m=4 contract=1.526646600950e-03 brute=1.526646600950e-03 abs=0.000000e+00 rel=0.000000e+00
+  C4a seed=405 N=12 K=3 d=8 chi=4 q=2 m=1 contract=7.554483400504e-03 brute=7.554483400504e-03 abs=1.734723e-18 rel=2.296283e-16
+  C4a seed=406 N=7 K=4 d=4 chi=2 q=1 m=2 contract=2.769301318185e-03 brute=2.769301318185e-03 abs=4.336809e-19 rel=1.566030e-16
+C4a SUMMARY  n_instances=6  max_abs=3.469447e-18  max_rel=4.746486e-16
+
+--- C4b product of two predicates ---
+  C4b seed=501 same=False N=8 K=2 d=4 chi=2 q=1 m=1 contract=1.017297975265e-02 brute=1.017297975265e-02 abs=1.734723e-18 rel=1.705227e-16
+  C4b seed=502 same=False N=6 K=3 d=4 chi=2 q=2 m=2 contract=5.551843278408e-02 brute=5.551843278408e-02 abs=1.387779e-17 rel=2.499672e-16
+  C4b seed=503 same=False N=5 K=4 d=8 chi=4 q=1 m=1 contract=5.746533544157e-08 brute=5.746533544157e-08 abs=0.000000e+00 rel=0.000000e+00
+  C4b seed=504 same=False N=4 K=5 d=8 chi=4 q=2 m=4 contract=1.027882439791e-05 brute=1.027882439791e-05 abs=0.000000e+00 rel=0.000000e+00
+  C4b seed=505 same=True N=8 K=3 d=4 chi=2 q=2 m=1 contract=8.217709533885e-02 brute=8.217709533885e-02 abs=2.775558e-17 rel=3.377532e-16
+    agg p=2 contract=2.258440583907e-01 brute=2.258440583907e-01 abs=0.000000e+00 rel=0.000000e+00
+  C4b seed=506 same=True N=6 K=4 d=8 chi=4 q=2 m=2 contract=6.343040304510e-05 brute=6.343040304510e-05 abs=4.065758e-20 rel=6.409794e-16
+    agg p=2 contract=6.839289218763e-03 brute=6.839289218763e-03 abs=0.000000e+00 rel=0.000000e+00
+  C4b seed=507 same=True N=10 K=2 d=8 chi=4 q=1 m=4 contract=5.233819828240e-03 brute=5.233819828240e-03 abs=8.673617e-19 rel=1.657225e-16
+    agg p=2 contract=5.523147135482e-02 brute=5.523147135482e-02 abs=1.110223e-16 rel=2.010128e-15
+  C4b seed=508 same=False N=5 K=3 d=4 chi=2 q=1 m=2 contract=5.592989711004e-04 brute=5.592989711004e-04 abs=1.084202e-19 rel=1.938502e-16
+  C4b seed=509 same=True N=7 K=3 d=8 chi=4 q=2 m=2 contract=1.056040265507e-03 brute=1.056040265507e-03 abs=4.336809e-19 rel=4.106670e-16
+    agg p=2 contract=2.731267532429e-02 brute=2.731267532429e-02 abs=1.110223e-16 rel=4.064864e-15
+  C4b seed=510 same=True N=5 K=4 d=4 chi=2 q=1 m=1 contract=1.114674411712e-05 brute=1.114674411712e-05 abs=6.776264e-21 rel=6.079142e-16
+    agg p=2 contract=1.593739114811e-03 brute=1.593739114811e-03 abs=1.110223e-16 rel=6.966153e-14
+C4b SUMMARY  n_instances=10  max_abs=2.775558e-17  max_rel=6.409794e-16
+
+--- p=2 aggregator 1 - sqrt(mean((1-G)^2)) ---
+  agg seed=505 contract=2.258440583907e-01 brute=2.258440583907e-01 abs=0.000000e+00 rel=0.000000e+00
+  agg seed=506 contract=6.839289218763e-03 brute=6.839289218763e-03 abs=0.000000e+00 rel=0.000000e+00
+  agg seed=507 contract=5.523147135482e-02 brute=5.523147135482e-02 abs=1.110223e-16 rel=2.010128e-15
+  agg seed=509 contract=2.731267532429e-02 brute=2.731267532429e-02 abs=1.110223e-16 rel=4.064864e-15
+  agg seed=510 contract=1.593739114811e-03 brute=1.593739114811e-03 abs=1.110223e-16 rel=6.966153e-14
+aggregator_p2 SUMMARY  n_instances=5  max_abs=1.110223e-16  max_rel=6.966153e-14
+
+========== PART 2: scaling (wall-clock seconds) ==========
+
+--- C1 scaling  d=8 chi=4 q=2 m=2 ---
+     N    K       n_tuples   t_contract_s      t_brute_s
+     8    2             64   4.540000e-05   1.081000e-04
+     8    3            512   7.750000e-05   7.931000e-04
+     8    4           4096   7.490000e-05   1.058160e-02
+     8    5          32768   9.630000e-05   1.040726e-01
+     8    6         262144   1.151000e-04   9.912931e-01
+    16    2            256   4.550000e-05   3.301000e-04
+    16    3           4096   5.760000e-05   6.801500e-03
+    16    4          65536   7.820000e-05   1.592547e-01
+    16    5        1048576   9.740000e-05   3.184343e+00
+    16    6       16777216   1.180000e-04            n/a
+    32    2           1024   4.070000e-05   1.058200e-03
+    32    3          32768   5.730000e-05   5.293290e-02
+    32    4        1048576   8.130000e-05   2.404206e+00
+    32    5       33554432   9.580000e-05            n/a
+    32    6     1073741824   1.102000e-04            n/a
+    64    2           4096   3.920000e-05   3.961200e-03
+    64    3         262144   6.050000e-05   4.208509e-01
+    64    4       16777216   8.250000e-05            n/a
+    64    5     1073741824   9.410000e-05            n/a
+    64    6    68719476736   1.145000e-04            n/a
+   256    2          65536   4.070000e-05   6.045690e-02
+   256    3       16777216   6.620000e-05            n/a
+   256    4     4294967296   8.010000e-05            n/a
+   256    5  1099511627776   9.850000e-05            n/a
+   256    6 281474976710656   1.186000e-04            n/a
+
+--- C2 scaling  avg_out=3 d=8 chi=4 q=2 m=2 ---
+     N    K        n_walks   t_contract_s      t_brute_s
+    50    3            450   1.408000e-04   7.579000e-04
+    50    4           1350   1.942000e-04   3.109400e-03
+    50    5           4050   2.523000e-04   1.321240e-02
+    50    6          12150   3.098000e-04   4.671120e-02
+   200    3           1800   4.242000e-04   2.908000e-03
+   200    4           5400   6.202000e-04   1.264700e-02
+   200    5          16200   8.023000e-04   4.972090e-02
+   200    6          48600   9.823000e-04   1.794687e-01
+  1000    3           9000   1.945000e-03   1.524110e-02
+  1000    4          27000   3.091800e-03   6.358780e-02
+  1000    5          81000   4.223500e-03   2.437262e-01
+  1000    6         243000   4.958200e-03   9.030657e-01
+  5000    3          45000   1.246180e-02   7.562520e-02
+  5000    4         135000   1.754120e-02   3.241120e-01
+  5000    5         405000   2.255590e-02   1.230439e+00
+  5000    6        1215000   2.783120e-02   4.534060e+00
+
+--- C4b scaling  K=4 N=32 q=2 m=2 ---
+   chi    d       n_tuples   t_contract_s      t_brute_s
+     2    4        1048576   3.584000e-04   1.564093e+00
+     2    8        1048576   3.644000e-04   1.843366e+00
+     4    4        1048576   3.831100e-03   4.024075e+00
+     4    8        1048576   3.929300e-03   4.731233e+00
+     8    4        1048576   8.508200e-02   1.158877e+01
+     8    8        1048576   8.567820e-02   1.359965e+01
+
+========== PART 3: exact vs sampled quantifier ==========
+K=4 d=8 N=64 per position (N^K = 16777216 tuples)
+
+pred          B       exact_mean         mean_est     rel_bias           cv  frac_no_G>0.5
+
+[rare] exact mean (contraction) = 5.184411469734e-06
+rare         64   5.18441147e-06   3.04415003e-07 -9.412826e-01 8.969252e+00       1.000000
+rare        256   5.18441147e-06   8.08043407e-06 5.586020e-01 2.029959e+01       0.998000
+rare       1024   5.18441147e-06   1.61207574e-06 -6.890533e-01 1.799092e+01       0.999000
+rare       4096   5.18441147e-06   5.23330856e-06 9.431561e-03 6.080886e+00       0.980000
+  [rare] exact grad wall time (one call) = 3.604000e-04 s
+       B     mean_cos      min_cos    t_sampled_s
+      64     0.117954    -0.351718   2.732000e-04
+     256     0.102438    -0.362164   2.958000e-04
+    1024     0.117533    -0.367009   4.479000e-04
+    4096     0.117405    -0.250694   9.488000e-04
+  [rare] exact vs sampled: t_exact=3.604000e-04 s; sampled per B in table above
+
+[dense] exact mean (contraction) = 7.728729400956e-03
+dense        64   7.72872940e-03   7.71768469e-03 -1.429046e-03 8.537932e-02       1.000000
+dense       256   7.72872940e-03   7.72498223e-03 -4.848367e-04 4.346488e-02       1.000000
+dense      1024   7.72872940e-03   7.73170471e-03 3.849679e-04 2.136554e-02       1.000000
+dense      4096   7.72872940e-03   7.72517333e-03 -4.601113e-04 1.106088e-02       1.000000
+  [dense] exact grad wall time (one call) = 4.413000e-04 s
+       B     mean_cos      min_cos    t_sampled_s
+      64     0.362448     0.143436   5.844000e-04
+     256     0.607094     0.431135   1.499700e-03
+    1024     0.839452     0.746597   5.417000e-03
+    4096     0.949848     0.899717   2.237590e-02
+  [dense] exact vs sampled: t_exact=4.413000e-04 s; sampled per B in table above
+
+Wrote results.json  total_wall_s=74.247
+done

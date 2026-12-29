@@ -1,0 +1,14 @@
+{'arm': 'exact', 'B': None, 'median_ms': 50.906, 'min_ms': 50.736, 'max_ms': 51.032, 'peak_gb': 2.055}
+{'arm': 'plugin', 'B': 1024, 'median_ms': 3.798, 'min_ms': 3.748, 'max_ms': 3.991, 'peak_gb': 1.056}
+{'arm': 'plugin', 'B': 2048, 'median_ms': 3.798, 'min_ms': 3.745, 'max_ms': 3.841, 'peak_gb': 1.058}
+{'arm': 'plugin', 'B': 4096, 'median_ms': 3.85, 'min_ms': 3.81, 'max_ms': 3.914, 'peak_gb': 1.061}
+{'arm': 'plugin', 'B': 8192, 'median_ms': 3.973, 'min_ms': 3.939, 'max_ms': 3.999, 'peak_gb': 1.068}
+{'arm': 'plugin', 'B': 16384, 'median_ms': 4.235, 'min_ms': 4.181, 'max_ms': 4.354, 'peak_gb': 1.082}
+{'arm': 'plugin', 'B': 32768, 'median_ms': 4.722, 'min_ms': 4.691, 'max_ms': 4.814, 'peak_gb': 1.11}
+{'arm': 'plugin', 'B': 65536, 'median_ms': 5.714, 'min_ms': 5.672, 'max_ms': 5.869, 'peak_gb': 1.165}
+{'arm': 'plugin', 'B': 131072, 'median_ms': 7.823, 'min_ms': 7.753, 'max_ms': 7.884, 'peak_gb': 1.276}
+{'arm': 'plugin', 'B': 262144, 'median_ms': 12.107, 'min_ms': 12.055, 'max_ms': 12.193, 'peak_gb': 1.497}
+{'arm': 'plugin', 'B': 524288, 'median_ms': 21.177, 'min_ms': 21.121, 'max_ms': 21.233, 'peak_gb': 1.938}
+{'arm': 'plugin', 'B': 1048576, 'median_ms': 40.834, 'min_ms': 40.787, 'max_ms': 40.908, 'peak_gb': 2.82}
+{'arm': 'plugin', 'B': 2097152, 'median_ms': 80.758, 'min_ms': 80.681, 'max_ms': 80.953, 'peak_gb': 4.581}
+{'arm': 'exact', 'B': None, 'median_ms': 50.925, 'min_ms': 50.86, 'max_ms': 51.042, 'peak_gb': 2.054}

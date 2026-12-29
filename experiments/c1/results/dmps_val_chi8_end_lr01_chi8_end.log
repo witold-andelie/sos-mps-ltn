@@ -1,0 +1,17 @@
+log results/dmps_val_chi8_end_lr01_chi8_end.log argv ['train_mps.py', '--model', 'dmps', '--phase', 'val', '--chi', '8', '--ypos', 'end', '--epochs', '25', '--patience', '8', '--batch', '512', '--lr', '0.01', '--seed', '0', '--tag', 'dmps_val_chi8_end_lr01']
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+=== dmps chi=8 ypos=end params=53210 seed=0
+epoch 001  train_loss=1740.1767  val_rmse=42.1377  best=inf@0
+epoch 002  train_loss=1741.8610  val_rmse=42.1538  best=42.1377@1
+epoch 003  train_loss=1739.3941  val_rmse=42.1632  best=42.1377@1
+epoch 004  train_loss=1740.3684  val_rmse=42.1824  best=42.1377@1
+epoch 005  train_loss=1739.6287  val_rmse=42.1857  best=42.1377@1
+epoch 006  train_loss=1740.9526  val_rmse=42.1682  best=42.1377@1
+epoch 007  train_loss=1739.8781  val_rmse=42.1485  best=42.1377@1
+epoch 008  train_loss=1740.5933  val_rmse=42.1696  best=42.1377@1
+epoch 009  train_loss=1739.9633  val_rmse=42.1533  best=42.1377@1
+early stop at epoch 9, best epoch 1
+config chi=8 ypos=end val_rmse=42.1377 epoch=1 params=53210
+torch.cuda.max_memory_allocated() = 32140288 (0.0299 GiB)
+host RSS = 1398464512 (1.3024 GiB)  peak working set = 1398661120 (1.3026 GiB)
+SELECTED {'chi': 8, 'ypos': 'end', 'y_site': 84, 'params': 53210, 'val_rmse': 42.137690458708924, 'val_rmse_median': None, 'val_nll': None, 'val_cover80': None, 'best_epoch': 1, 'train_seconds': 41.93454190000193, 'epochs_ran': 8, 'seed': 0}

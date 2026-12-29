@@ -1,0 +1,72 @@
+{
+  "jobs": [
+    {
+      "spec": {
+        "dataset": "WikiPeople-3",
+        "model": "ncp",
+        "d": 64,
+        "lr": 0.001,
+        "loss": "l2",
+        "tau": 0.05,
+        "epochs": 40
+      },
+      "test_mrr": 0.27054574596012215,
+      "valid_mrr": 0.2608119940036658,
+      "n_params": 2360064,
+      "ckpt": "ckpt\\final_ncp_WikiPeople-3_d64_chi8_m1_lr0.001_l2_t0.05_s0.pt",
+      "out_json": "results\\final_ncp_WikiPeople-3_d64_chi8_m1_lr0.001_l2_t0.05_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "WikiPeople-4",
+        "model": "ncp",
+        "d": 32,
+        "lr": 0.001,
+        "loss": "l2",
+        "tau": 0.05,
+        "epochs": 40
+      },
+      "test_mrr": 0.07167946974380585,
+      "valid_mrr": 0.07691235439755409,
+      "n_params": 1221184,
+      "ckpt": "ckpt\\final_ncp_WikiPeople-4_d32_chi8_m1_lr0.001_l2_t0.05_s0.pt",
+      "out_json": "results\\final_ncp_WikiPeople-4_d32_chi8_m1_lr0.001_l2_t0.05_s0.json"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-3",
+        "model": "split",
+        "d": 32,
+        "chi": 8,
+        "m": 4,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 15,
+        "split_cut": 1
+      },
+      "test_mrr": 0.2527951895004997,
+      "valid_mrr": 0.24966445318697386,
+      "n_params": 385440,
+      "ckpt": "ckpt\\final_split_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_c1.pt",
+      "out_json": "results\\final_split_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_c1.json"
+    },
+    {
+      "spec": {
+        "dataset": "JF17K-3",
+        "model": "split",
+        "d": 32,
+        "chi": 8,
+        "m": 4,
+        "lr": 0.003,
+        "loss": "l1",
+        "epochs": 15,
+        "split_cut": 2
+      },
+      "test_mrr": 0.2145401501781277,
+      "valid_mrr": 0.21042047658399618,
+      "n_params": 385440,
+      "ckpt": "ckpt\\final_split_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_c2.pt",
+      "out_json": "results\\final_split_JF17K-3_d32_chi8_m4_lr0.003_l1_t0.05_s0_c2.json"
+    }
+  ]
+}

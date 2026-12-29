@@ -1,0 +1,4 @@
+Cartesian p=1: joint 0.484072337452 nested 0.484072337452 |diff| 1.1e-16
+Cartesian p=2: joint 0.429817084891 nested 0.429817084891 |diff| 0.0e+00
+Walks p=1: joint 0.700000 nested 0.500000 |diff| 0.200
+Walks p=2: joint 0.541742 nested 0.359688 |diff| 0.182

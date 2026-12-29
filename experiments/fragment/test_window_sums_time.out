@@ -1,0 +1,4 @@
+W4 two premises, prefix sums: 49.6 ms for the violation and its gradient
+W4 two premises, without a subtraction: 1536.0 ms for the violation and its gradient
+W4 four premises, prefix sums: 69.5 ms for the violation and its gradient
+W4 four premises, without a subtraction: 3042.5 ms for the violation and its gradient

@@ -1,0 +1,19 @@
+N1 1 - G and (1 - G)^2 as matrix-product forms: worst |error| 5.6e-16 (float64)
+     mean (1-G)^2 = 4.1e-03: float32 relative error 1.2e-07 (new form), 8.0e-06 (expansion)
+     mean (1-G)^2 = 1.7e-07: float32 relative error 1.0e-07 (new form), 1.4e+00 (expansion)
+     mean (1-G)^2 = 2.3e-11: float32 relative error 5.0e-08 (new form), 1.0e+00 (expansion)
+N2 210008 walks, guarded share 9.2e-02: float32 relative error 7.2e-08 (automaton), 5.7e-07 (difference)
+N2 215236 walks, guarded share 1.3e-02: float32 relative error 7.2e-08 (automaton), 2.0e-06 (difference)
+N2 212826 walks, guarded share 1.2e-03: float32 relative error 1.3e-07 (automaton), 4.5e-05 (difference)
+N3 attenuation bound holds in all 18 cases: True; largest |measured / predicted relative sd - 1| for B/kappa > 1: 0.03
+     s=1e-03 p=1 B=    64 B/kappa=0.049: E[m_B]/m = 0.970 (bound 1.000)
+     s=1e-03 p=1 B=  1024 B/kappa=0.786: E[m_B]/m = 1.018 (bound 1.000)
+     s=1e-03 p=1 B= 16384 B/kappa=12.581: E[m_B]/m = 0.994 (bound 1.000)
+     s=1e-03 p=2 B=    64 B/kappa=0.038: E[m_B]/m = 0.216 (bound 0.253)
+     s=1e-03 p=2 B=  1024 B/kappa=0.609: E[m_B]/m = 0.717 (bound 1.000)
+     s=1e-03 p=2 B= 16384 B/kappa=9.744: E[m_B]/m = 0.987 (bound 1.000)
+     s=1e-03 p=6 B=    64 B/kappa=0.020: E[m_B]/m = 0.073 (bound 0.101)
+     s=1e-03 p=6 B=  1024 B/kappa=0.320: E[m_B]/m = 0.538 (bound 1.000)
+     s=1e-03 p=6 B= 16384 B/kappa=5.125: E[m_B]/m = 0.984 (bound 1.000)
+N4 max-product with back-tracking: 200 of 200 cases return a grounding with the largest violation
+ALL PASSED: True

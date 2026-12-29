@@ -1,0 +1,16 @@
+(i) 120 cases, largest relative error 1.5e-12; control with one basis vector missing: wrong in 75 cases
+(ii) Form S, rank of the first unfolding of (1 - G)^p against C(chi (chi + 1)/2 + p, p):
+    chi 2 p 1: rank 3, bound 4, full state 5
+    chi 2 p 2: rank 6, bound 10, full state 21
+    chi 2 p 3: rank 10, bound 20, full state 85
+    chi 3 p 1: rank 6, bound 7, full state 10
+    chi 3 p 2: rank 21, bound 28, full state 91
+    chi 4 p 1: rank 10, bound 11, full state 17
+    chi 4 p 2: rank 55, bound 66, full state 273
+(i) formula with two atoms: 80 cases, rank never above the bound, equal to it in 0; largest quotient 0.83
+(two free variables) N 3: numerical rank for p = 2: 3, for p = 1: 2
+(two free variables) N 5: numerical rank for p = 2: 5, for p = 1: 2
+(two free variables) N 9: numerical rank for p = 2: 9, for p = 1: 2
+(two free variables) N 17: numerical rank for p = 2: 11, for p = 1: 2
+(two free variables) N 33: numerical rank for p = 2: 13, for p = 1: 2
+(two free variables) the integral formula agrees with the double sum to at least 9.0 digits

@@ -1,0 +1,344 @@
+/* =====================================================================
+   Born-LTN project architecture: OPM (Object-Process Methodology, ISO 19450) object-process diagram
+   Render: dot -Tsvg born_ltn_opm.dot -o born_ltn_opm.svg ; dot -Tpng -Gdpi=110 born_ltn_opm.dot -o born_ltn_opm.png
+
+   How to update after an experiment (three places only):
+     [A] Section 1 "status registry": move the node ID from one status list to another.
+     [B] Objects with states in Section 2 (O_pred, O_rules): change which state cell is "current".
+     [C] The comment above each gate in Section 5 gives the fallback if the gate fails: move nodes and
+         delete edges accordingly.
+   Then update the version and date in the graph label.
+
+   OPM notation in DOT (see the legend in the diagram):
+     object = green rectangle; process = blue ellipse; state = rounded cell inside an object
+     environmental object = dashed border
+     consumption/result = solid arrow; effect = two-headed arrow; instrument = open circle end;
+     agent = filled circle end
+     aggregation = filled triangle (tip at the whole); generalization = open triangle
+     exhibition = open triangle + filled triangle (DOT cannot nest triangles; approximation)
+     invocation = dashed arrow (OPM uses a lightning line; approximation)
+   ===================================================================== */
+
+digraph BornLTN_OPM {
+
+  graph [rankdir=TB, compound=true, newrank=true, splines=true,
+         nodesep=0.5, ranksep=0.7, pad=0.3,
+         fontname="DejaVu Sans", fontsize=13, labelloc=t,
+         label="Born-LTN architecture OPD (OPM notation)   v0.9 · 2026-11-18 · G1, G2, G3 passed (toy settings, with graph-encoder controls; G3 rule splitting kept as a side study, not in the paper); label efficiency negative; G4: mechanism and scale passed, accuracy below the literature; KG link prediction weak under one protocol\nPositioning: operator MPS as an exactly quantified rule layer; exact vs sampled: no gain for the supervised classifier (G6); for guarded axioms on all AML walks exact gives the highest satisfaction, stratified sampling is close, detection does not improve (AXW)"];
+  node  [fontname="DejaVu Sans", fontsize=10, style=filled, fillcolor=white, penwidth=1.6];
+  edge  [fontname="DejaVu Sans", fontsize=9, color="#444444", arrowsize=0.9];
+
+
+  /* ===================================================================
+     1. Status registry  -- [A] after an experiment, change only this section
+        A node takes the fill colour of the list in which it first appears.
+        Each node may appear in one list only.
+     =================================================================== */
+
+  /* Planned: design fixed, no evidence yet */
+  subgraph st_planned   { node [fillcolor="#FFFFFF"];
+      P_review;
+      O_truth; O_sat; }
+
+  /* Supported by the literature: known mechanism that we use; not a new contribution */
+  subgraph st_supported { node [fillcolor="#DDEBF7"];
+      P_encode;      // standard embeddings / GATv2
+      P_q_cart;      // exact marginalization of squared circuits (Loconte 2024; Vergari 2021)
+      P_formula;     // fuzzy connectives + products of compatible circuits
+      O_emb; O_enc; }
+
+  /* At risk: a concrete failure mode is known; waiting for a gate */
+  subgraph st_risk      { node [fillcolor="#FDE3C0"];
+      G4;            // 2026-11-13 experiments/g4a (IBM AML HI-Small, 5.08 M edges, 515 k accounts):
+                     //   exact forward-backward on temporal walks equals brute force (120 cases, error <= 2.4e-13);
+                     //   full graph K=3, chi=4, 1-day window: 27 s / 2.4 GB without gradients, 43 s / 3.2 GB with (RTX 4060).
+                     //   Accuracy: edge-feature GBT F1 0.17. Literature (Multi-GNN, AAAI 2024, Table 2): GBT + graph
+                     //   features 63, Multi-PNA+EU 68.2 (F1 %). -> no accuracy claim on AML.
+                     //   2026-11-15 experiments/g6 (5 seeds): exact walk marginals do not train a better classifier
+                     //   than count-weighted sampling (test F1 0.0774 vs 0.0825) at 72x the step time.
+                     //   2026-11-17 experiments/axw (guarded p = 2 axioms on all 27.4 M training walks, 5 seeds):
+                     //   exact satisfaction 0.762, uniform B=1024 -0.214, stratified -0.022; test PR-AUC 0.020
+                     //   (base rate 0.0018) -> better satisfaction, no better detection.
+                     //   2026-11-17 experiments/g4b, one protocol for all models: Form S test MRR 0.306/0.317/0.137/0.112
+                     //   (JF17K-3/4, WikiPeople-3/4), below FormN 0.373/0.474/0.209/0.233 and n-CP 0.675/0.777 on JF17K
+                     //   -> weak as a knowledge-graph scorer; cut-entropy split prediction on KGs (part B) not run
+      P_optimize; }  // 2026-11-13 experiments/g1c part 1 (negative): rule A(x1,x2,x3)->B(x1) trained with exact
+                     //   contraction lowered B's accuracy on unlabeled entities by 0.03-0.17 at feature noise
+                     //   1.0-2.0 (0-1 of 5 seeds improved). No evidence for label efficiency; not a selling point.
+                     //   The literature also reports unstable training of real-valued squared circuits
+
+  /* Verified: the end-of-line comment must name the gate and the experiment */
+  subgraph st_verified  { node [fillcolor="#D5F0D5"];
+      G1;            // 2026-11-13 experiments/g1: three of four criteria passed. Same-class rule, C=3/6: sum-of-squares
+                     //   operator truth on positives 0.81-0.92, negatives <= 0.07; pure state 0.27 / 0.135 on positives
+                     //   (bound 1/C), accuracy stuck at 0.5 at threshold 0.5. Failed criterion: memorizing random labels,
+                     //   M=128, best 0.86 (required 0.95)
+      P_ground;      // G1: operator form 0<=E<=I holds numerically (dense operator eigenvalues in [0, 0.97]);
+                     //   difference to tuple-wise propagation <= 7e-16
+      O_pred;        // G1: "sum-of-squares isometric MPS" kept as the current form, but q>=2 is required. With q=1 the
+                     //   rank is at most m, so only m classes can be covered.
+                     //   Limitation: capacity bounded by the rank budget, weaker than an MLP at equal size; the
+                     //   function class coincides with SOCS, not a new contribution
+      G3;            // 2026-11-13 experiments/g3: all six criteria passed. Fixed embeddings, K=4, 3 classes (toy).
+                     //   experiments/g3b (jointly trained graph encoders, tuples are walks): data-weighted entropy AUC
+                     //   1.000 with 0/1/2 message-passing rounds; unweighted entropy drops to 0.97/0.94/0.90 without
+                     //   regularization. Regularization 0.03 costs up to about 10 points of accuracy when the encoder is
+                     //   trained. Weighted entropy of inseparable rules falls with message passing (1.15 -> 1.00 -> 0.58);
+                     //   the gap narrows but does not close.
+                     //   experiments/g3c (homophily 0 / 0.5 / 0.9, out-degree 2): data-weighted entropy AUC 1.000 for all
+                     //   three encoders at homophily <= 0.5; at 0.9 it is 0.88 (no message passing) / 0.97 (one round) /
+                     //   1.00 (two rounds); the loss comes from higher entropy of separable cuts (data correlation), not
+                     //   from message passing. Leakage probes never exceeded 0.04.
+                     //   Reading: the entropy measures coupling under the data distribution after the encoder, not
+                     //   purely logical coupling
+      O_syn;         // G3: five rules with planted structure plus three soft mixtures, 2 data seeds x 2 model seeds
+      O_spec;        // G3: entropy detects "cut is separable" with AUC = 1.000 (60 points, all four variants). Mean
+                     //   entropy of separable cuts: unweighted 0.155, data-weighted 0.003; inseparable cuts 1.10-1.15.
+                     //   Data-weighted entropy is monotone in the coupling strength (0.004/0.05/0.37/1.05/1.09).
+                     //   The Gram algorithm without the dense operator differs from the dense result by 9e-16;
+                     //   K=8, d=8, all 7 cuts in 0.014 s
+      P_split;       // G3: none of 192 (model, cut) splits exceeds the bound ||E||_F sqrt(1-p_1); splitting a truly
+                     //   separable cut costs at most 0.015 accuracy
+      O_rules;       // G3: a chain cannot see non-adjacent separable structure (R4: entropies 0.68-2.11 at the three
+                     //   cuts, accuracy only 0.92); detected after reordering the variables
+      P_trunc;       // G3: data-weighted truncation has the smaller mean error in 10 of 12 cells, but the margin is
+                     //   limited (about 3x at rank 4, about 4-8 % at ranks 1-2), and the maximum error is not always
+                     //   smaller. Strong evidence as a detection criterion, weak as a truncation criterion
+      O_rho;         // 2026-11-13 experiments/g1c part 2: universal axiom "for all x1, x2, D holds", weight 100.
+                     //   Operator form: satisfaction 1.000, effective rank 1.95 (1.94 at weight 0), accuracies of A and B
+                     //   unchanged. Pure state: satisfaction equals lambda_max^2, effective rank 2.47 -> 1.00,
+                     //   cosine between classes 0.34 -> 0.9995, accuracy of A 1.00 -> 0.50.
+                     //   Implication rules do not cause collapse (experiments/g1b). Toy settings only.
+      G2;            // 2026-11-13 experiments/g2: six identities against brute force, max absolute difference
+                     //   <= 1.5e-14; checked and rerun independently by the coordinator
+      P_q_walk;      // G2: walk sums and closed-walk sums equal dynamic programming (difference <= 1.5e-14);
+                     //   N=5000, K=6 in 0.035 s against 5.7 s for enumeration.
+                     //   G4a: extended to time-windowed temporal walks (prefix sums for neighbour sums), differentiable on
+                     //   the full AML graph (see G4). P2W: exact p = 2 on walks by a two-copy recursion (58 cases).
+                     //   2026-11-17: guarded quantifiers by two runs of the recursions (no enumeration of the guard set),
+                     //   float64 values and gradients equal brute force
+      O_qtruth;      // G2: rare predicate, 4096-batch sampling has coefficient of variation 6.1 and mean gradient cosine
+                     //   0.12; exact contraction has no variance
+      }
+      /* G2 also confirmed (kept as "supported by the literature" because the mechanism is known):
+         P_q_cart  Cartesian contraction, difference <= 7e-18, N=256, K=6 in 0.1 ms
+         P_formula unary-factor reweighting (C4a), product of two K-ary predicates (C4b), p=2 aggregation,
+                   difference <= 1.1e-16 */
+
+  /* Rejected: kept on the diagram as a record; delete the line once it is certainly not needed */
+  subgraph st_rejected  { node [fillcolor="#E6E6E6", fontcolor="#777777", style="filled,dotted"];
+      }
+
+  /* Environmental objects: given from outside the system, not part of the state flow */
+  subgraph st_env       { node [fillcolor="#FFFFFF", style="filled,dashed"];
+      O_graph; O_kb; O_labels; O_analyst; O_bench; }
+
+
+  /* ===================================================================
+     2. Objects (green rectangles)
+     =================================================================== */
+
+  O_graph   [shape=box, color="#2E7D32", label="Transaction Graph /\nKnowledge Hypergraph"];
+  O_kb      [shape=box, color="#2E7D32", label="Prior Rule Base"];
+  O_labels  [shape=box, color="#2E7D32", label="Labels"];
+  O_analyst [shape=box, color="#2E7D32", label="Compliance Analyst (physical)"];
+  O_bench   [shape=box, color="#2E7D32", label="Benchmarks and Baselines\nIBM AML HI-Small · JF17K · WikiPeople\nMLP-LTN (sampled) · non-negative MPS · LogicMP · GETD\nMulti-PNA+EU · GBT + graph features"];
+
+  O_enc     [shape=box, color="#2E7D32", label="Encoder Parameters"];
+  O_emb     [shape=box, color="#2E7D32", label="Unit Entity States u(x)"];
+  O_rho     [shape=box, color="#2E7D32", label="Domain Density Matrix ρ_k\n(no collapse in the operator form)"];
+  O_truth   [shape=box, color="#2E7D32", label="Atomic Truth Value G ∈ [0,1]"];
+  O_qtruth  [shape=box, color="#2E7D32", label="Quantified Truth"];
+  O_sat     [shape=box, color="#2E7D32", label="KB Satisfaction"];
+  O_spec    [shape=box, color="#2E7D32", label="Operator Schmidt Spectrum / Entropy S_k"];
+  O_syn     [shape=box, color="#2E7D32", label="Synthetic Rule Data\n(known separable / inseparable structure)"];
+
+  /* [B] Design-decision objects: change which state cell is "current" */
+  O_pred [shape=box, color="#2E7D32", label=<
+    <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="6" CELLPADDING="5">
+      <TR><TD BORDER="0" COLSPAN="3"><B>Predicate Effect Operator E_P</B><BR/>0 ≤ E ≤ I</TD></TR>
+      <TR>
+        <TD PORT="pure" STYLE="rounded" BGCOLOR="#E6E6E6"><FONT COLOR="#777777">pure-state projection<BR/>rejected</FONT></TD>
+        <TD PORT="sos"  STYLE="rounded" BGCOLOR="#FFFFFF"><B>sum of squares · isometric MPS</B><BR/>current (Kraus dimension q ≥ 2)</TD>
+        <TD PORT="nn"   STYLE="rounded" BGCOLOR="#FFFFFF">non-negative MPS<BR/>baseline / alternative</TD>
+      </TR>
+    </TABLE>>];
+
+  O_rules [shape=box, color="#2E7D32", label=<
+    <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="6" CELLPADDING="5">
+      <TR><TD BORDER="0" COLSPAN="2"><B>Rule Structure</B></TD></TR>
+      <TR>
+        <TD PORT="whole" STYLE="rounded" BGCOLOR="#FFFFFF">whole K-ary</TD>
+        <TD PORT="split" STYLE="rounded" BGCOLOR="#FFFFFF">split P_A ∧ P_B</TD>
+      </TR>
+    </TABLE>>];
+
+
+  /* ===================================================================
+     3. Processes (blue ellipses): in-zoomed main process, subprocesses top to bottom in time order
+     =================================================================== */
+
+  subgraph cluster_main {
+    label="Born-LTN Reasoning & Learning (in-zoomed main process)";
+    style="rounded"; color="#1565C0"; penwidth=2.2; fontsize=12; margin=18;
+
+    P_encode   [shape=ellipse, color="#1565C0", label="Entity Encoding"];
+    P_ground   [shape=ellipse, color="#1565C0", label="Predicate Grounding\nG = <u|E|u>"];
+
+    subgraph cluster_quant {
+      label="Quantifier Contracting";
+      style="rounded"; color="#1565C0"; penwidth=1.4; fontsize=10; margin=12;
+      P_q_cart [shape=ellipse, color="#1565C0", label="Cartesian Contracting\nTr(E · ρ_1⊗…⊗ρ_K)"];
+      P_q_walk [shape=ellipse, color="#1565C0", label="Walk-DP Aggregating\nexact sums along edges"];
+      { rank=same; P_q_cart; P_q_walk; }
+    }
+
+    P_formula  [shape=ellipse, color="#1565C0", label="Formula Evaluating\n(exact in the compatible fragment)"];
+    P_optimize [shape=ellipse, color="#1565C0", label="Joint Optimizing\nsupervision + satisfaction + compression cost"];
+    P_trunc    [shape=ellipse, color="#1565C0", label="Spectrum Analyzing & Truncating\n(data-weighted by ρ_k)"];
+    P_split    [shape=ellipse, color="#1565C0", label="Rule Splitting"];
+    P_review   [shape=ellipse, color="#1565C0", label="Rule Reviewing"];
+
+    /* Only fixes the top-to-bottom time order; not OPM links */
+    edge [style=invis, weight=20];
+    P_encode -> P_ground -> P_q_cart -> P_formula -> P_optimize -> P_trunc -> P_split -> P_review;
+    P_ground -> P_q_walk -> P_formula;
+  }
+
+
+  /* ===================================================================
+     4. Links (main process)
+     =================================================================== */
+
+  /* Instrument links: object —o process (the process needs it but does not change it) */
+  { edge [arrowhead=odot];
+    O_graph   -> P_encode;
+    O_enc     -> P_encode;
+    O_emb     -> P_ground;
+    O_pred:sos -> P_ground;
+    O_pred:sos -> P_q_cart  [lhead=cluster_quant];
+    O_rho     -> P_q_cart;
+    O_emb     -> P_q_walk;
+    O_graph   -> P_q_walk;
+    O_truth   -> P_formula;
+    O_qtruth  -> P_formula;
+    O_kb      -> P_formula;
+    O_sat     -> P_optimize;
+    O_labels  -> P_optimize;
+    O_truth   -> P_optimize;
+    O_rho     -> P_trunc;
+    O_rules   -> P_review;
+    O_truth   -> P_review;
+  }
+
+  /* Conditional instrument link: the process happens only if the condition holds */
+  { edge [arrowhead=odot, label=" c: S_k ≈ 0"];
+    O_spec -> P_split;
+  }
+
+  /* Agent link: human —● process */
+  { edge [arrowhead=dot];
+    O_analyst -> P_review;
+  }
+
+  /* Result links: process → object */
+  { edge [arrowhead=normal];
+    P_encode  -> O_emb;
+    P_ground  -> O_truth;
+    P_q_cart  -> O_qtruth [ltail=cluster_quant];
+    P_formula -> O_sat;
+    P_trunc   -> O_spec;
+  }
+
+  /* Effect links: process ↔ object (the process changes the object)
+     constraint=false: these are write-backs and must not disturb the top-to-bottom time order */
+  { edge [dir=both, arrowhead=normal, arrowtail=normal, constraint=false];
+    P_optimize -> O_enc;
+    P_optimize -> O_pred;
+    P_trunc    -> O_pred;      // truncation changes the bond dimension
+    P_review   -> O_kb;        // review results are written back to the rule base
+  }
+
+  /* State transition: object state → process → object state */
+  { edge [arrowhead=normal];
+    O_rules:whole -> P_split;
+    P_split -> O_rules:split;
+  }
+
+  /* Exhibition (structural link): object —▷▶ attribute */
+  { edge [dir=back, arrowtail=onormalnormal, color="#2E7D32"];
+    O_emb  -> O_rho;
+    O_pred -> O_rules;
+  }
+
+
+  /* ===================================================================
+     5. Validation gates -- [C] each gate decides whether an object stays
+     =================================================================== */
+
+  subgraph cluster_gates {
+    label="Validation Gates (run in order; a gate runs only if the previous one passed)";
+    style="rounded,dashed"; color="#6A1B9A"; penwidth=1.6; fontsize=12; margin=16;
+
+    /* Fallback if G1 fails: move "current" of O_pred to the "non-negative MPS" cell; remove the Born
+       wording from the paper; rewrite the theorems of P_trunc and P_split for the non-negative form. */
+    G1 [shape=ellipse, color="#6A1B9A", label="G1 Expressivity Gate\ncan a set of tuples with different\nembeddings all reach high truth?"];
+
+    /* Fallback if G2 fails:
+       - contraction != brute force: implementation bug, fix first.
+       - no advantage over sampling: P_q_cart, P_q_walk become an efficiency optimization; the paper's
+         selling point moves to interpretability.
+       - higher-order aggregation intractable: restrict the compatible fragment to mean aggregation and
+         state the boundary in the paper. */
+    G2 [shape=ellipse, color="#6A1B9A", label="G2 Contraction Gate\nequal to brute force;\nbias and variance vs batch sampling"];
+
+    /* Fallback if G3 fails: move P_split to st_rejected and delete the state-transition links of O_rules;
+       keep P_trunc only as a compression tool, no claim of structure discovery. */
+    G3 [shape=ellipse, color="#6A1B9A", label="G3 Structure Recovery Gate\ndoes the entropy recover planted structure?\nwith GAT receptive-field control"];
+
+    /* Fallback if G4 fails: no accuracy claim; the selling point narrows to the cost of quantifiers (exact,
+       differentiable, full-graph scale) and readable rules; feed the walk predicate's outputs as features
+       to GNN / GBT and measure the increment. (Label efficiency was removed: G1c is negative.) */
+    G4 [shape=ellipse, color="#6A1B9A", label="G4 Application Gate\nAML path reasoning;\nhigher-arity relational generalization"];
+
+    /* Invocation links (approximation): passing one gate triggers the next */
+    edge [style=dashed, arrowhead=vee, color="#6A1B9A"];
+    G1 -> G2 -> G3 -> G4;
+  }
+
+  { edge [arrowhead=odot, color="#6A1B9A"];
+    O_syn   -> G1;
+    O_syn   -> G3;
+    O_bench -> G2;
+    O_bench -> G4;
+  }
+
+  { edge [dir=both, arrowhead=normal, arrowtail=normal, color="#6A1B9A", constraint=false];
+    G1 -> O_pred;
+    G2 -> O_qtruth;
+    G3 -> O_rules;
+    G4 -> O_truth;
+  }
+
+
+  /* ===================================================================
+     6. Legend
+     =================================================================== */
+
+  legend [shape=plain, style="", label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="2" CELLPADDING="4" COLOR="#888888">
+      <TR><TD COLSPAN="2"><B>Legend</B></TD></TR>
+      <TR><TD BGCOLOR="#FFFFFF" BORDER="1" WIDTH="26"> </TD><TD ALIGN="LEFT">planned</TD></TR>
+      <TR><TD BGCOLOR="#DDEBF7" BORDER="1"> </TD><TD ALIGN="LEFT">supported by the literature (known mechanism, not new)</TD></TR>
+      <TR><TD BGCOLOR="#FDE3C0" BORDER="1"> </TD><TD ALIGN="LEFT">at risk</TD></TR>
+      <TR><TD BGCOLOR="#D5F0D5" BORDER="1"> </TD><TD ALIGN="LEFT">verified by experiment</TD></TR>
+      <TR><TD BGCOLOR="#E6E6E6" BORDER="1"> </TD><TD ALIGN="LEFT">rejected</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">green rectangle = object; blue ellipse = process; purple ellipse = validation gate</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">dashed border = environmental object; rounded cell inside an object = state</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">open circle end = instrument; filled circle end = agent; c = condition</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">one-headed arrow = consumption / result; two-headed arrow = effect</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT">double triangle = exhibition (attribute of an object); dashed arrow = invocation</TD></TR>
+    </TABLE>>];
+
+  { rank=sink; legend; }
+}

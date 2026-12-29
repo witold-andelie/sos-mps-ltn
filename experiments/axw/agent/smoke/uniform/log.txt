@@ -1,0 +1,10 @@
+=== axw_train: method=uniform B=1024 seed=0 steps=20 prefix=200000 chunk_size=100000 device=cuda resuming=False ===
+Training prefix: E=200,000, N_w=3,365, |S|=0
+  step=   0 A1=nan A2=0.964244 Sat=0.964244
+  step=  10 loss=0.000436 A1=nan A2=0.999581 Sat=0.999581 dt=0.0041s absent_cum=1.000
+  step=  20 loss=0.000205 A1=nan A2=0.999810 Sat=0.999810 dt=0.0054s absent_cum=1.000
+torch.cuda.max_memory_allocated(): 2660243456
+Final train: A1=nan A2=0.999810 Sat=0.999810
+Val  [n_train:n_val]: PR-AUC=0.001091 ROC-AUC=0.514188
+Test [n_val:E]:       PR-AUC=0.001788 ROC-AUC=0.502031
+GPU=NVIDIA GeForce RTX 4060 Laptop GPU torch=2.12.0+cu126 peak_mem=2537.0 MB median_step=0.0046s total=89.30s

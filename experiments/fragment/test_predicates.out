@@ -1,0 +1,7 @@
+P1 Form S: 120 random predicates, largest violation of 0 <= E <= I, G = u^T E u, 0 <= G <= 1: 2.4e-15
+P2 Form P: 120 random cases, largest violation of the mean formula, the bound and the collapse statement 8.9e-16; bound attained to 8.9e-16
+P3 same-class tuples: 120 random cases, largest violation 8.9e-16; 1/C attained to 8.9e-16; overlapping classes exceed 1/C in 48 of 120 cases
+P4 Form S constructions of the same-class indicator: 19 constructions, all prototype tuples, largest error 2.7e-15
+P5 walk counts and marginal counts: 60 random temporal graphs, largest error 0.0e+00
+P6 ST, KN, CT with all random choices enumerated: relative error of the mean 2.7e-16, of the variance 2.5e-13, of the marginals 4.4e-16; KN without weights biased in 60 of 60 graphs
+ALL PASSED

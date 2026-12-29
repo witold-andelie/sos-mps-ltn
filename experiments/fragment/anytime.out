@@ -1,0 +1,42 @@
+--- 30 s: exact violation 0.162, clause 0.957
+   plugin   B=    1024 n=5: violation   +1.6% +-   9.6   clause -0.071 +- 0.020
+   plugin   B=   65536 n=5: violation   -1.8% +-   3.2   clause -0.038 +- 0.011
+   plugin   B= 1048576 n=5: violation  +12.0% +-   6.4   clause -0.007 +- 0.011
+   running  B=    1024 n=5: violation  +38.5% +-  14.2   clause -0.038 +- 0.015
+   running  B=   65536 n=5: violation   +5.5% +-   9.3   clause -0.017 +- 0.005
+   running  B= 1048576 n=5: violation  +16.4% +-   9.8   clause -0.000 +- 0.013
+--- 60 s: exact violation 0.147, clause 0.957
+   plugin   B=    1024 n=5: violation  +14.8% +-  13.7   clause -0.067 +- 0.020
+   plugin   B=   65536 n=5: violation   +2.3% +-   5.6   clause -0.037 +- 0.018
+   plugin   B= 1048576 n=5: violation  +13.4% +-   5.8   clause -0.009 +- 0.016
+   running  B=    1024 n=5: violation  +55.4% +-  23.4   clause -0.030 +- 0.036
+   running  B=   65536 n=5: violation  +19.7% +-  21.2   clause -0.012 +- 0.015
+   running  B= 1048576 n=5: violation  +20.9% +-   9.6   clause -0.005 +- 0.012
+--- 120 s: exact violation 0.136, clause 0.961
+   plugin   B=    1024 n=5: violation  +41.7% +-  19.9   clause -0.049 +- 0.029
+   plugin   B=   65536 n=5: violation   +9.4% +-  12.5   clause -0.044 +- 0.020
+   plugin   B= 1048576 n=5: violation  +13.9% +-   5.8   clause -0.014 +- 0.020
+   running  B=    1024 n=4: violation  +83.9% +-   8.6   clause -0.014 +- 0.053
+   running  B=   65536 n=5: violation  +33.1% +-  24.4   clause -0.007 +- 0.019
+   running  B= 1048576 n=5: violation  +15.4% +-   6.6   clause -0.014 +- 0.012
+--- 200 s: exact violation 0.129, clause 0.966
+   plugin   B=    1024 n=4: violation  +69.5% +-  46.2   clause -0.025 +- 0.052
+   plugin   B=   65536 n=5: violation  +20.8% +-  20.3   clause -0.053 +- 0.021
+   plugin   B= 1048576 n=5: violation  +14.6% +-   7.8   clause -0.020 +- 0.019
+   running  B=    1024 n=4: violation  +95.9% +-  13.5   clause +0.003 +- 0.044
+   running  B=   65536 n=5: violation  +46.1% +-  23.5   clause -0.010 +- 0.017
+   running  B= 1048576 n=5: violation  +15.3% +-  10.4   clause -0.022 +- 0.013
+--- 300 s: exact violation 0.124, clause 0.970
+   plugin   B=    1024 n=4: violation  +93.2% +-  65.8   clause -0.008 +- 0.067
+   plugin   B=   65536 n=5: violation  +32.7% +-  27.2   clause -0.061 +- 0.023
+   plugin   B= 1048576 n=5: violation  +15.3% +-   9.7   clause -0.026 +- 0.018
+   running  B=    1024 n=4: violation +106.2% +-  22.1   clause +0.016 +- 0.035
+   running  B=   65536 n=5: violation  +62.5% +-  28.8   clause -0.008 +- 0.019
+   running  B= 1048576 n=5: violation  +17.1% +-  17.0   clause -0.030 +- 0.014
+--- 350 s: exact violation 0.122, clause 0.972
+   plugin   B=    1024 n=4: violation +102.8% +-  73.9   clause -0.001 +- 0.073
+   plugin   B=   65536 n=5: violation  +37.5% +-  30.1   clause -0.064 +- 0.024
+   plugin   B= 1048576 n=5: violation  +15.4% +-  10.5   clause -0.028 +- 0.018
+   running  B=    1024 n=4: violation +110.5% +-  25.5   clause +0.021 +- 0.033
+   running  B=   65536 n=5: violation  +69.1% +-  31.7   clause -0.008 +- 0.021
+   running  B= 1048576 n=5: violation  +17.8% +-  20.0   clause -0.033 +- 0.014

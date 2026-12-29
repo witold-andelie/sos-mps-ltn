@@ -1,0 +1,69 @@
+=== B2 ===
+  B2 gbt seed=0 (best_iter=7): F1=0.1721, PR-AUC=0.0637, ROC-AUC=0.8819 (28.6s)
+  B2 gbt seed=1 (best_iter=14): F1=0.1714, PR-AUC=0.0773, ROC-AUC=0.8900 (26.0s)
+  B2 gbt seed=2 (best_iter=12): F1=0.1651, PR-AUC=0.0701, ROC-AUC=0.8858 (26.4s)
+=== predicate seed 0: feature extraction ===
+  pred seed 0: features for train [0:3,047,007] in 25.93s
+  pred seed 0: features for val [3,047,007:4,062,676] in 38.80s
+  pred seed 0: features for test [4,062,676:5,078,345] in 46.90s
+=== B3 ===
+  B3 gbt seed=0 (best_iter=8): F1=0.1793, PR-AUC=0.0839, ROC-AUC=0.9088 (25.5s)
+  B3 gbt seed=1 (best_iter=16): F1=0.1504, PR-AUC=0.0724, ROC-AUC=0.9091 (26.9s)
+  B3 gbt seed=2 (best_iter=18): F1=0.1653, PR-AUC=0.0806, ROC-AUC=0.9193 (27.2s)
+=== B5 predicate seed 0 ===
+  B5[s0] gbt seed=0 (best_iter=2): F1=0.1346, PR-AUC=0.0653, ROC-AUC=0.8445 (36.2s)
+  B5[s0] gbt seed=1 (best_iter=3): F1=0.2022, PR-AUC=0.0829, ROC-AUC=0.8565 (36.5s)
+  B5[s0] gbt seed=2 (best_iter=18): F1=0.1907, PR-AUC=0.1263, ROC-AUC=0.8844 (39.1s)
+=== B6 predicate seed 0 ===
+  B6[s0] gbt seed=0 (best_iter=2): F1=0.1217, PR-AUC=0.0471, ROC-AUC=0.8158 (34.5s)
+  B6[s0] gbt seed=1 (best_iter=16): F1=0.2051, PR-AUC=0.1167, ROC-AUC=0.8866 (37.2s)
+  B6[s0] gbt seed=2 (best_iter=15): F1=0.1994, PR-AUC=0.1030, ROC-AUC=0.8585 (39.8s)
+=== predicate seed 1: feature extraction ===
+  pred seed 1: features for train [0:3,047,007] in 27.44s
+  pred seed 1: features for val [3,047,007:4,062,676] in 35.75s
+  pred seed 1: features for test [4,062,676:5,078,345] in 49.05s
+=== B5 predicate seed 1 ===
+  B5[s1] gbt seed=0 (best_iter=17): F1=0.2331, PR-AUC=0.1300, ROC-AUC=0.8937 (36.0s)
+  B5[s1] gbt seed=1 (best_iter=10): F1=0.1773, PR-AUC=0.1287, ROC-AUC=0.9073 (37.5s)
+  B5[s1] gbt seed=2 (best_iter=3): F1=0.2012, PR-AUC=0.0844, ROC-AUC=0.8762 (32.8s)
+=== B6 predicate seed 1 ===
+  B6[s1] gbt seed=0 (best_iter=5): F1=0.2007, PR-AUC=0.0931, ROC-AUC=0.8444 (35.8s)
+  B6[s1] gbt seed=1 (best_iter=2): F1=0.1554, PR-AUC=0.0755, ROC-AUC=0.8679 (35.2s)
+  B6[s1] gbt seed=2 (best_iter=22): F1=0.1552, PR-AUC=0.0837, ROC-AUC=0.8596 (38.0s)
+=== predicate seed 2: feature extraction ===
+  pred seed 2: features for train [0:3,047,007] in 24.94s
+  pred seed 2: features for val [3,047,007:4,062,676] in 35.28s
+  pred seed 2: features for test [4,062,676:5,078,345] in 43.81s
+=== B5 predicate seed 2 ===
+  B5[s2] gbt seed=0 (best_iter=2): F1=0.1618, PR-AUC=0.0699, ROC-AUC=0.8822 (29.9s)
+  B5[s2] gbt seed=1 (best_iter=10): F1=0.1690, PR-AUC=0.0716, ROC-AUC=0.9031 (31.4s)
+  B5[s2] gbt seed=2 (best_iter=2): F1=0.1565, PR-AUC=0.0639, ROC-AUC=0.8858 (30.2s)
+=== B6 predicate seed 2 ===
+  B6[s2] gbt seed=0 (best_iter=8): F1=0.1749, PR-AUC=0.0759, ROC-AUC=0.8968 (28.4s)
+  B6[s2] gbt seed=1 (best_iter=14): F1=0.1767, PR-AUC=0.0737, ROC-AUC=0.9150 (28.8s)
+  B6[s2] gbt seed=2 (best_iter=13): F1=0.1731, PR-AUC=0.0804, ROC-AUC=0.9231 (29.9s)
+=== predicate seed 3: feature extraction ===
+  pred seed 3: features for train [0:3,047,007] in 25.25s
+  pred seed 3: features for val [3,047,007:4,062,676] in 35.21s
+  pred seed 3: features for test [4,062,676:5,078,345] in 48.17s
+=== B5 predicate seed 3 ===
+  B5[s3] gbt seed=0 (best_iter=10): F1=0.1686, PR-AUC=0.0880, ROC-AUC=0.8698 (37.3s)
+  B5[s3] gbt seed=1 (best_iter=15): F1=0.1659, PR-AUC=0.0756, ROC-AUC=0.8510 (36.5s)
+  B5[s3] gbt seed=2 (best_iter=11): F1=0.1648, PR-AUC=0.1211, ROC-AUC=0.9188 (37.2s)
+=== B6 predicate seed 3 ===
+  B6[s3] gbt seed=0 (best_iter=11): F1=0.1993, PR-AUC=0.0830, ROC-AUC=0.8913 (37.2s)
+  B6[s3] gbt seed=1 (best_iter=2): F1=0.1173, PR-AUC=0.0563, ROC-AUC=0.8792 (30.8s)
+  B6[s3] gbt seed=2 (best_iter=9): F1=0.1813, PR-AUC=0.1077, ROC-AUC=0.9315 (37.6s)
+=== predicate seed 4: feature extraction ===
+  pred seed 4: features for train [0:3,047,007] in 26.93s
+  pred seed 4: features for val [3,047,007:4,062,676] in 36.44s
+  pred seed 4: features for test [4,062,676:5,078,345] in 49.90s
+=== B5 predicate seed 4 ===
+  B5[s4] gbt seed=0 (best_iter=2): F1=0.1381, PR-AUC=0.0703, ROC-AUC=0.8710 (40.3s)
+  B5[s4] gbt seed=1 (best_iter=4): F1=0.2004, PR-AUC=0.0990, ROC-AUC=0.8960 (40.0s)
+  B5[s4] gbt seed=2 (best_iter=11): F1=0.1886, PR-AUC=0.1111, ROC-AUC=0.9125 (37.6s)
+=== B6 predicate seed 4 ===
+  B6[s4] gbt seed=0 (best_iter=15): F1=0.2115, PR-AUC=0.0969, ROC-AUC=0.8754 (34.5s)
+  B6[s4] gbt seed=1 (best_iter=3): F1=0.1444, PR-AUC=0.1092, ROC-AUC=0.8947 (38.4s)
+  B6[s4] gbt seed=2 (best_iter=3): F1=0.1699, PR-AUC=0.0924, ROC-AUC=0.8867 (35.9s)
+done in 1779.5s

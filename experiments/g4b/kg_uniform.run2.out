@@ -1,0 +1,442 @@
+=== ncp JF17K-3
+skip existing results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.1_s0.json
+skip existing results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s0.json
+  chosen lr 0.003 (valid 0.6757 vs [0.6718, 0.6757])
+skip existing results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s1.json
+skip existing results_uniform\u_ncp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.1_s2.json
+=== ncp JF17K-4
+skip existing results_uniform\u_ncp_JF17K-4_d64_chi8_m1_lr0.001_l2_t0.1_s0.json
+skip existing results_uniform\u_ncp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.1_s0.json
+  chosen lr 0.003 (valid 0.7710 vs [0.7567, 0.771])
+skip existing results_uniform\u_ncp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.1_s1.json
+skip existing results_uniform\u_ncp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.1_s2.json
+=== ncp WikiPeople-3
+skip existing results_uniform\u_ncp_WikiPeople-3_d64_chi8_m1_lr0.001_l2_t0.1_s0.json
+skip existing results_uniform\u_ncp_WikiPeople-3_d64_chi8_m1_lr0.003_l2_t0.1_s0.json
+  chosen lr 0.003 (valid 0.2768 vs [0.2669, 0.2768])
+skip existing results_uniform\u_ncp_WikiPeople-3_d64_chi8_m1_lr0.003_l2_t0.1_s1.json
+skip existing results_uniform\u_ncp_WikiPeople-3_d64_chi8_m1_lr0.003_l2_t0.1_s2.json
+=== ncp WikiPeople-4
+skip existing results_uniform\u_ncp_WikiPeople-4_d64_chi8_m1_lr0.001_l2_t0.1_s0.json
+skip existing results_uniform\u_ncp_WikiPeople-4_d64_chi8_m1_lr0.003_l2_t0.1_s0.json
+  chosen lr 0.001 (valid 0.0917 vs [0.0917, 0.0912])
+skip existing results_uniform\u_ncp_WikiPeople-4_d64_chi8_m1_lr0.001_l2_t0.1_s1.json
+skip existing results_uniform\u_ncp_WikiPeople-4_d64_chi8_m1_lr0.001_l2_t0.1_s2.json
+=== formn JF17K-3
+skip existing results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.001_l2_t0.05_s0.json
+skip existing results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.003_l2_t0.05_s0.json
+  chosen lr 0.001 (valid 0.3912 vs [0.3912, 0.3532])
+skip existing results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.001_l2_t0.05_s1.json
+skip existing results_uniform\u_formn_JF17K-3_d32_chi8_m1_lr0.001_l2_t0.05_s2.json
+=== formn JF17K-4
+skip existing results_uniform\u_formn_JF17K-4_d32_chi8_m1_lr0.001_l2_t0.05_s0.json
+skip existing results_uniform\u_formn_JF17K-4_d32_chi8_m1_lr0.003_l2_t0.05_s0.json
+  chosen lr 0.003 (valid 0.4517 vs [0.4497, 0.4517])
+skip existing results_uniform\u_formn_JF17K-4_d32_chi8_m1_lr0.003_l2_t0.05_s1.json
+skip existing results_uniform\u_formn_JF17K-4_d32_chi8_m1_lr0.003_l2_t0.05_s2.json
+=== formn WikiPeople-3
+skip existing results_uniform\u_formn_WikiPeople-3_d32_chi8_m1_lr0.001_l2_t0.05_s0.json
+skip existing results_uniform\u_formn_WikiPeople-3_d32_chi8_m1_lr0.003_l2_t0.05_s0.json
+  chosen lr 0.001 (valid 0.2051 vs [0.2051, 0.2049])
+skip existing results_uniform\u_formn_WikiPeople-3_d32_chi8_m1_lr0.001_l2_t0.05_s1.json
+skip existing results_uniform\u_formn_WikiPeople-3_d32_chi8_m1_lr0.001_l2_t0.05_s2.json
+=== formn WikiPeople-4
+skip existing results_uniform\u_formn_WikiPeople-4_d32_chi8_m1_lr0.001_l2_t0.05_s0.json
+skip existing results_uniform\u_formn_WikiPeople-4_d32_chi8_m1_lr0.003_l2_t0.05_s0.json
+  chosen lr 0.003 (valid 0.2310 vs [0.1156, 0.231])
+skip existing results_uniform\u_formn_WikiPeople-4_d32_chi8_m1_lr0.003_l2_t0.05_s1.json
+skip existing results_uniform\u_formn_WikiPeople-4_d32_chi8_m1_lr0.003_l2_t0.05_s2.json
+=== mlp JF17K-3
+skip existing results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.001_l2_t0.05_s0.json
+skip existing results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.05_s0.json
+  chosen lr 0.003 (valid 0.5827 vs [0.5458, 0.5827])
+skip existing results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.05_s1.json
+skip existing results_uniform\u_mlp_JF17K-3_d64_chi8_m1_lr0.003_l2_t0.05_s2.json
+=== mlp JF17K-4
+skip existing results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.001_l2_t0.05_s0.json
+dataset=JF17K-4 model=mlp n_ent=6536 n_rel=23 K=4 train=7607 valid=951 test=951 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.003 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=440369
+epoch 1/500  loss=7.22779  elapsed=11.2s
+epoch 2/500  loss=4.94959  elapsed=21.7s
+    eval 64/951 facts  running_mrr=0.3977
+    eval 704/951 facts  running_mrr=0.4320
+  valid MRR=0.4336 H1=0.3580 H3=0.4687 H10=0.5710
+  new best valid MRR
+epoch 3/500  loss=3.66677  elapsed=33.3s
+epoch 4/500  loss=2.81358  elapsed=44.0s
+    eval 64/951 facts  running_mrr=0.6486
+    eval 704/951 facts  running_mrr=0.6138
+  valid MRR=0.6110 H1=0.5439 H3=0.6430 H10=0.7426
+  new best valid MRR
+epoch 5/500  loss=2.21528  elapsed=55.5s
+epoch 6/500  loss=1.77384  elapsed=66.0s
+    eval 64/951 facts  running_mrr=0.7508
+    eval 704/951 facts  running_mrr=0.6859
+  valid MRR=0.6843 H1=0.6159 H3=0.7227 H10=0.8118
+  new best valid MRR
+epoch 7/500  loss=1.39892  elapsed=77.6s
+epoch 8/500  loss=1.16588  elapsed=88.0s
+    eval 64/951 facts  running_mrr=0.8010
+    eval 704/951 facts  running_mrr=0.7144
+  valid MRR=0.7107 H1=0.6501 H3=0.7405 H10=0.8341
+  new best valid MRR
+epoch 9/500  loss=0.98323  elapsed=99.7s
+epoch 10/500  loss=0.87272  elapsed=110.5s
+    eval 64/951 facts  running_mrr=0.7882
+    eval 704/951 facts  running_mrr=0.7285
+  valid MRR=0.7274 H1=0.6661 H3=0.7639 H10=0.8420
+  new best valid MRR
+epoch 11/500  loss=0.81935  elapsed=122.2s
+epoch 12/500  loss=0.77580  elapsed=132.9s
+    eval 64/951 facts  running_mrr=0.7969
+    eval 704/951 facts  running_mrr=0.7308
+  valid MRR=0.7275 H1=0.6611 H3=0.7668 H10=0.8494
+  new best valid MRR
+epoch 13/500  loss=0.73963  elapsed=144.7s
+epoch 14/500  loss=0.70924  elapsed=155.4s
+    eval 64/951 facts  running_mrr=0.7831
+    eval 704/951 facts  running_mrr=0.7343
+  valid MRR=0.7334 H1=0.6709 H3=0.7687 H10=0.8494
+  new best valid MRR
+epoch 15/500  loss=0.68941  elapsed=167.1s
+epoch 16/500  loss=0.68504  elapsed=177.8s
+    eval 64/951 facts  running_mrr=0.8151
+    eval 704/951 facts  running_mrr=0.7337
+  valid MRR=0.7342 H1=0.6714 H3=0.7697 H10=0.8533
+  new best valid MRR
+epoch 17/500  loss=0.66730  elapsed=189.5s
+epoch 18/500  loss=0.68559  elapsed=200.2s
+    eval 64/951 facts  running_mrr=0.7931
+    eval 704/951 facts  running_mrr=0.7245
+  valid MRR=0.7255 H1=0.6590 H3=0.7637 H10=0.8465
+epoch 19/500  loss=0.67754  elapsed=211.9s
+epoch 20/500  loss=0.67269  elapsed=222.6s
+    eval 64/951 facts  running_mrr=0.8035
+    eval 704/951 facts  running_mrr=0.7349
+  valid MRR=0.7357 H1=0.6764 H3=0.7708 H10=0.8457
+  new best valid MRR
+epoch 21/500  loss=0.67227  elapsed=234.3s
+epoch 22/500  loss=0.67629  elapsed=245.0s
+    eval 64/951 facts  running_mrr=0.7731
+    eval 704/951 facts  running_mrr=0.7182
+  valid MRR=0.7200 H1=0.6535 H3=0.7587 H10=0.8446
+epoch 23/500  loss=0.67841  elapsed=256.7s
+epoch 24/500  loss=0.69865  elapsed=267.4s
+    eval 64/951 facts  running_mrr=0.7841
+    eval 704/951 facts  running_mrr=0.7253
+  valid MRR=0.7238 H1=0.6577 H3=0.7671 H10=0.8423
+epoch 25/500  loss=0.70987  elapsed=279.4s
+epoch 26/500  loss=0.71734  elapsed=290.4s
+    eval 64/951 facts  running_mrr=0.8096
+    eval 704/951 facts  running_mrr=0.7245
+  valid MRR=0.7238 H1=0.6596 H3=0.7608 H10=0.8428
+epoch 27/500  loss=0.71756  elapsed=304.4s
+epoch 28/500  loss=0.71335  elapsed=315.1s
+    eval 64/951 facts  running_mrr=0.7864
+    eval 704/951 facts  running_mrr=0.7195
+  valid MRR=0.7224 H1=0.6609 H3=0.7600 H10=0.8373
+epoch 29/500  loss=0.69827  elapsed=328.9s
+epoch 30/500  loss=0.66543  elapsed=339.8s
+    eval 64/951 facts  running_mrr=0.7860
+    eval 704/951 facts  running_mrr=0.7276
+  valid MRR=0.7343 H1=0.6746 H3=0.7723 H10=0.8467
+epoch 31/500  loss=0.63138  elapsed=353.8s
+epoch 32/500  loss=0.61407  elapsed=364.7s
+    eval 64/951 facts  running_mrr=0.7860
+    eval 704/951 facts  running_mrr=0.7356
+  valid MRR=0.7384 H1=0.6772 H3=0.7752 H10=0.8488
+  new best valid MRR
+epoch 33/500  loss=0.60312  elapsed=378.8s
+epoch 34/500  loss=0.60369  elapsed=389.9s
+    eval 64/951 facts  running_mrr=0.7547
+    eval 704/951 facts  running_mrr=0.7217
+  valid MRR=0.7253 H1=0.6609 H3=0.7663 H10=0.8436
+epoch 35/500  loss=0.61745  elapsed=404.4s
+epoch 36/500  loss=0.62549  elapsed=415.5s
+    eval 64/951 facts  running_mrr=0.7520
+    eval 704/951 facts  running_mrr=0.7115
+  valid MRR=0.7140 H1=0.6477 H3=0.7534 H10=0.8368
+epoch 37/500  loss=0.63098  elapsed=430.1s
+epoch 38/500  loss=0.66282  elapsed=441.1s
+    eval 64/951 facts  running_mrr=0.7679
+    eval 704/951 facts  running_mrr=0.7073
+  valid MRR=0.7080 H1=0.6422 H3=0.7487 H10=0.8265
+epoch 39/500  loss=0.65815  elapsed=455.5s
+epoch 40/500  loss=0.65958  elapsed=466.6s
+    eval 64/951 facts  running_mrr=0.7767
+    eval 704/951 facts  running_mrr=0.7167
+  valid MRR=0.7186 H1=0.6548 H3=0.7553 H10=0.8381
+epoch 41/500  loss=0.65904  elapsed=481.2s
+epoch 42/500  loss=0.66180  elapsed=492.3s
+    eval 64/951 facts  running_mrr=0.7538
+    eval 704/951 facts  running_mrr=0.7166
+  valid MRR=0.7192 H1=0.6554 H3=0.7589 H10=0.8325
+epoch 43/500  loss=0.64024  elapsed=507.2s
+epoch 44/500  loss=0.62702  elapsed=518.2s
+    eval 64/951 facts  running_mrr=0.7617
+    eval 704/951 facts  running_mrr=0.7137
+  valid MRR=0.7176 H1=0.6522 H3=0.7589 H10=0.8389
+epoch 45/500  loss=0.62727  elapsed=532.9s
+epoch 46/500  loss=0.62406  elapsed=543.9s
+    eval 64/951 facts  running_mrr=0.7789
+    eval 704/951 facts  running_mrr=0.7172
+  valid MRR=0.7166 H1=0.6527 H3=0.7495 H10=0.8391
+epoch 47/500  loss=0.61309  elapsed=558.7s
+epoch 48/500  loss=0.60715  elapsed=569.8s
+    eval 64/951 facts  running_mrr=0.7475
+    eval 704/951 facts  running_mrr=0.7123
+  valid MRR=0.7140 H1=0.6477 H3=0.7550 H10=0.8286
+  early stop patience=8
+wrote ckpt_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s0.pt
+    eval 64/951 facts  running_mrr=0.7420
+    eval 704/951 facts  running_mrr=0.7369
+TEST MRR=0.7380 H1=0.6743 H3=0.7789 H10=0.8515
+wrote results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s0.json
+torch.cuda.max_memory_allocated() 5684999168
+  done results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s0.json: valid 0.7384 test 0.7380 stopped=early_stop 581s
+  chosen lr 0.003 (valid 0.7384 vs [0.6932, 0.7384])
+dataset=JF17K-4 model=mlp n_ent=6536 n_rel=23 K=4 train=7607 valid=951 test=951 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.003 loss=l2 tau=0.05 ls=0.1 seed=1 split_cut=0
+n_params=440369
+epoch 1/500  loss=7.26503  elapsed=11.2s
+epoch 2/500  loss=5.03396  elapsed=22.2s
+    eval 64/951 facts  running_mrr=0.4133
+    eval 704/951 facts  running_mrr=0.4250
+  valid MRR=0.4339 H1=0.3641 H3=0.4632 H10=0.5597
+  new best valid MRR
+epoch 3/500  loss=3.77983  elapsed=36.7s
+epoch 4/500  loss=2.93734  elapsed=47.7s
+    eval 64/951 facts  running_mrr=0.6452
+    eval 704/951 facts  running_mrr=0.6107
+  valid MRR=0.6090 H1=0.5397 H3=0.6462 H10=0.7390
+  new best valid MRR
+epoch 5/500  loss=2.36941  elapsed=62.1s
+epoch 6/500  loss=1.86506  elapsed=73.1s
+    eval 64/951 facts  running_mrr=0.7511
+    eval 704/951 facts  running_mrr=0.6868
+  valid MRR=0.6853 H1=0.6199 H3=0.7179 H10=0.8141
+  new best valid MRR
+epoch 7/500  loss=1.50673  elapsed=87.7s
+epoch 8/500  loss=1.23541  elapsed=98.8s
+    eval 64/951 facts  running_mrr=0.7814
+    eval 704/951 facts  running_mrr=0.7144
+  valid MRR=0.7116 H1=0.6425 H3=0.7555 H10=0.8344
+  new best valid MRR
+epoch 9/500  loss=1.04304  elapsed=113.6s
+epoch 10/500  loss=0.90890  elapsed=124.7s
+    eval 64/951 facts  running_mrr=0.7968
+    eval 704/951 facts  running_mrr=0.7235
+  valid MRR=0.7241 H1=0.6622 H3=0.7600 H10=0.8396
+  new best valid MRR
+epoch 11/500  loss=0.83306  elapsed=139.2s
+epoch 12/500  loss=0.77755  elapsed=150.2s
+    eval 64/951 facts  running_mrr=0.8145
+    eval 704/951 facts  running_mrr=0.7368
+  valid MRR=0.7365 H1=0.6746 H3=0.7752 H10=0.8475
+  new best valid MRR
+epoch 13/500  loss=0.74170  elapsed=164.9s
+epoch 14/500  loss=0.70126  elapsed=175.9s
+    eval 64/951 facts  running_mrr=0.8128
+    eval 704/951 facts  running_mrr=0.7400
+  valid MRR=0.7443 H1=0.6872 H3=0.7773 H10=0.8541
+  new best valid MRR
+epoch 15/500  loss=0.68290  elapsed=190.4s
+epoch 16/500  loss=0.67664  elapsed=201.4s
+    eval 64/951 facts  running_mrr=0.8038
+    eval 704/951 facts  running_mrr=0.7420
+  valid MRR=0.7411 H1=0.6811 H3=0.7792 H10=0.8504
+epoch 17/500  loss=0.68150  elapsed=216.1s
+epoch 18/500  loss=0.68184  elapsed=227.1s
+    eval 64/951 facts  running_mrr=0.8171
+    eval 704/951 facts  running_mrr=0.7414
+  valid MRR=0.7424 H1=0.6838 H3=0.7755 H10=0.8504
+epoch 19/500  loss=0.66247  elapsed=241.7s
+epoch 20/500  loss=0.64740  elapsed=252.8s
+    eval 64/951 facts  running_mrr=0.8269
+    eval 704/951 facts  running_mrr=0.7361
+  valid MRR=0.7339 H1=0.6711 H3=0.7729 H10=0.8491
+epoch 21/500  loss=0.63706  elapsed=267.2s
+epoch 22/500  loss=0.62808  elapsed=278.2s
+    eval 64/951 facts  running_mrr=0.8400
+    eval 704/951 facts  running_mrr=0.7464
+  valid MRR=0.7465 H1=0.6880 H3=0.7823 H10=0.8544
+  new best valid MRR
+epoch 23/500  loss=0.62931  elapsed=292.8s
+epoch 24/500  loss=0.65461  elapsed=303.9s
+    eval 64/951 facts  running_mrr=0.7967
+    eval 704/951 facts  running_mrr=0.7251
+  valid MRR=0.7257 H1=0.6596 H3=0.7647 H10=0.8478
+epoch 25/500  loss=0.69473  elapsed=318.4s
+epoch 26/500  loss=0.70833  elapsed=329.4s
+    eval 64/951 facts  running_mrr=0.8123
+    eval 704/951 facts  running_mrr=0.7240
+  valid MRR=0.7249 H1=0.6580 H3=0.7655 H10=0.8431
+epoch 27/500  loss=0.68709  elapsed=344.0s
+epoch 28/500  loss=0.68355  elapsed=354.9s
+    eval 64/951 facts  running_mrr=0.8261
+    eval 704/951 facts  running_mrr=0.7323
+  valid MRR=0.7333 H1=0.6696 H3=0.7718 H10=0.8438
+epoch 29/500  loss=0.66450  elapsed=369.6s
+epoch 30/500  loss=0.65036  elapsed=380.7s
+    eval 64/951 facts  running_mrr=0.8244
+    eval 704/951 facts  running_mrr=0.7298
+  valid MRR=0.7335 H1=0.6714 H3=0.7718 H10=0.8486
+epoch 31/500  loss=0.63229  elapsed=395.2s
+epoch 32/500  loss=0.61478  elapsed=406.2s
+    eval 64/951 facts  running_mrr=0.8362
+    eval 704/951 facts  running_mrr=0.7352
+  valid MRR=0.7373 H1=0.6774 H3=0.7708 H10=0.8481
+epoch 33/500  loss=0.61323  elapsed=420.7s
+epoch 34/500  loss=0.61665  elapsed=431.8s
+    eval 64/951 facts  running_mrr=0.8271
+    eval 704/951 facts  running_mrr=0.7342
+  valid MRR=0.7347 H1=0.6714 H3=0.7737 H10=0.8515
+epoch 35/500  loss=0.62214  elapsed=446.3s
+epoch 36/500  loss=0.63173  elapsed=457.4s
+    eval 64/951 facts  running_mrr=0.8226
+    eval 704/951 facts  running_mrr=0.7239
+  valid MRR=0.7237 H1=0.6577 H3=0.7645 H10=0.8457
+epoch 37/500  loss=0.62114  elapsed=472.0s
+epoch 38/500  loss=0.63043  elapsed=483.0s
+    eval 64/951 facts  running_mrr=0.8019
+    eval 704/951 facts  running_mrr=0.7251
+  valid MRR=0.7257 H1=0.6596 H3=0.7681 H10=0.8460
+  early stop patience=8
+wrote ckpt_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s1.pt
+    eval 64/951 facts  running_mrr=0.7344
+    eval 704/951 facts  running_mrr=0.7404
+TEST MRR=0.7441 H1=0.6832 H3=0.7829 H10=0.8575
+wrote results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s1.json
+torch.cuda.max_memory_allocated() 5685847040
+  done results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s1.json: valid 0.7465 test 0.7441 stopped=early_stop 492s
+dataset=JF17K-4 model=mlp n_ent=6536 n_rel=23 K=4 train=7607 valid=951 test=951 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.003 loss=l2 tau=0.05 ls=0.1 seed=2 split_cut=0
+n_params=440369
+epoch 1/500  loss=7.30526  elapsed=11.3s
+epoch 2/500  loss=5.06470  elapsed=22.3s
+    eval 64/951 facts  running_mrr=0.4089
+    eval 704/951 facts  running_mrr=0.4117
+  valid MRR=0.4189 H1=0.3536 H3=0.4485 H10=0.5321
+  new best valid MRR
+epoch 3/500  loss=3.82352  elapsed=37.0s
+epoch 4/500  loss=2.92766  elapsed=48.1s
+    eval 64/951 facts  running_mrr=0.6621
+    eval 704/951 facts  running_mrr=0.6070
+  valid MRR=0.6079 H1=0.5331 H3=0.6464 H10=0.7463
+  new best valid MRR
+epoch 5/500  loss=2.32279  elapsed=62.9s
+epoch 6/500  loss=1.88385  elapsed=74.0s
+    eval 64/951 facts  running_mrr=0.7981
+    eval 704/951 facts  running_mrr=0.6868
+  valid MRR=0.6901 H1=0.6262 H3=0.7227 H10=0.8147
+  new best valid MRR
+epoch 7/500  loss=1.53537  elapsed=88.6s
+epoch 8/500  loss=1.25699  elapsed=99.6s
+    eval 64/951 facts  running_mrr=0.7972
+    eval 704/951 facts  running_mrr=0.7117
+  valid MRR=0.7105 H1=0.6430 H3=0.7497 H10=0.8360
+  new best valid MRR
+epoch 9/500  loss=1.08086  elapsed=114.2s
+epoch 10/500  loss=0.99313  elapsed=125.3s
+    eval 64/951 facts  running_mrr=0.8139
+    eval 704/951 facts  running_mrr=0.7302
+  valid MRR=0.7314 H1=0.6682 H3=0.7684 H10=0.8509
+  new best valid MRR
+epoch 11/500  loss=0.90924  elapsed=139.9s
+epoch 12/500  loss=0.85028  elapsed=150.9s
+    eval 64/951 facts  running_mrr=0.8103
+    eval 704/951 facts  running_mrr=0.7379
+  valid MRR=0.7396 H1=0.6782 H3=0.7776 H10=0.8515
+  new best valid MRR
+epoch 13/500  loss=0.80379  elapsed=165.6s
+epoch 14/500  loss=0.77809  elapsed=176.7s
+    eval 64/951 facts  running_mrr=0.8060
+    eval 704/951 facts  running_mrr=0.7349
+  valid MRR=0.7369 H1=0.6740 H3=0.7750 H10=0.8491
+epoch 15/500  loss=0.76694  elapsed=191.5s
+epoch 16/500  loss=0.75916  elapsed=202.6s
+    eval 64/951 facts  running_mrr=0.8106
+    eval 704/951 facts  running_mrr=0.7397
+  valid MRR=0.7411 H1=0.6803 H3=0.7821 H10=0.8475
+  new best valid MRR
+epoch 17/500  loss=0.74791  elapsed=217.3s
+epoch 18/500  loss=0.74788  elapsed=228.3s
+    eval 64/951 facts  running_mrr=0.8257
+    eval 704/951 facts  running_mrr=0.7340
+  valid MRR=0.7341 H1=0.6701 H3=0.7760 H10=0.8475
+epoch 19/500  loss=0.73625  elapsed=243.2s
+epoch 20/500  loss=0.72783  elapsed=254.2s
+    eval 64/951 facts  running_mrr=0.7982
+    eval 704/951 facts  running_mrr=0.7320
+  valid MRR=0.7313 H1=0.6667 H3=0.7721 H10=0.8470
+epoch 21/500  loss=0.72435  elapsed=268.8s
+epoch 22/500  loss=0.71820  elapsed=279.8s
+    eval 64/951 facts  running_mrr=0.7972
+    eval 704/951 facts  running_mrr=0.7216
+  valid MRR=0.7245 H1=0.6585 H3=0.7676 H10=0.8420
+epoch 23/500  loss=0.73054  elapsed=294.4s
+epoch 24/500  loss=0.75685  elapsed=305.4s
+    eval 64/951 facts  running_mrr=0.7853
+    eval 704/951 facts  running_mrr=0.7147
+  valid MRR=0.7127 H1=0.6467 H3=0.7529 H10=0.8370
+epoch 25/500  loss=0.79832  elapsed=320.0s
+epoch 26/500  loss=0.84242  elapsed=331.0s
+    eval 64/951 facts  running_mrr=0.7814
+    eval 704/951 facts  running_mrr=0.7023
+  valid MRR=0.7022 H1=0.6356 H3=0.7395 H10=0.8302
+epoch 27/500  loss=0.82008  elapsed=345.7s
+epoch 28/500  loss=0.80518  elapsed=356.7s
+    eval 64/951 facts  running_mrr=0.7860
+    eval 704/951 facts  running_mrr=0.7149
+  valid MRR=0.7150 H1=0.6475 H3=0.7558 H10=0.8402
+epoch 29/500  loss=0.78200  elapsed=371.3s
+epoch 30/500  loss=0.75223  elapsed=382.3s
+    eval 64/951 facts  running_mrr=0.7888
+    eval 704/951 facts  running_mrr=0.7276
+  valid MRR=0.7262 H1=0.6632 H3=0.7631 H10=0.8462
+epoch 31/500  loss=0.72803  elapsed=396.8s
+epoch 32/500  loss=0.71328  elapsed=407.8s
+    eval 64/951 facts  running_mrr=0.7832
+    eval 704/951 facts  running_mrr=0.7327
+  valid MRR=0.7345 H1=0.6751 H3=0.7718 H10=0.8441
+  early stop patience=8
+wrote ckpt_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s2.pt
+    eval 64/951 facts  running_mrr=0.7752
+    eval 704/951 facts  running_mrr=0.7470
+TEST MRR=0.7465 H1=0.6874 H3=0.7789 H10=0.8615
+wrote results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s2.json
+torch.cuda.max_memory_allocated() 5685847040
+  done results_uniform\u_mlp_JF17K-4_d64_chi8_m1_lr0.003_l2_t0.05_s2.json: valid 0.7411 test 0.7465 stopped=early_stop 416s
+=== mlp WikiPeople-3
+dataset=WikiPeople-3 model=mlp n_ent=12270 n_rel=66 K=3 train=20656 valid=2582 test=2582 device=cuda
+hparams d=64 dr=16 chi=8 q=2 m=1 lr=0.001 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=803937
+epoch 1/500  loss=8.14678  elapsed=91.1s
+epoch 2/500  loss=6.73058  elapsed=181.5s
+    eval 64/2582 facts  running_mrr=0.1357
+    eval 704/2582 facts  running_mrr=0.1351
+    eval 1344/2582 facts  running_mrr=0.1440
+    eval 1984/2582 facts  running_mrr=0.1416
+    eval 2582/2582 facts  running_mrr=0.1432
+  valid MRR=0.1432 H1=0.0882 H3=0.1565 H10=0.2381
+  new best valid MRR
+epoch 3/500  loss=5.96144  elapsed=278.5s
+epoch 4/500  loss=5.25856  elapsed=368.8s
+    eval 64/2582 facts  running_mrr=0.2188
+    eval 704/2582 facts  running_mrr=0.2106
+    eval 1344/2582 facts  running_mrr=0.2167
+    eval 1984/2582 facts  running_mrr=0.2122
+    eval 2582/2582 facts  running_mrr=0.2128
+  valid MRR=0.2128 H1=0.1490 H3=0.2249 H10=0.3340
+  new best valid MRR
+epoch 5/500  loss=4.62615  elapsed=466.0s
+epoch 6/500  loss=4.00917  elapsed=556.1s
+    eval 64/2582 facts  running_mrr=0.2188
+    eval 704/2582 facts  running_mrr=0.2253
+    eval 1344/2582 facts  running_mrr=0.2358
+    eval 1984/2582 facts  running_mrr=0.2352
+    eval 2582/2582 facts  running_mrr=0.2362
+  valid MRR=0.2362 H1=0.1677 H3=0.2475 H10=0.3757
+  new best valid MRR
+epoch 7/500  loss=3.43104  elapsed=653.0s

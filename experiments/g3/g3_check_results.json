@@ -1,0 +1,29 @@
+{
+  "dense_E": {
+    "max_abs_E_vs_forward": 1.1102230246251565e-16,
+    "max_abs_forward_vs_literal": 2.7755575615628914e-17,
+    "pass": true
+  },
+  "unfold_fold": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0
+  },
+  "product": {
+    "S2": 3.8314914552647983e-28,
+    "p1": 1.0,
+    "max_abs_G_vs_product": 6.938893903907228e-17,
+    "pass_entropy": true,
+    "pass_G": true
+  },
+  "purity": {
+    "purity_nosvd": 0.7706111612729575,
+    "purity_svd": 0.7706111612729574,
+    "purity_diff": 1.1102230246251565e-16,
+    "fd_max_abs": 2.795793541121583e-09,
+    "fd_max_rel": 6.981725325236648e-08,
+    "fd_cosine": 0.9999999999999999,
+    "pass_purity": true,
+    "pass_grad": true
+  }
+}

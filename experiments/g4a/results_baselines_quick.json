@@ -1,0 +1,558 @@
+{
+  "quick": true,
+  "models": {
+    "B1": {
+      "runs": [
+        {
+          "threshold": 0.029311578934457978,
+          "val_f1": 0.0006295247088448223,
+          "f1": 0.0008267879288962381,
+          "precision": 0.0004136504653567735,
+          "recall": 0.6666666666666666,
+          "pr_auc": 0.0006705596135253079,
+          "roc_auc": 0.9352912090048947,
+          "time_s": 0.6806414000020595
+        }
+      ],
+      "summary": {
+        "f1": {
+          "mean": 0.0008267879288962381,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 0.0004136504653567735,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.6666666666666666,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 0.0006705596135253079,
+          "std": 0.0
+        },
+        "roc_auc": {
+          "mean": 0.9352912090048947,
+          "std": 0.0
+        }
+      }
+    },
+    "B2": {
+      "runs": [
+        {
+          "threshold": 4.0936415090321106e-05,
+          "val_f1": 0.00010006671114076051,
+          "f1": 0.00010006504227748036,
+          "precision": 5.0035024517162014e-05,
+          "recall": 1.0,
+          "pr_auc": 5.4717566162657085e-05,
+          "roc_auc": 0.5265929963164825,
+          "pattern_recalls": {
+            "BIPARTITE": {
+              "count": 0,
+              "recall": null
+            },
+            "CYCLE": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-IN": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-OUT": {
+              "count": 0,
+              "recall": null
+            },
+            "GATHER-SCATTER": {
+              "count": 0,
+              "recall": null
+            },
+            "RANDOM": {
+              "count": 0,
+              "recall": null
+            },
+            "SCATTER-GATHER": {
+              "count": 0,
+              "recall": null
+            },
+            "STACK": {
+              "count": 0,
+              "recall": null
+            },
+            "NO_PATTERN": {
+              "count": 3,
+              "recall": 1.0
+            }
+          },
+          "seed": 0,
+          "best_iter": 2,
+          "val_log_loss": 0.0005460804061000685,
+          "time_s": 2.9834864000004018
+        },
+        {
+          "threshold": 4.0936415090321106e-05,
+          "val_f1": 0.00010006671114076051,
+          "f1": 0.00010006504227748036,
+          "precision": 5.0035024517162014e-05,
+          "recall": 1.0,
+          "pr_auc": 5.4717566162657085e-05,
+          "roc_auc": 0.5265929963164825,
+          "pattern_recalls": {
+            "BIPARTITE": {
+              "count": 0,
+              "recall": null
+            },
+            "CYCLE": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-IN": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-OUT": {
+              "count": 0,
+              "recall": null
+            },
+            "GATHER-SCATTER": {
+              "count": 0,
+              "recall": null
+            },
+            "RANDOM": {
+              "count": 0,
+              "recall": null
+            },
+            "SCATTER-GATHER": {
+              "count": 0,
+              "recall": null
+            },
+            "STACK": {
+              "count": 0,
+              "recall": null
+            },
+            "NO_PATTERN": {
+              "count": 3,
+              "recall": 1.0
+            }
+          },
+          "seed": 1,
+          "best_iter": 2,
+          "val_log_loss": 0.0005460804061000685,
+          "time_s": 1.7740284000028623
+        },
+        {
+          "threshold": 4.0936415090321106e-05,
+          "val_f1": 0.00010006671114076051,
+          "f1": 0.00010006504227748036,
+          "precision": 5.0035024517162014e-05,
+          "recall": 1.0,
+          "pr_auc": 5.4717566162657085e-05,
+          "roc_auc": 0.5265929963164825,
+          "pattern_recalls": {
+            "BIPARTITE": {
+              "count": 0,
+              "recall": null
+            },
+            "CYCLE": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-IN": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-OUT": {
+              "count": 0,
+              "recall": null
+            },
+            "GATHER-SCATTER": {
+              "count": 0,
+              "recall": null
+            },
+            "RANDOM": {
+              "count": 0,
+              "recall": null
+            },
+            "SCATTER-GATHER": {
+              "count": 0,
+              "recall": null
+            },
+            "STACK": {
+              "count": 0,
+              "recall": null
+            },
+            "NO_PATTERN": {
+              "count": 3,
+              "recall": 1.0
+            }
+          },
+          "seed": 2,
+          "best_iter": 2,
+          "val_log_loss": 0.0005460804061000685,
+          "time_s": 1.8757070999999996
+        }
+      ],
+      "summary": {
+        "f1": {
+          "mean": 0.00010006504227748037,
+          "std": 1.6598388128790506e-20
+        },
+        "precision": {
+          "mean": 5.0035024517162014e-05,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 5.4717566162657085e-05,
+          "std": 0.0
+        },
+        "roc_auc": {
+          "mean": 0.5265929963164825,
+          "std": 0.0
+        },
+        "pattern_recalls": {
+          "BIPARTITE": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "CYCLE": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "FAN-IN": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "FAN-OUT": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "GATHER-SCATTER": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "RANDOM": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "SCATTER-GATHER": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "STACK": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "NO_PATTERN": {
+            "count": 3,
+            "mean": 1.0,
+            "std": 0.0
+          }
+        }
+      }
+    },
+    "B4": {
+      "runs": [
+        {
+          "threshold": 0.00011731208177144845,
+          "val_f1": 0.0002544853034737244,
+          "f1": 0.0002617287181836027,
+          "precision": 0.00013089005235602096,
+          "recall": 0.6666666666666666,
+          "pr_auc": 0.00010413396973687765,
+          "roc_auc": 0.5903128489757821,
+          "seed": 0,
+          "best_iter": 16,
+          "val_log_loss": 0.000527478344064717,
+          "time_s": 1.3028160999965621
+        },
+        {
+          "threshold": 0.00011731208177144845,
+          "val_f1": 0.0002544853034737244,
+          "f1": 0.0002617287181836027,
+          "precision": 0.00013089005235602096,
+          "recall": 0.6666666666666666,
+          "pr_auc": 0.00010413396973687765,
+          "roc_auc": 0.5903128489757821,
+          "seed": 1,
+          "best_iter": 16,
+          "val_log_loss": 0.000527478344064717,
+          "time_s": 1.2687810999996145
+        },
+        {
+          "threshold": 0.00011731208177144845,
+          "val_f1": 0.0002544853034737244,
+          "f1": 0.0002617287181836027,
+          "precision": 0.00013089005235602096,
+          "recall": 0.6666666666666666,
+          "pr_auc": 0.00010413396973687765,
+          "roc_auc": 0.5903128489757821,
+          "seed": 2,
+          "best_iter": 16,
+          "val_log_loss": 0.000527478344064717,
+          "time_s": 1.1910531999965315
+        }
+      ],
+      "summary": {
+        "f1": {
+          "mean": 0.0002617287181836027,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 0.00013089005235602096,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.6666666666666666,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 0.00010413396973687763,
+          "std": 1.6598388128790506e-20
+        },
+        "roc_auc": {
+          "mean": 0.5903128489757821,
+          "std": 0.0
+        }
+      }
+    },
+    "B3": {
+      "runs": [
+        {
+          "threshold": 4.607889115583848e-05,
+          "val_f1": 0.0004219409282700422,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "pr_auc": 8.150031826961675e-05,
+          "roc_auc": 0.5903795189759489,
+          "pattern_recalls": {
+            "BIPARTITE": {
+              "count": 0,
+              "recall": null
+            },
+            "CYCLE": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-IN": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-OUT": {
+              "count": 0,
+              "recall": null
+            },
+            "GATHER-SCATTER": {
+              "count": 0,
+              "recall": null
+            },
+            "RANDOM": {
+              "count": 0,
+              "recall": null
+            },
+            "SCATTER-GATHER": {
+              "count": 0,
+              "recall": null
+            },
+            "STACK": {
+              "count": 0,
+              "recall": null
+            },
+            "NO_PATTERN": {
+              "count": 3,
+              "recall": 0.0
+            }
+          },
+          "seed": 0,
+          "best_iter": 2,
+          "val_log_loss": 0.0005441285940767133,
+          "time_s": 2.6899396000007982
+        },
+        {
+          "threshold": 4.607889115583848e-05,
+          "val_f1": 0.0004219409282700422,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "pr_auc": 8.150031826961675e-05,
+          "roc_auc": 0.5903795189759489,
+          "pattern_recalls": {
+            "BIPARTITE": {
+              "count": 0,
+              "recall": null
+            },
+            "CYCLE": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-IN": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-OUT": {
+              "count": 0,
+              "recall": null
+            },
+            "GATHER-SCATTER": {
+              "count": 0,
+              "recall": null
+            },
+            "RANDOM": {
+              "count": 0,
+              "recall": null
+            },
+            "SCATTER-GATHER": {
+              "count": 0,
+              "recall": null
+            },
+            "STACK": {
+              "count": 0,
+              "recall": null
+            },
+            "NO_PATTERN": {
+              "count": 3,
+              "recall": 0.0
+            }
+          },
+          "seed": 1,
+          "best_iter": 2,
+          "val_log_loss": 0.0005441285940767133,
+          "time_s": 2.2960958999974537
+        },
+        {
+          "threshold": 4.607889115583848e-05,
+          "val_f1": 0.0004219409282700422,
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "pr_auc": 8.150031826961675e-05,
+          "roc_auc": 0.5903795189759489,
+          "pattern_recalls": {
+            "BIPARTITE": {
+              "count": 0,
+              "recall": null
+            },
+            "CYCLE": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-IN": {
+              "count": 0,
+              "recall": null
+            },
+            "FAN-OUT": {
+              "count": 0,
+              "recall": null
+            },
+            "GATHER-SCATTER": {
+              "count": 0,
+              "recall": null
+            },
+            "RANDOM": {
+              "count": 0,
+              "recall": null
+            },
+            "SCATTER-GATHER": {
+              "count": 0,
+              "recall": null
+            },
+            "STACK": {
+              "count": 0,
+              "recall": null
+            },
+            "NO_PATTERN": {
+              "count": 3,
+              "recall": 0.0
+            }
+          },
+          "seed": 2,
+          "best_iter": 2,
+          "val_log_loss": 0.0005441285940767133,
+          "time_s": 2.3599098999984562
+        }
+      ],
+      "summary": {
+        "f1": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 8.150031826961675e-05,
+          "std": 0.0
+        },
+        "roc_auc": {
+          "mean": 0.5903795189759489,
+          "std": 0.0
+        },
+        "pattern_recalls": {
+          "BIPARTITE": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "CYCLE": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "FAN-IN": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "FAN-OUT": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "GATHER-SCATTER": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "RANDOM": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "SCATTER-GATHER": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "STACK": {
+            "count": 0,
+            "mean": null,
+            "std": null
+          },
+          "NO_PATTERN": {
+            "count": 3,
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    }
+  }
+}

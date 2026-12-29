@@ -1,0 +1,67 @@
+=== Suite 1: Exact vs Brute-Force Values (float64, CPU) ===
+[BF 00] N= 6 C=2 K=2 chi=1 q=1 d=2 m=1 cc=eq max_rel_err=9.260e-16 -> PASS
+[BF 01] N= 6 C=2 K=2 chi=2 q=1 d=3 m=1 cc=[2, 4] max_rel_err=4.442e-16 -> PASS
+[BF 02] N= 6 C=2 K=2 chi=2 q=2 d=4 m=2 cc=eq max_rel_err=4.399e-16 -> PASS
+[BF 03] N= 6 C=2 K=3 chi=1 q=2 d=3 m=1 cc=eq max_rel_err=4.660e-16 -> PASS
+[BF 04] N= 6 C=2 K=3 chi=2 q=1 d=3 m=2 cc=[1, 5] max_rel_err=3.376e-16 -> PASS
+[BF 05] N= 6 C=2 K=3 chi=3 q=2 d=4 m=2 cc=eq max_rel_err=1.760e-16 -> PASS
+[BF 06] N= 6 C=2 K=4 chi=1 q=1 d=2 m=1 cc=eq max_rel_err=3.539e-15 -> PASS
+[BF 07] N= 6 C=2 K=4 chi=2 q=2 d=3 m=2 cc=[2, 4] max_rel_err=2.801e-16 -> PASS
+[BF 08] N= 6 C=2 K=4 chi=3 q=1 d=4 m=1 cc=eq max_rel_err=3.694e-14 -> PASS
+[BF 09] N= 6 C=3 K=2 chi=1 q=1 d=2 m=1 cc=eq max_rel_err=2.955e-16 -> PASS
+[BF 10] N= 6 C=3 K=2 chi=2 q=2 d=3 m=2 cc=[1, 2, 3] max_rel_err=1.908e-16 -> PASS
+[BF 11] N= 6 C=3 K=3 chi=2 q=1 d=4 m=1 cc=eq max_rel_err=7.548e-15 -> PASS
+[BF 12] N= 6 C=3 K=3 chi=3 q=2 d=2 m=2 cc=eq max_rel_err=4.541e-16 -> PASS
+[BF 13] N= 6 C=3 K=4 chi=2 q=1 d=3 m=2 cc=[1, 2, 3] max_rel_err=2.305e-16 -> PASS
+[BF 14] N= 6 C=3 K=4 chi=3 q=2 d=4 m=1 cc=eq max_rel_err=2.000e-15 -> PASS
+[BF 15] N= 8 C=2 K=2 chi=1 q=2 d=3 m=1 cc=eq max_rel_err=1.564e-16 -> PASS
+[BF 16] N= 8 C=2 K=2 chi=3 q=1 d=2 m=2 cc=[3, 5] max_rel_err=1.829e-15 -> PASS
+[BF 17] N= 8 C=2 K=3 chi=2 q=2 d=4 m=2 cc=eq max_rel_err=2.290e-16 -> PASS
+[BF 18] N= 8 C=2 K=3 chi=3 q=1 d=3 m=1 cc=[2, 6] max_rel_err=1.401e-16 -> PASS
+[BF 19] N= 8 C=2 K=4 chi=1 q=1 d=4 m=1 cc=eq max_rel_err=1.762e-16 -> PASS
+[BF 20] N= 8 C=2 K=4 chi=2 q=2 d=2 m=2 cc=eq max_rel_err=1.110e-16 -> PASS
+[BF 21] N= 8 C=2 K=4 chi=3 q=2 d=3 m=2 cc=[3, 5] max_rel_err=2.723e-16 -> PASS
+[BF 22] N= 8 C=3 K=2 chi=2 q=1 d=2 m=2 cc=[2, 3, 3] max_rel_err=3.485e-16 -> PASS
+[BF 23] N= 8 C=3 K=3 chi=1 q=2 d=3 m=1 cc=[2, 3, 3] max_rel_err=5.795e-16 -> PASS
+[BF 24] N= 8 C=3 K=3 chi=3 q=2 d=4 m=2 cc=[1, 3, 4] max_rel_err=1.658e-15 -> PASS
+[BF 25] N= 8 C=3 K=4 chi=2 q=1 d=2 m=1 cc=[2, 3, 3] max_rel_err=2.767e-16 -> PASS
+[BF 26] N= 8 C=3 K=4 chi=3 q=2 d=4 m=2 cc=[2, 2, 4] max_rel_err=1.316e-16 -> PASS
+[BF 27] N=12 C=2 K=2 chi=1 q=1 d=2 m=1 cc=eq max_rel_err=2.830e-16 -> PASS
+[BF 28] N=12 C=2 K=2 chi=2 q=2 d=3 m=2 cc=[4, 8] max_rel_err=8.377e-16 -> PASS
+[BF 29] N=12 C=2 K=2 chi=3 q=2 d=4 m=2 cc=eq max_rel_err=4.334e-16 -> PASS
+[BF 30] N=12 C=2 K=3 chi=1 q=2 d=3 m=1 cc=eq max_rel_err=5.920e-16 -> PASS
+[BF 31] N=12 C=2 K=3 chi=2 q=1 d=4 m=2 cc=[5, 7] max_rel_err=1.064e-15 -> PASS
+[BF 32] N=12 C=2 K=3 chi=3 q=2 d=2 m=2 cc=eq max_rel_err=6.459e-15 -> PASS
+[BF 33] N=12 C=3 K=2 chi=2 q=2 d=3 m=2 cc=eq max_rel_err=2.177e-16 -> PASS
+[BF 34] N=12 C=3 K=3 chi=2 q=1 d=2 m=1 cc=[3, 4, 5] max_rel_err=8.588e-16 -> PASS
+[BF 35] N=12 C=3 K=3 chi=3 q=2 d=4 m=2 cc=eq max_rel_err=1.893e-16 -> PASS
+
+=== Suite 2: Exact vs Brute-Force Gradients (float64, CPU) ===
+[GRAD 00] N= 6 C=2 K=2 chi=1 q=1 d=2 m=1 max_grad_rel_err=4.538e-15 -> PASS
+[GRAD 01] N= 6 C=2 K=2 chi=2 q=1 d=3 m=1 max_grad_rel_err=4.191e-16 -> PASS
+[GRAD 02] N= 6 C=2 K=2 chi=2 q=2 d=4 m=2 max_grad_rel_err=3.988e-16 -> PASS
+[GRAD 03] N= 6 C=2 K=3 chi=1 q=2 d=3 m=1 max_grad_rel_err=1.112e-14 -> PASS
+[GRAD 04] N= 6 C=2 K=3 chi=2 q=1 d=3 m=2 max_grad_rel_err=2.332e-15 -> PASS
+[GRAD 05] N= 6 C=2 K=3 chi=3 q=2 d=4 m=2 max_grad_rel_err=8.448e-16 -> PASS
+[GRAD 06] N= 6 C=2 K=4 chi=1 q=1 d=2 m=1 max_grad_rel_err=1.922e-15 -> PASS
+[GRAD 07] N= 6 C=2 K=4 chi=2 q=2 d=3 m=2 max_grad_rel_err=2.306e-15 -> PASS
+[GRAD 08] N= 6 C=2 K=4 chi=3 q=1 d=4 m=1 max_grad_rel_err=8.645e-16 -> PASS
+[GRAD 09] N= 6 C=3 K=2 chi=1 q=1 d=2 m=1 max_grad_rel_err=3.709e-16 -> PASS
+[GRAD 10] N= 6 C=3 K=2 chi=2 q=2 d=3 m=2 max_grad_rel_err=7.169e-16 -> PASS
+[GRAD 11] N= 6 C=3 K=3 chi=2 q=1 d=4 m=1 max_grad_rel_err=1.901e-15 -> PASS
+
+=== Suite 3: Sampler Unbiasedness (20,000 batches, B=16, float64, CPU) ===
+[SAMP 0] z_r1=0.08 (r1=0.35613, mean=0.35618), z_r2=0.58 (r2=0.31668, mean=0.31720), z_p=0.41 (p=0.50000, p_hat=0.50036) -> PASS
+[SAMP 1] z_r1=1.36 (r1=0.88433, mean=0.88390), z_r2=0.02 (r2=0.00062, mean=0.00062), z_p=0.06 (p=0.29688, p_hat=0.29692) -> PASS
+[SAMP 2] z_r1=1.90 (r1=0.66918, mean=0.66875), z_r2=0.53 (r2=0.06711, mean=0.06717), z_p=0.86 (p=0.35802, p_hat=0.35876) -> PASS
+
+=== Suite 3b: Tie-aware ROC-AUC Sanity Check ===
+[AUC] naive=0.65625000 fast=0.65625000 abs_err=0.000e+00 -> PASS
+
+=== Suite 4: Experiment Configurations Exact vs GPU Brute Force (float64) ===
+Using device: cuda
+[cfgA] within_cos=0.81147, between_cos=0.07451 | r1_err=0.000e+00, r2_err=1.800e-16 (t_ex=0.035s, t_bf=0.25s) -> PASS
+[cfgB] within_cos=0.79415, between_cos=0.08077 | r1_err=4.523e-16, r2_err=4.061e-16 (t_ex=0.013s, t_bf=3.43s) -> PASS
+
+=== Summary: PASS=54, FAIL=0 (total=54) in 32.70s ===
+torch.cuda.max_memory_allocated() = 327599616

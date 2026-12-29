@@ -1,0 +1,11 @@
+raw: E=5078345 accounts=515088 positives=5177 self=591212 t_max=25458  (35s)
+npz keys: ['amt_paid', 'amt_recv', 'cur_names', 'cur_pay', 'cur_recv', 'dst', 'fmt', 'fmt_names', 'label', 'num_accounts', 'orig_row', 'pat_id', 'pat_type', 'pat_type_names', 'same_bank', 'src', 't']
+1. per-row t True, label True, self-transfer True, account bijection True, time-sorted True
+2. mine D=240: N_2=7853196 all-laundering 2-walks=203 f_L(allL)=0.066448
+2. mine D=1440: N_2=34753252 all-laundering 2-walks=1023 f_L(allL)=0.199536
+2. sampled counts D=240: max |c_2 diff| 316.0, max |c_3 diff| 0 (1000 edges)  (81s)
+2. sampled counts D=1440: max |c_2 diff| 1883.0, max |c_3 diff| 0 (1000 edges)  (102s)
+3. agent Z=9.812976e+04, spread of sum_e m_k over k: 1.87e-13, peak GPU 2.24 GB
+3. m_3: 17 edges with walks, 50 walks enumerated, max diff (abs below 1, rel above) 1.050e-11
+3. m_2: 13 edges with walks, 767 walks enumerated, max diff (abs below 1, rel above) 2.527e-11
+done in 162s

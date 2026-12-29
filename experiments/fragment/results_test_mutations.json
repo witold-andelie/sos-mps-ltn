@@ -1,0 +1,32 @@
+{
+ "M1": {
+  "cases": 30,
+  "detected": 30,
+  "median_error": 0.06952967091905293
+ },
+ "M2": {
+  "cases": 30,
+  "detected": 30,
+  "median_error": 0.5466418434208549
+ },
+ "M3": {
+  "cases": 30,
+  "detected": 30,
+  "median_error": 0.02880818595612905
+ },
+ "M4": {
+  "cases": 26,
+  "detected": 26,
+  "median_error": 0.03483491857740856
+ },
+ "M5": {
+  "cases": 30,
+  "detected": 30,
+  "median_error": 0.5750286924717045
+ },
+ "M6": {
+  "cases": 30,
+  "detected": 29,
+  "median_error": 0.01331994526294894
+ }
+}

@@ -1,0 +1,22 @@
+g3_efficient.py  quick=False
+=== dense vs Gram p_j ===
+-- unweighted --
+  cut 1: max|dp_j|=4.9960036108132044e-16  extra_d=0.000e+00 extra_g=0.000e+00  S_d=1.9809886807 S_g=1.9809886807  p1_d=0.3378999028 p1_g=0.3378999028
+  cut 2: max|dp_j|=3.8857805861880479e-16  extra_d=2.547e-31 extra_g=0.000e+00  S_d=2.3768095312 S_g=2.3768095312  p1_d=0.3090313605 p1_g=0.3090313605
+  cut 3: max|dp_j|=2.2204460492503131e-16  extra_d=0.000e+00 extra_g=0.000e+00  S_d=1.8513813292 S_g=1.8513813292  p1_d=0.4235966383 p1_g=0.4235966383
+-- weighted --
+  cut 1: max|dp_j|=8.8817841970012523e-16  extra_d=0.000e+00 extra_g=0.000e+00  S_d=1.7997069121 S_g=1.7997069121  p1_d=0.4247756494 p1_g=0.4247756494
+  cut 2: max|dp_j|=1.9428902930940239e-16  extra_d=5.214e-31 extra_g=0.000e+00  S_d=2.2984516633 S_g=2.2984516633  p1_d=0.3443863958 p1_g=0.3443863958
+  cut 3: max|dp_j|=3.3306690738754696e-16  extra_d=0.000e+00 extra_g=0.000e+00  S_d=1.6668129031 S_g=1.6668129031  p1_d=0.5205755013 p1_g=0.5205755013
+=== timing K=8 d=8 chi=4 q=2 (Gram only) ===
+K=8 d=8 chi=4 q=2 m=2
+seconds_all_cuts (mean of 3) = 0.013537
+  cut 1: S=2.74376065 p1=0.09167506 purity=0.06614059 n_p=16
+  cut 2: S=2.64244734 p1=0.13870883 purity=0.07922327 n_p=16
+  cut 3: S=2.72909292 p1=0.10858746 purity=0.06816790 n_p=16
+  cut 4: S=2.69385919 p1=0.11270921 purity=0.07211760 n_p=16
+  cut 5: S=2.69833968 p1=0.11381227 purity=0.07162437 n_p=16
+  cut 6: S=2.71241362 p1=0.12624187 purity=0.07071144 n_p=16
+  cut 7: S=2.47419431 p1=0.24238525 purity=0.11061021 n_p=16
+GLOBAL max_abs p_j difference (dense vs Gram) = 8.8817841970012523e-16
+wrote efficient results json

@@ -1,0 +1,37 @@
+runs checked: 20; problems: 0
+  resume event in exact_s3: ['Resumed from /content/drive/MyDrive/ltn_axw/runs/exact_s3/ckpt.pt at step 710']
+PR-AUC base rates: {'val': 0.0010653076937466833, 'test': 0.001769277195621802, 'n_val_edges': 1015669, 'n_test_edges': 1015669, 'n_val_pos': 1082, 'n_test_pos': 1797}
+Sat_exact at steps 900 -> 1000 (and max over the curve):
+  exact_s0               0.7432 -> 0.7647   max 0.7661
+  exact_s1               0.7686 -> 0.7606   max 0.7686
+  exact_s2               0.7611 -> 0.7633   max 0.7688
+  exact_s3               0.7467 -> 0.7573   max 0.7713
+  exact_s4               0.7692 -> 0.7663   max 0.7692
+  uniform_B1024_s0       0.5212 -> 0.5478   max 0.5478
+  uniform_B1024_s1       0.5613 -> 0.5163   max 0.5749
+  uniform_B1024_s2       0.5635 -> 0.5682   max 0.5700
+  uniform_B1024_s3       0.5705 -> 0.5583   max 0.5778
+  uniform_B1024_s4       0.5529 -> 0.5533   max 0.5688
+  uniform_B8192_s0       0.6714 -> 0.6740   max 0.6991
+  uniform_B8192_s1       0.6933 -> 0.6996   max 0.6996
+  uniform_B8192_s2       0.6783 -> 0.6944   max 0.6944
+  uniform_B8192_s3       0.6812 -> 0.6726   max 0.6883
+  uniform_B8192_s4       0.6685 -> 0.6930   max 0.6930
+  stratified_B1024_s0    0.7383 -> 0.7484   max 0.7568
+  stratified_B1024_s1    0.7163 -> 0.7107   max 0.7205
+  stratified_B1024_s2    0.7494 -> 0.7506   max 0.7561
+  stratified_B1024_s3    0.7393 -> 0.7443   max 0.7467
+  stratified_B1024_s4    0.7467 -> 0.7488   max 0.7561
+
+mean ± sd over seeds
+  exact             A1 0.7739±0.0092  A2 0.7510±0.0141  Sat 0.7625±0.0036  val_pr_auc 0.0144±0.0012  val_roc_auc 0.6199±0.0013  test_pr_auc 0.0200±0.0023  test_roc_auc 0.6018±0.0010  absent_axiom_frac 0.0000±0.0000
+  uniform_B1024     A1 0.2491±0.1118  A2 0.8484±0.1455  Sat 0.5488±0.0196  val_pr_auc 0.0284±0.0179  val_roc_auc 0.6063±0.0220  test_pr_auc 0.0628±0.0341  test_roc_auc 0.5913±0.0168  absent_axiom_frac 0.2212±0.0179
+  uniform_B8192     A1 0.6807±0.0330  A2 0.6928±0.0218  Sat 0.6867±0.0125  val_pr_auc 0.0162±0.0017  val_roc_auc 0.6216±0.0001  test_pr_auc 0.0274±0.0034  test_roc_auc 0.6042±0.0006  absent_axiom_frac 0.0000±0.0000
+  stratified_B1024  A1 0.7325±0.0528  A2 0.7486±0.0230  Sat 0.7405±0.0168  val_pr_auc 0.0208±0.0106  val_roc_auc 0.6204±0.0009  test_pr_auc 0.0372±0.0234  test_roc_auc 0.6033±0.0014  absent_axiom_frac 0.0000±0.0000
+
+paired difference method - exact, mean [95% t CI over 5 seeds]
+  uniform_B1024     A1 -0.5248 [-0.6605,-0.3891] | A2 +0.0974 [-0.0791,+0.2740] | Sat -0.2137 [-0.2378,-0.1896] | val_pr_auc +0.0141 [-0.0091,+0.0372] | val_roc_auc -0.0136 [-0.0405,+0.0133] | test_pr_auc +0.0428 [-0.0001,+0.0857] | test_roc_auc -0.0105 [-0.0312,+0.0103]
+  uniform_B8192     A1 -0.0932 [-0.1354,-0.0509] | A2 -0.0583 [-0.1003,-0.0162] | Sat -0.0757 [-0.0906,-0.0609] | val_pr_auc +0.0019 [-0.0014,+0.0051] | val_roc_auc +0.0017 [+0.0001,+0.0032] | test_pr_auc +0.0073 [+0.0039,+0.0108] | test_roc_auc +0.0024 [+0.0008,+0.0040]
+  stratified_B1024  A1 -0.0414 [-0.1115,+0.0286] | A2 -0.0024 [-0.0425,+0.0377] | Sat -0.0219 [-0.0415,-0.0023] | val_pr_auc +0.0064 [-0.0068,+0.0196] | val_roc_auc +0.0005 [-0.0018,+0.0027] | test_pr_auc +0.0172 [-0.0137,+0.0481] | test_roc_auc +0.0015 [-0.0007,+0.0038]
+
+wrote results_axw.json

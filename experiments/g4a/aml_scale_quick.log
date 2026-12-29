@@ -1,0 +1,58 @@
+Loading prep/aml.npz (quick=True) ...
+Loaded E=200,000, num_accounts=265,219, positives=10
+
+=== Part 1: Exact walk counts ===
+Largest account in-degree = 41, out-degree = 1,470
+  Built CPU index for D=240 in 0.08s
+    D= 240 K=2: N_K=3.212400e+04, all_laund=0.000000e+00, any_laund=6.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.600000, f_NL(any)=0.251193
+    D= 240 K=3: N_K=3.365000e+03, all_laund=0.000000e+00, any_laund=0.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.000000, f_NL(any)=0.031167
+    D= 240 K=4: N_K=3.850000e+02, all_laund=0.000000e+00, any_laund=0.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.000000, f_NL(any)=0.004035
+    D= 240 K=5: N_K=4.500000e+01, all_laund=0.000000e+00, any_laund=0.000000e+00
+    D= 240 K=6: N_K=4.000000e+00, all_laund=0.000000e+00, any_laund=0.000000e+00
+  Built CPU index for D=1440 in 0.08s
+    D=1440 K=2: N_K=3.212400e+04, all_laund=0.000000e+00, any_laund=6.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.600000, f_NL(any)=0.251193
+    D=1440 K=3: N_K=3.365000e+03, all_laund=0.000000e+00, any_laund=0.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.000000, f_NL(any)=0.031167
+    D=1440 K=4: N_K=3.850000e+02, all_laund=0.000000e+00, any_laund=0.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.000000, f_NL(any)=0.004035
+    D=1440 K=5: N_K=4.500000e+01, all_laund=0.000000e+00, any_laund=0.000000e+00
+    D=1440 K=6: N_K=4.000000e+00, all_laund=0.000000e+00, any_laund=0.000000e+00
+  Built CPU index for D=inf in 0.08s
+    D= inf K=2: N_K=3.212400e+04, all_laund=0.000000e+00, any_laund=6.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.600000, f_NL(any)=0.251193
+    D= inf K=3: N_K=3.365000e+03, all_laund=0.000000e+00, any_laund=0.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.000000, f_NL(any)=0.031167
+    D= inf K=4: N_K=3.850000e+02, all_laund=0.000000e+00, any_laund=0.000000e+00 | f_L(allL)=0.000000, f_L(any)=0.000000, f_NL(any)=0.004035
+    D= inf K=5: N_K=4.500000e+01, all_laund=0.000000e+00, any_laund=0.000000e+00
+    D= inf K=6: N_K=4.000000e+00, all_laund=0.000000e+00, any_laund=0.000000e+00
+Part 1 completed in 0.65s.
+
+GPU device: NVIDIA GeForce RTX 4060 Laptop GPU
+
+=== Part 2: GPU forward_backward without gradients ===
+  Built GPU index for D=1440 in 0.08s
+    [float32] D=1440 K=3 chi=4: time=0.434s, peak_gpu=0.145 GB (148.5 MB), Z=1.071893e+02
+    [float64] D=1440 K=3 chi=4: time=0.447s, peak_gpu=0.256 GB (261.7 MB), Z=1.071894e+02 | max_rel_diff(nz)=1.605e-06, max_crit_diff=2.265e-07, rel_Z_diff=1.072e-07
+    [float32] D=1440 K=3 chi=8: time=0.876s, peak_gpu=0.456 GB (466.9 MB), Z=5.246067e+01
+    [float32] D=1440 K=4 chi=4: time=0.373s, peak_gpu=0.158 GB (161.5 MB), Z=3.065412e+00
+    [float32] D=1440 K=4 chi=8: time=1.318s, peak_gpu=0.504 GB (516.5 MB), Z=1.384334e+00
+    [float32] D=1440 K=5 chi=4: time=0.498s, peak_gpu=0.171 GB (175.4 MB), Z=6.475370e-02
+    [float32] D=1440 K=5 chi=8: time=1.759s, peak_gpu=0.554 GB (567.1 MB), Z=3.577531e-02
+  Built GPU index for D=inf in 0.08s
+    [float32] D= inf K=3 chi=4: time=0.250s, peak_gpu=0.145 GB (148.5 MB), Z=1.071893e+02
+    [float64] D= inf K=3 chi=4: time=0.424s, peak_gpu=0.255 GB (261.4 MB), Z=1.071894e+02 | max_rel_diff(nz)=1.605e-06, max_crit_diff=2.265e-07, rel_Z_diff=1.072e-07
+    [float32] D= inf K=3 chi=8: time=0.877s, peak_gpu=0.456 GB (466.9 MB), Z=5.246067e+01
+    [float32] D= inf K=4 chi=4: time=0.375s, peak_gpu=0.158 GB (161.5 MB), Z=3.065412e+00
+    [float32] D= inf K=4 chi=8: time=1.318s, peak_gpu=0.504 GB (516.5 MB), Z=1.384334e+00
+    [float32] D= inf K=5 chi=4: time=0.498s, peak_gpu=0.170 GB (174.5 MB), Z=6.475370e-02
+    [float32] D= inf K=5 chi=8: time=1.759s, peak_gpu=0.553 GB (566.1 MB), Z=3.577531e-02
+
+=== Part 3: GPU forward_backward + Z.backward() (K=3, chi=4, D=1440, float32) ===
+  Testing E_sub = 50,000 ...
+    E_sub=50,000: time=0.103s, peak_gpu=0.106 GB (108.5 MB), Z=1.139484e+00, grad_norm=1.503791e+00
+  Testing E_sub = 100,000 ...
+    E_sub=100,000: time=1.259s, peak_gpu=0.134 GB (137.6 MB), Z=1.240537e+01, grad_norm=4.716600e+00
+  Testing E_sub = 200,000 ...
+    E_sub=200,000: time=0.454s, peak_gpu=0.218 GB (223.0 MB), Z=1.071893e+02, grad_norm=1.959860e+01
+
+=== Part 4: CPU forward_backward (K=3, chi=4, D=1440, float32, no grad) ===
+  Estimated CPU RAM for Part 4: 0.063 GB (64.1 MB)
+  CPU full graph K=3, chi=4, D=1440, float32: time=0.208s, Z=1.071893e+02
+
+Saved results_scale_quick.json. Total time: 16.95s.

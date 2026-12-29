@@ -1,0 +1,4 @@
+K=3 D= 1440 walks      48,137,379 index 14.9 s | clause value 0.0255 s, with gradient 0.0562 s, 3.10 GB | atomic value 0.812 s, with gradient 3.952 s, 3.43 GB
+K=5 D= 1440 walks     103,310,187 index 14.9 s | clause value 0.0305 s, with gradient 0.0698 s, 3.10 GB | atomic value 1.219 s, with gradient 7.526 s, 4.08 GB
+K=3 D=  inf walks   1,015,012,274 index 14.5 s | clause value 0.0244 s, with gradient 0.0556 s, 3.10 GB | atomic value 0.809 s, with gradient 3.945 s, 3.43 GB
+K=5 D=  inf walks  21,731,249,007 index 14.5 s | clause value 0.0302 s, with gradient 0.0691 s, 3.10 GB | atomic value 1.217 s, with gradient 7.515 s, 4.08 GB

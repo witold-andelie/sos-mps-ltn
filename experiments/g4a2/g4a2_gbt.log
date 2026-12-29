@@ -1,0 +1,52 @@
+Stage 1: Extracting protocol walk features for B3, B5, B6 ...
+  Extracted protocol walk features for train [0:3,047,007] in 23.96s
+  Extracted protocol walk features for val [3,047,007:4,062,676] in 30.87s
+  Extracted protocol walk features for test [4,062,676:5,078,345] in 41.29s
+
+=== B2: HistGradientBoostingClassifier (dim=44, seeds=[0, 1, 2]) ===
+  B2 seed=0 (best_iter=7): F1=0.1721, P=0.1816, R=0.1636, PR-AUC=0.0637, ROC-AUC=0.8819 (25.49s)
+  B2 seed=1 (best_iter=14): F1=0.1714, P=0.1681, R=0.1747, PR-AUC=0.0773, ROC-AUC=0.8900 (23.73s)
+  B2 seed=2 (best_iter=12): F1=0.1651, P=0.1841, R=0.1497, PR-AUC=0.0701, ROC-AUC=0.8858 (24.65s)
+  B2 mean+/-std: F1=0.1695+/-0.0038, P=0.1779+/-0.0086, R=0.1627+/-0.0125, PR-AUC=0.0704+/-0.0068, ROC-AUC=0.8859+/-0.0040
+
+=== B3: HistGradientBoostingClassifier (dim=47, seeds=[0, 1, 2]) ===
+  B3 seed=0 (best_iter=8): F1=0.1793, P=0.1563, R=0.2104, PR-AUC=0.0839, ROC-AUC=0.9088 (23.83s)
+  B3 seed=1 (best_iter=16): F1=0.1504, P=0.1768, R=0.1308, PR-AUC=0.0724, ROC-AUC=0.9091 (25.71s)
+  B3 seed=2 (best_iter=18): F1=0.1653, P=0.1872, R=0.1480, PR-AUC=0.0806, ROC-AUC=0.9193 (25.88s)
+  B3 mean+/-std: F1=0.1650+/-0.0145, P=0.1734+/-0.0157, R=0.1630+/-0.0419, PR-AUC=0.0789+/-0.0059, ROC-AUC=0.9124+/-0.0060
+
+=== B5: HistGradientBoostingClassifier (dim=53, seeds=[0, 1, 2]) ===
+  B5 seed=0 (best_iter=11): F1=0.1824, P=0.1914, R=0.1742, PR-AUC=0.0977, ROC-AUC=0.9159 (33.28s)
+  B5 seed=1 (best_iter=6): F1=0.1715, P=0.2167, R=0.1419, PR-AUC=0.0806, ROC-AUC=0.8883 (32.36s)
+  B5 seed=2 (best_iter=6): F1=0.2093, P=0.2036, R=0.2154, PR-AUC=0.0886, ROC-AUC=0.9002 (30.92s)
+  B5 mean+/-std: F1=0.1877+/-0.0195, P=0.2039+/-0.0126, R=0.1771+/-0.0368, PR-AUC=0.0890+/-0.0086, ROC-AUC=0.9014+/-0.0138
+
+=== B6: HistGradientBoostingClassifier (dim=53, seeds=[0, 1, 2]) ===
+  B6 seed=0 (best_iter=6): F1=0.1705, P=0.1324, R=0.2393, PR-AUC=0.0751, ROC-AUC=0.8664 (33.58s)
+  B6 seed=1 (best_iter=8): F1=0.1613, P=0.2050, R=0.1330, PR-AUC=0.0836, ROC-AUC=0.8895 (33.16s)
+  B6 seed=2 (best_iter=7): F1=0.1977, P=0.1774, R=0.2231, PR-AUC=0.0924, ROC-AUC=0.9207 (29.60s)
+  B6 mean+/-std: F1=0.1765+/-0.0189, P=0.1716+/-0.0366, R=0.1985+/-0.0573, PR-AUC=0.0837+/-0.0087, ROC-AUC=0.8922+/-0.0273
+
+=== Pattern recall comparison (test set mean +/- std across 3 seeds) ===
+  BIPARTITE        (n=  74): B2=0.1847+/-0.0609, B3=0.2027+/-0.0487, B5=0.1757+/-0.0468, B6=0.1712+/-0.0475
+  CYCLE            (n= 109): B2=0.1346+/-0.0295, B3=0.2202+/-0.0558, B5=0.2752+/-0.0784, B6=0.2538+/-0.0644
+  FAN-IN           (n= 137): B2=0.2482+/-0.0193, B3=0.2701+/-0.0386, B5=0.3260+/-0.0367, B6=0.3285+/-0.0456
+  FAN-OUT          (n= 140): B2=0.2357+/-0.0071, B3=0.2333+/-0.0431, B5=0.2810+/-0.0730, B6=0.2905+/-0.0852
+  GATHER-SCATTER   (n= 401): B2=0.2294+/-0.0066, B3=0.2211+/-0.0519, B5=0.2319+/-0.0433, B6=0.2959+/-0.0814
+  RANDOM           (n=  86): B2=0.2054+/-0.0537, B3=0.1822+/-0.0440, B5=0.2558+/-0.0993, B6=0.2326+/-0.1034
+  SCATTER-GATHER   (n= 252): B2=0.2090+/-0.0150, B3=0.1918+/-0.0683, B5=0.1825+/-0.0692, B6=0.2288+/-0.0992
+  STACK            (n= 140): B2=0.2190+/-0.0289, B3=0.1905+/-0.0664, B5=0.1857+/-0.0567, B6=0.2024+/-0.1107
+  NO_PATTERN       (n= 458): B2=0.0087+/-0.0022, B3=0.0109+/-0.0095, B5=0.0095+/-0.0033, B6=0.0131+/-0.0058
+
+=== Minority-class F1 (%) vs published Multi-GNN (HI-Small) ===
+  B2            : 16.95 +/- 0.38 %
+  B3            : 16.50 +/- 1.45 %
+  B5            : 18.77 +/- 1.95 %
+  B6            : 17.65 +/- 1.89 %
+  LightGBM+GFs  : 62.86 % (published)
+  XGBoost+GFs   : 63.23 % (published)
+  Multi-GIN+EU  : 64.79 % (published)
+  Multi-PNA+EU  : 68.16 % (published)
+
+Saved results_gbt.json in 441.85s.
+torch.cuda.max_memory_allocated() = 3559068160

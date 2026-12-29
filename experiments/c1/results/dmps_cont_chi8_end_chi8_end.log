@@ -1,0 +1,32 @@
+log results/dmps_cont_chi8_end_chi8_end.log argv ['train_mps.py', '--model', 'dmps', '--phase', 'val', '--chi', '8', '--ypos', 'end', '--epochs', '25', '--patience', '8', '--batch', '512', '--lr', '0.01', '--seed', '0', '--tag', 'dmps_cont_chi8_end']
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+=== dmps chi=8 ypos=end params=10650 seed=0
+epoch 001  train_loss=1533.3341  val_rmse=37.3797  best=inf@0
+epoch 002  train_loss=1293.3670  val_rmse=34.8904  best=37.3797@1
+epoch 003  train_loss=1099.7780  val_rmse=31.6694  best=34.8904@2
+epoch 004  train_loss=941.0059  val_rmse=29.1334  best=31.6694@3
+epoch 005  train_loss=811.4403  val_rmse=27.4095  best=29.1334@4
+epoch 006  train_loss=684.2784  val_rmse=24.6585  best=27.4095@5
+epoch 007  train_loss=572.0325  val_rmse=23.1978  best=24.6585@6
+epoch 008  train_loss=508.8326  val_rmse=23.6575  best=23.1978@7
+epoch 009  train_loss=460.0693  val_rmse=21.1627  best=23.1978@7
+epoch 010  train_loss=418.0958  val_rmse=20.6635  best=21.1627@9
+epoch 011  train_loss=392.4140  val_rmse=20.3962  best=20.6635@10
+epoch 012  train_loss=378.0854  val_rmse=20.6806  best=20.3962@11
+epoch 013  train_loss=360.6034  val_rmse=19.5694  best=20.3962@11
+epoch 014  train_loss=355.7383  val_rmse=20.0347  best=19.5694@13
+epoch 015  train_loss=345.5098  val_rmse=19.7160  best=19.5694@13
+epoch 016  train_loss=345.0719  val_rmse=19.6699  best=19.5694@13
+epoch 017  train_loss=340.7219  val_rmse=20.6901  best=19.5694@13
+epoch 018  train_loss=341.7735  val_rmse=19.7103  best=19.5694@13
+epoch 019  train_loss=325.3055  val_rmse=20.0816  best=19.5694@13
+epoch 020  train_loss=326.1391  val_rmse=19.1688  best=19.5694@13
+epoch 021  train_loss=331.1930  val_rmse=19.7695  best=19.1688@20
+epoch 022  train_loss=337.1991  val_rmse=19.6212  best=19.1688@20
+epoch 023  train_loss=324.5021  val_rmse=19.2109  best=19.1688@20
+epoch 024  train_loss=322.6416  val_rmse=19.4892  best=19.1688@20
+epoch 025  train_loss=313.0712  val_rmse=19.1911  best=19.1688@20
+config chi=8 ypos=end val_rmse=19.1688 epoch=20 params=10650
+torch.cuda.max_memory_allocated() = 22264320 (0.0207 GiB)
+host RSS = 1332047872 (1.2406 GiB)  peak working set = 1332051968 (1.2406 GiB)
+SELECTED {'chi': 8, 'ypos': 'end', 'y_site': 84, 'params': 10650, 'val_rmse': 19.168843777859013, 'val_rmse_median': None, 'val_nll': None, 'val_cover80': None, 'best_epoch': 20, 'train_seconds': 75.32278879999649, 'epochs_ran': 25, 'seed': 0}

@@ -1,0 +1,23 @@
+A seed 0 1000:0.7416 2000:0.7543 5000:0.7705 10000:0.7773 20000:0.7628 76000:0.6856
+A seed 1 1000:0.7623 2000:0.7740 5000:0.7894 10000:0.7947 20000:0.7451 76000:0.6774
+A seed 2 1000:0.7463 2000:0.7568 5000:0.7629 10000:0.7788 20000:0.7753 76000:0.6951
+A seed 3 1000:0.7634 2000:0.7735 5000:0.7884 10000:0.7988 20000:0.7719 76000:0.6711
+A seed 4 1000:0.7724 2000:0.7797 5000:0.8002 10000:0.7963 20000:0.7766 76000:0.6853
+B seed 0 1000:0.7420 2000:0.7451 5000:0.7684 10000:0.7664 20000:0.7499 76000:0.6889
+B seed 1 1000:0.7611 2000:0.7731 5000:0.7805 10000:0.7832 20000:0.7720 76000:0.7480
+B seed 2 1000:0.7455 2000:0.7508 5000:0.7618 10000:0.7665 20000:0.7888 76000:0.6966
+B seed 3 1000:0.7638 2000:0.7766 5000:0.7849 10000:0.7846 20000:0.7645 76000:0.6760
+B seed 4 1000:0.7715 2000:0.7761 5000:0.7870 10000:0.7941 20000:0.7684 76000:0.6775
+A: 5 runs, clause p = 6, B = 1,024, moving average 0.01; largest difference in Sat to long_time.py 5.0e-15
+  steps  1,000 to  5,000: E[Y] 1.43e-05, B s_eff 0.173 (seeds 0.120 to 0.252), push of the clause relative to an unbiased step 1.00 (seeds 0.99 to 1.02), r / E[Y] 1.16, median of the factor alone 0.99
+  steps  5,000 to 10,000: E[Y] 1.43e-05, B s_eff 0.121 (seeds 0.100 to 0.156), push of the clause relative to an unbiased step 0.98 (seeds 0.97 to 1.00), r / E[Y] 1.17, median of the factor alone 0.93
+  steps 10,000 to 20,000: E[Y] 8.83e-06, B s_eff 0.066 (seeds 0.039 to 0.079), push of the clause relative to an unbiased step 0.94 (seeds 0.90 to 0.96), r / E[Y] 1.16, median of the factor alone 0.96
+  steps 20,000 to 40,000: E[Y] 2.07e-06, B s_eff 0.022 (seeds 0.006 to 0.033), push of the clause relative to an unbiased step 0.80 (seeds 0.68 to 0.88), r / E[Y] 1.06, median of the factor alone 1.14
+  steps 40,000 to 76,000: E[Y] 1.76e-07, B s_eff 0.002 (seeds 0.000 to 0.006), push of the clause relative to an unbiased step 0.35 (seeds 0.17 to 0.67), r / E[Y] 2.06, median of the factor alone 13.23
+B: 5 runs with the exact mean in the factor, recomputed every 10 steps
+  step  1,000: Sat exact factor 0.7568, moving average 0.7572, difference -0.0004 [-0.0014, +0.0005]   clause, positive, negative labels: 0.865 / 0.869 0.595 / 0.588 0.810 / 0.815
+  step  2,000: Sat exact factor 0.7643, moving average 0.7676, difference -0.0033 [-0.0091, +0.0025]   clause, positive, negative labels: 0.864 / 0.848 0.614 / 0.653 0.815 / 0.802
+  step  5,000: Sat exact factor 0.7765, moving average 0.7823, difference -0.0058 [-0.0121, +0.0006]   clause, positive, negative labels: 0.844 / 0.837 0.669 / 0.700 0.817 / 0.810
+  step 10,000: Sat exact factor 0.7790, moving average 0.7892, difference -0.0102 [-0.0160, -0.0045]   clause, positive, negative labels: 0.869 / 0.853 0.615 / 0.676 0.852 / 0.839
+  step 20,000: Sat exact factor 0.7687, moving average 0.7663, difference +0.0024 [-0.0188, +0.0235]   clause, positive, negative labels: 0.878 / 0.871 0.557 / 0.560 0.871 / 0.868
+  step 76,000: Sat exact factor 0.6974, moving average 0.6829, difference +0.0145 [-0.0249, +0.0539]   clause, positive, negative labels: 0.953 / 0.940 0.169 / 0.131 0.970 / 0.978

@@ -1,0 +1,17 @@
+reading:
+  .\results_g6_exact_seed0.json
+  .\results_g6_exact_seed1.json
+  .\results_g6_exact_seed2.json
+  .\results_g6_exact_seed3.json
+  .\results_g6_exact_seed4.json
+  .\results_g6_norule_seed0.json
+  .\results_g6_norule_seed1.json
+  .\results_g6_norule_seed2.json
+  .\results_g6_norule_seed3.json
+  .\results_g6_norule_seed4.json
+  .\results_g6_sampled_S8_seed0.json
+  .\results_g6_sampled_S8_seed1.json
+  .\results_g6_sampled_S8_seed2.json
+  .\results_g6_sampled_S8_seed3.json
+  .\results_g6_sampled_S8_seed4.json
+wrote summary_g6.json, summary_g6.md, curves_g6.csv

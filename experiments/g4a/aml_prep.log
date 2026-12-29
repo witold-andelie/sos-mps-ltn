@@ -1,0 +1,49 @@
+Stage 1: Parsing data/HI-Small_Patterns.txt ...
+  Pattern blocks: 370, pattern lines: 3209, unique pattern lines: 3209, duplicate lines in patterns file: 0
+  Pattern types (8): ['BIPARTITE', 'CYCLE', 'FAN-IN', 'FAN-OUT', 'GATHER-SCATTER', 'RANDOM', 'SCATTER-GATHER', 'STACK']
+Stage 2: Reading data/HI-Small_Trans.csv in chunks of 500,000 rows ...
+  Read 500,000 rows ...
+  Read 1,000,000 rows ...
+  Read 1,500,000 rows ...
+  Read 2,000,000 rows ...
+  Read 2,500,000 rows ...
+  Read 3,000,000 rows ...
+  Read 3,500,000 rows ...
+  Read 4,000,000 rows ...
+  Read 4,500,000 rows ...
+  Read 5,000,000 rows ...
+  Finished reading 5,078,345 rows in 12.85s.
+Stage 3: Concatenating, canonicalizing code tables, and sorting ...
+Stage 4: Saving prep/aml.npz ...
+Stage 5: Summary statistics
+  E = 5078345
+  num_accounts = 515088
+  num_positives = 5177 (0.101943%)
+  time_range = [2022/09/01 00:00, 2022/09/18 16:18] (t in [0, 25458] minutes = 17.679 days)
+  self_transfers (src == dst) = 591212 (positives: 11)
+  unique pattern lines matched in CSV = 3209
+  ambiguous pattern texts (>1 match in CSV) = 0, ambiguous CSV rows = 0
+  rows with pat_type >= 0 = 3209
+  every row with pat_type >= 0 has label 1: True (pat_type>=0 & label==0: 0, pat_type==-1 & label==1: 1968)
+  Positives per payment format:
+    ACH             : total=   600797, pos=  4483, rate=0.746175%
+    Bitcoin         : total=   146091, pos=    56, rate=0.038332%
+    Cash            : total=   490891, pos=   108, rate=0.022001%
+    Cheque          : total=  1864331, pos=   324, rate=0.017379%
+    Credit Card     : total=  1323324, pos=   206, rate=0.015567%
+    Reinvestment    : total=   481056, pos=     0, rate=0.000000%
+    Wire            : total=   171855, pos=     0, rate=0.000000%
+  Rows per pattern type:
+    BIPARTITE         :    263
+    CYCLE             :    287
+    FAN-IN            :    318
+    FAN-OUT           :    342
+    GATHER-SCATTER    :    716
+    RANDOM            :    191
+    SCATTER-GATHER    :    626
+    STACK             :    466
+  Positives per split (60/20/20 by sorted position):
+    train [0:3047007]: n=  3047007, pos=  2298, frac=0.075418%
+    val   [3047007:4062676]: n=  1015669, pos=  1082, frac=0.106531%
+    test  [4062676:5078345]: n=  1015669, pos=  1797, frac=0.176928%
+Done in 13.69s.

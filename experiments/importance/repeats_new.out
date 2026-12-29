@@ -1,0 +1,22 @@
+{'clause': {0: 3, 1: 3, 2: 3, 3: 2, 4: 2}, 'clause4': {0: 2, 1: 2, 2: 2, 3: 2, 4: 2}}
+importance, four premises: violation, %                        choices  32  first [  -7.370:  -28.852,  +14.113]  mean   -8.375 to   -6.902  excludes zero in 0
+importance, four premises: A_rule                              choices  32  first [  -0.007:   -0.056,   +0.041]  mean   -0.009 to   -0.006  excludes zero in 0
+importance, four premises: A_pos                               choices  32  first [  +0.006:   -0.059,   +0.072]  mean   +0.005 to   +0.013  excludes zero in 0
+importance, four premises: A_neg                               choices  32  first [  +0.031:   +0.013,   +0.048]  mean   +0.026 to   +0.031  excludes zero in 32
+importance, two premises: violation, %                         choices 108  first [ +15.671:   +6.867,  +24.474]  mean  +14.091 to  +19.020  excludes zero in 108
+importance, two premises: A_rule                               choices 108  first [  +0.033:   +0.012,   +0.053]  mean   +0.031 to   +0.040  excludes zero in 108
+importance, two premises: A_pos                                choices 108  first [  -0.151:   -0.206,   -0.097]  mean   -0.172 to   -0.149  excludes zero in 108
+importance, two premises: A_neg                                choices 108  first [  +0.041:   +0.031,   +0.050]  mean   +0.038 to   +0.046  excludes zero in 108
+one batch, equal cost, new runs: violation, %                  choices  32  first [ +14.657:   +3.092,  +26.223]  mean  +13.515 to  +15.268  excludes zero in 32
+one batch, equal cost, new runs: A_rule                        choices  32  first [  -0.029:   -0.050,   -0.009]  mean   -0.031 to   -0.028  excludes zero in 32
+one batch, equal cost, new runs: A_pos                         choices  32  first [  -0.003:   -0.049,   +0.044]  mean   -0.004 to   +0.004  excludes zero in 0
+one batch, equal cost, new runs: A_neg                         choices  32  first [  -0.019:   -0.029,   -0.009]  mean   -0.024 to   -0.019  excludes zero in 32
+moving average, equal cost, new runs: violation, %             choices  32  first [ +16.635:   -2.453,  +35.723]  mean  +15.396 to  +17.226  excludes zero in 2
+moving average, equal cost, new runs: A_rule                   choices  32  first [  -0.022:   -0.043,   -0.000]  mean   -0.023 to   -0.021  excludes zero in 32
+moving average, equal cost, new runs: A_pos                    choices  32  first [  -0.016:   -0.082,   +0.050]  mean   -0.017 to   -0.009  excludes zero in 0
+moving average, equal cost, new runs: A_neg                    choices  32  first [  -0.020:   -0.039,   -0.001]  mean   -0.024 to   -0.020  excludes zero in 32
+importance at a tenth of the time, four premises: violation, % choices  32  first [  +0.718:  -13.021,  +14.456]  mean   -0.318 to   +1.228  excludes zero in 0
+importance at a tenth of the time, four premises: A_rule       choices  32  first [  -0.003:   -0.018,   +0.012]  mean   -0.005 to   -0.002  excludes zero in 0
+importance at a tenth of the time, four premises: A_pos        choices  32  first [  -0.002:   -0.058,   +0.053]  mean   -0.003 to   +0.005  excludes zero in 0
+importance at a tenth of the time, four premises: A_neg        choices  32  first [  +0.003:   -0.013,   +0.020]  mean   -0.001 to   +0.004  excludes zero in 0
+exact, falling against constant: violation, %                  choices  32  first [  -2.171:   -7.287,   +2.945]  mean   -3.081 to   -1.623  excludes zero in 0

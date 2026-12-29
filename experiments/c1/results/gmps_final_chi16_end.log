@@ -1,0 +1,65 @@
+log results/gmps_final_chi16_end.log argv ['train_mps.py', '--model', 'gmps', '--phase', 'final', '--chi', '16', '--ypos', 'end', '--epochs', '18', '--batch', '512', '--lr', '0.001', '--seeds', '0,1,2', '--tag', 'gmps_final']
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+=== FINAL gmps chi=16 ypos=end epochs=18 seed=0 params=213042
+epoch 001  train_loss=197.9662
+epoch 002  train_loss=142.2959
+epoch 003  train_loss=134.8751
+epoch 004  train_loss=131.2862
+epoch 005  train_loss=129.0989
+epoch 006  train_loss=127.5162
+epoch 007  train_loss=126.5795
+epoch 008  train_loss=125.8834
+epoch 009  train_loss=125.0524
+epoch 010  train_loss=124.2731
+epoch 011  train_loss=123.6328
+epoch 012  train_loss=122.9890
+epoch 013  train_loss=122.3030
+epoch 014  train_loss=121.7259
+epoch 015  train_loss=121.2443
+epoch 016  train_loss=120.6586
+epoch 017  train_loss=120.1796
+epoch 018  train_loss=119.8199
+seed 0  test_rmse_capped=18.9997  uncapped=20.3265  phm=743.00  nll=2.56925048828125  cover80=0.9
+=== FINAL gmps chi=16 ypos=end epochs=18 seed=1 params=213042
+epoch 001  train_loss=200.4434
+epoch 002  train_loss=141.6656
+epoch 003  train_loss=134.5114
+epoch 004  train_loss=131.3610
+epoch 005  train_loss=129.1807
+epoch 006  train_loss=127.8571
+epoch 007  train_loss=126.8797
+epoch 008  train_loss=125.8046
+epoch 009  train_loss=125.1251
+epoch 010  train_loss=124.4873
+epoch 011  train_loss=123.9074
+epoch 012  train_loss=123.2247
+epoch 013  train_loss=122.5863
+epoch 014  train_loss=122.2646
+epoch 015  train_loss=121.6444
+epoch 016  train_loss=121.1103
+epoch 017  train_loss=120.6539
+epoch 018  train_loss=120.3461
+seed 1  test_rmse_capped=19.6673  uncapped=20.9448  phm=926.99  nll=2.6365780639648437  cover80=0.88
+=== FINAL gmps chi=16 ypos=end epochs=18 seed=2 params=213042
+epoch 001  train_loss=193.5439
+epoch 002  train_loss=139.7598
+epoch 003  train_loss=133.2375
+epoch 004  train_loss=130.2003
+epoch 005  train_loss=128.1861
+epoch 006  train_loss=126.9811
+epoch 007  train_loss=125.9873
+epoch 008  train_loss=125.0785
+epoch 009  train_loss=124.3610
+epoch 010  train_loss=123.6243
+epoch 011  train_loss=122.9922
+epoch 012  train_loss=122.4789
+epoch 013  train_loss=122.0030
+epoch 014  train_loss=121.4449
+epoch 015  train_loss=121.0486
+epoch 016  train_loss=120.7469
+epoch 017  train_loss=120.5109
+epoch 018  train_loss=120.2473
+seed 2  test_rmse_capped=19.2983  uncapped=20.6187  phm=823.52  nll=2.5961944580078127  cover80=0.89
+torch.cuda.max_memory_allocated() = 71689216 (0.0668 GiB)
+host RSS = 1437622272 (1.3389 GiB)  peak working set = 1501409280 (1.3983 GiB)
+FINAL SUMMARY {'phase': 'final', 'model': 'gmps', 'chi': 16, 'ypos': 'end', 'epochs': 18, 'params': 213042, 'seeds': [0, 1, 2], 'test_rmse_capped_mean': 19.321741739908855, 'test_rmse_capped_std': 0.3343915990414355, 'test_rmse_uncapped_mean': 20.630013783772785, 'test_rmse_uncapped_std': 0.30931439636007907, 'test_phm_capped_mean': 831.1683959960938, 'test_phm_capped_std': 92.23480008078808, 'test_nll_mean': 2.600674336751302, 'test_nll_std': 0.03388661383237915, 'test_cover80_mean': 0.89, 'test_cover80_std': 0.010000000000000009}

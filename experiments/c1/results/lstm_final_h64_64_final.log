@@ -1,0 +1,101 @@
+log results/lstm_final_h64_64_final.log
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+=== FINAL LSTM h=64/64 epochs=30 seed=0 params=55873
+epoch 001  train_rmse=86.6015
+epoch 002  train_rmse=71.6350
+epoch 003  train_rmse=53.1190
+epoch 004  train_rmse=43.4629
+epoch 005  train_rmse=43.0790
+epoch 006  train_rmse=43.1580
+epoch 007  train_rmse=43.2062
+epoch 008  train_rmse=43.2107
+epoch 009  train_rmse=40.6947
+epoch 010  train_rmse=30.1667
+epoch 011  train_rmse=25.8019
+epoch 012  train_rmse=23.1316
+epoch 013  train_rmse=21.6594
+epoch 014  train_rmse=20.6999
+epoch 015  train_rmse=20.3290
+epoch 016  train_rmse=20.9209
+epoch 017  train_rmse=19.7359
+epoch 018  train_rmse=19.4047
+epoch 019  train_rmse=19.5950
+epoch 020  train_rmse=18.9511
+epoch 021  train_rmse=19.1497
+epoch 022  train_rmse=18.7642
+epoch 023  train_rmse=19.1842
+epoch 024  train_rmse=18.7517
+epoch 025  train_rmse=18.2380
+epoch 026  train_rmse=18.3752
+epoch 027  train_rmse=18.1689
+epoch 028  train_rmse=18.2913
+epoch 029  train_rmse=18.2613
+epoch 030  train_rmse=17.8947
+seed 0  test_rmse_capped=15.4501  uncapped=16.4058  phm_capped=562.58
+=== FINAL LSTM h=64/64 epochs=30 seed=1 params=55873
+epoch 001  train_rmse=85.6709
+epoch 002  train_rmse=69.0607
+epoch 003  train_rmse=50.7597
+epoch 004  train_rmse=43.3888
+epoch 005  train_rmse=43.0996
+epoch 006  train_rmse=43.0578
+epoch 007  train_rmse=42.9755
+epoch 008  train_rmse=37.5259
+epoch 009  train_rmse=28.8710
+epoch 010  train_rmse=25.1027
+epoch 011  train_rmse=23.5896
+epoch 012  train_rmse=23.0043
+epoch 013  train_rmse=21.7088
+epoch 014  train_rmse=21.4182
+epoch 015  train_rmse=20.6150
+epoch 016  train_rmse=20.4781
+epoch 017  train_rmse=19.8381
+epoch 018  train_rmse=19.8891
+epoch 019  train_rmse=20.4102
+epoch 020  train_rmse=19.2811
+epoch 021  train_rmse=19.4280
+epoch 022  train_rmse=18.6604
+epoch 023  train_rmse=18.5307
+epoch 024  train_rmse=18.3808
+epoch 025  train_rmse=18.4150
+epoch 026  train_rmse=19.1811
+epoch 027  train_rmse=18.4471
+epoch 028  train_rmse=18.6645
+epoch 029  train_rmse=18.1948
+epoch 030  train_rmse=18.1596
+seed 1  test_rmse_capped=15.3277  uncapped=16.8930  phm_capped=340.44
+=== FINAL LSTM h=64/64 epochs=30 seed=2 params=55873
+epoch 001  train_rmse=88.3812
+epoch 002  train_rmse=77.0682
+epoch 003  train_rmse=61.0215
+epoch 004  train_rmse=46.3125
+epoch 005  train_rmse=43.6548
+epoch 006  train_rmse=43.5805
+epoch 007  train_rmse=42.4373
+epoch 008  train_rmse=34.1739
+epoch 009  train_rmse=27.4481
+epoch 010  train_rmse=24.8446
+epoch 011  train_rmse=23.5588
+epoch 012  train_rmse=22.3762
+epoch 013  train_rmse=21.5076
+epoch 014  train_rmse=20.6982
+epoch 015  train_rmse=21.1270
+epoch 016  train_rmse=20.6933
+epoch 017  train_rmse=20.2068
+epoch 018  train_rmse=20.5958
+epoch 019  train_rmse=20.2613
+epoch 020  train_rmse=20.1076
+epoch 021  train_rmse=19.7496
+epoch 022  train_rmse=19.8375
+epoch 023  train_rmse=20.0211
+epoch 024  train_rmse=19.6048
+epoch 025  train_rmse=19.5891
+epoch 026  train_rmse=19.1779
+epoch 027  train_rmse=19.4746
+epoch 028  train_rmse=19.6153
+epoch 029  train_rmse=19.6583
+epoch 030  train_rmse=19.1431
+seed 2  test_rmse_capped=14.2670  uncapped=15.4813  phm_capped=387.39
+torch.cuda.max_memory_allocated() = 103714816 (0.0966 GiB)
+host RSS = 1199206400 (1.1168 GiB)  peak working set = 1199243264 (1.1169 GiB)
+FINAL SUMMARY {'phase': 'final', 'hidden1': 64, 'hidden2': 64, 'dropout': 0.2, 'epochs': 30, 'params': 55873, 'seeds': [0, 1, 2], 'test_rmse_capped_mean': 15.014923413594564, 'test_rmse_capped_std': 0.6505862496173318, 'test_rmse_uncapped_mean': 16.2600253423055, 'test_rmse_uncapped_std': 0.7170123627060184, 'test_phm_capped_mean': 430.1368916829427, 'test_phm_capped_std': 117.07579398043049}

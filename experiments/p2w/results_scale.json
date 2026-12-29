@@ -1,0 +1,298 @@
+{
+  "quick": false,
+  "E_target": 5078345,
+  "D": 1440.0,
+  "K": 3,
+  "d": 8,
+  "q": 2,
+  "m": 2,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_limit_bytes": 7000000000,
+  "max_cuda_memory_allocated_bytes": 5732089344,
+  "results": [
+    {
+      "status": "OK",
+      "chunk_size": 250000,
+      "wall_time_sec": 19.971677799999725,
+      "forward_p2_only_time_sec": 12.746157699999912,
+      "peak_gpu_memory_bytes": 1473855488,
+      "N_w": 48137379,
+      "Z": 1512935.0,
+      "Z2": 95847.2578125,
+      "forall1": 0.03142952589919779,
+      "forall2": 0.030911743640899658,
+      "p1_wall_time_sec": 7.2448763000002145,
+      "p1_peak_gpu_memory_bytes": 1313936896,
+      "ratio_to_p1": 2.75666236012879,
+      "ratio_forward_p2_only_to_p1": 1.759334068961196,
+      "E": 5078345,
+      "chi": 2,
+      "with_grad": false,
+      "chunk_attempts": [
+        {
+          "chunk_size": 250000,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "status": "OK",
+      "chunk_size": 250000,
+      "wall_time_sec": 43.16550069999994,
+      "forward_p2_only_time_sec": null,
+      "peak_gpu_memory_bytes": 2521084416,
+      "N_w": 48137379,
+      "Z": 1512935.0,
+      "Z2": 95847.2578125,
+      "forall1": 0.03142952589919779,
+      "forall2": 0.030911743640899658,
+      "grad_U_norm": 0.0015801083063706756,
+      "grad_Theta_norms": [
+        0.0005665014614351094,
+        0.0004745684564113617,
+        0.0003080260648857802
+      ],
+      "p1_wall_time_sec": 12.993769200000315,
+      "p1_peak_gpu_memory_bytes": 1689170432,
+      "ratio_to_p1": 3.3220153471710803,
+      "ratio_forward_p2_only_to_p1": null,
+      "E": 5078345,
+      "chi": 2,
+      "with_grad": true,
+      "chunk_attempts": [
+        {
+          "chunk_size": 250000,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "status": "OOM",
+      "E": 5078345,
+      "chi": 4,
+      "with_grad": false,
+      "p1_wall_time_sec": 26.127097799999774,
+      "p1_peak_gpu_memory_bytes": 2538806784,
+      "N_w": 48137379,
+      "Z": 1506025.0,
+      "forall1": 0.03128597840775668,
+      "chunk_attempts": [
+        {
+          "chunk_size": 250000,
+          "status": "OOM",
+          "peak_gpu_memory_bytes_before_oom": 5905029632
+        },
+        {
+          "chunk_size": 100000,
+          "status": "OOM",
+          "peak_gpu_memory_bytes_before_oom": 5736664576
+        },
+        {
+          "chunk_size": 50000,
+          "status": "OOM",
+          "peak_gpu_memory_bytes_before_oom": 5680252416
+        }
+      ],
+      "fallback_subsets": [
+        {
+          "status": "OK",
+          "chunk_size": 250000,
+          "wall_time_sec": 10.353404500000124,
+          "forward_p2_only_time_sec": 9.115984600000047,
+          "peak_gpu_memory_bytes": 2137824768,
+          "N_w": 105963,
+          "Z": 3317.67041015625,
+          "Z2": 144.53245544433594,
+          "forall1": 0.03130970631405538,
+          "forall2": 0.03111165761947632,
+          "p1_wall_time_sec": 1.236934999999903,
+          "p1_peak_gpu_memory_bytes": 386275840,
+          "ratio_to_p1": 8.370209024727197,
+          "ratio_forward_p2_only_to_p1": 7.369817007361552,
+          "E": 500000,
+          "chi": 4,
+          "with_grad": false,
+          "chunk_attempts": [
+            {
+              "chunk_size": 250000,
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "status": "OK",
+          "chunk_size": 250000,
+          "wall_time_sec": 20.686639399999876,
+          "forward_p2_only_time_sec": 18.214740499999607,
+          "peak_gpu_memory_bytes": 3201046016,
+          "N_w": 1264581,
+          "Z": 39610.1015625,
+          "Z2": 1728.0118408203125,
+          "forall1": 0.03132270812427199,
+          "forall2": 0.031123816967010498,
+          "p1_wall_time_sec": 2.470740299999761,
+          "p1_peak_gpu_memory_bytes": 765105152,
+          "ratio_to_p1": 8.37264823016886,
+          "ratio_forward_p2_only_to_p1": 7.372179301888332,
+          "E": 1000000,
+          "chi": 4,
+          "with_grad": false,
+          "chunk_attempts": [
+            {
+              "chunk_size": 250000,
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "status": "OK",
+          "chunk_size": 250000,
+          "wall_time_sec": 89.66966550000006,
+          "forward_p2_only_time_sec": 79.38060439999981,
+          "peak_gpu_memory_bytes": 5336556032,
+          "N_w": 22745546,
+          "Z": 712927.375,
+          "Z2": 31128.17578125,
+          "forall1": 0.031343603490547114,
+          "forall2": 0.031144320964813232,
+          "p1_wall_time_sec": 10.540058500000214,
+          "p1_peak_gpu_memory_bytes": 1014720512,
+          "ratio_to_p1": 8.507511177475745,
+          "ratio_forward_p2_only_to_p1": 7.531324840369548,
+          "E": 2000000,
+          "chi": 4,
+          "with_grad": false,
+          "chunk_attempts": [
+            {
+              "chunk_size": 250000,
+              "status": "OK"
+            }
+          ]
+        }
+      ],
+      "max_subset_reached": 2000000
+    },
+    {
+      "status": "OOM",
+      "E": 5078345,
+      "chi": 4,
+      "with_grad": true,
+      "p1_wall_time_sec": 41.72218159999966,
+      "p1_peak_gpu_memory_bytes": 3635329536,
+      "N_w": 48137379,
+      "Z": 1506025.0,
+      "forall1": 0.031285978853702545,
+      "chunk_attempts": [
+        {
+          "chunk_size": 250000,
+          "status": "OOM",
+          "peak_gpu_memory_bytes_before_oom": 6717120000
+        },
+        {
+          "chunk_size": 100000,
+          "status": "OOM",
+          "peak_gpu_memory_bytes_before_oom": 6817426944
+        },
+        {
+          "chunk_size": 50000,
+          "status": "OOM",
+          "peak_gpu_memory_bytes_before_oom": 6697920000
+        }
+      ],
+      "fallback_subsets": [
+        {
+          "status": "OK",
+          "chunk_size": 250000,
+          "wall_time_sec": 20.79350549999981,
+          "forward_p2_only_time_sec": null,
+          "peak_gpu_memory_bytes": 4058609664,
+          "N_w": 105963,
+          "Z": 3317.67041015625,
+          "Z2": 144.53245544433594,
+          "forall1": 0.03130970631405538,
+          "forall2": 0.03111165761947632,
+          "grad_U_norm": 0.0026210055220872164,
+          "grad_Theta_norms": [
+            0.001046310062520206,
+            0.0010767813073471189,
+            0.0010271199280396104
+          ],
+          "p1_wall_time_sec": 2.054873200000202,
+          "p1_peak_gpu_memory_bytes": 495129088,
+          "ratio_to_p1": 10.119118542203854,
+          "ratio_forward_p2_only_to_p1": null,
+          "E": 500000,
+          "chi": 4,
+          "with_grad": true,
+          "chunk_attempts": [
+            {
+              "chunk_size": 250000,
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "status": "OK",
+          "chunk_size": 250000,
+          "wall_time_sec": 41.72086999999965,
+          "forward_p2_only_time_sec": null,
+          "peak_gpu_memory_bytes": 5732089344,
+          "N_w": 1264581,
+          "Z": 39610.1015625,
+          "Z2": 1728.0118408203125,
+          "forall1": 0.03132270812427199,
+          "forall2": 0.031123816967010498,
+          "grad_U_norm": 0.002118715550750494,
+          "grad_Theta_norms": [
+            0.0008780014468356967,
+            0.0006174532463774085,
+            0.000349873851519078
+          ],
+          "p1_wall_time_sec": 4.117526700000326,
+          "p1_peak_gpu_memory_bytes": 984141824,
+          "ratio_to_p1": 10.132507458906423,
+          "ratio_forward_p2_only_to_p1": null,
+          "E": 1000000,
+          "chi": 4,
+          "with_grad": true,
+          "chunk_attempts": [
+            {
+              "chunk_size": 250000,
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "status": "OOM",
+          "E": 2000000,
+          "chi": 4,
+          "with_grad": true,
+          "p1_wall_time_sec": 16.395706900000278,
+          "p1_peak_gpu_memory_bytes": 1447733760,
+          "N_w": 22745546,
+          "Z": 712927.375,
+          "forall1": 0.031343601644039154,
+          "chunk_attempts": [
+            {
+              "chunk_size": 250000,
+              "status": "OOM",
+              "peak_gpu_memory_bytes_before_oom": 5937572352
+            },
+            {
+              "chunk_size": 100000,
+              "status": "OOM",
+              "peak_gpu_memory_bytes_before_oom": 5459014144
+            },
+            {
+              "chunk_size": 50000,
+              "status": "OOM",
+              "peak_gpu_memory_bytes_before_oom": 5298344960
+            }
+          ]
+        }
+      ],
+      "max_subset_reached": 1000000
+    }
+  ]
+}

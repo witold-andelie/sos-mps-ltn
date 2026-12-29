@@ -1,0 +1,7 @@
+M1: 30/30 cases differ from the reference by more than 1e-6 (median 6.95e-02)
+M2: 30/30 cases differ from the reference by more than 1e-6 (median 5.47e-01)
+M3: 30/30 cases differ from the reference by more than 1e-6 (median 2.88e-02)
+M4: 26/26 cases differ from the reference by more than 1e-6 (median 3.48e-02)
+M5: 30/30 cases differ from the reference by more than 1e-6 (median 5.75e-01)
+M6: 29/30 cases differ from the reference by more than 1e-6 (median 1.33e-02)
+M6 not detected: 18 walks, largest truth value of a grounding 2.5e-03, so p = 2 and p = 3 give 0.0005055 and 0.0005053

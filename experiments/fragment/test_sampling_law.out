@@ -1,0 +1,11 @@
+600 random cases, all |I|^B batches enumerated (|I| 2 to 7, B 1 to 5, p in 1, 1.3, 2, 3, 6)
+L1 variance law: largest error 2.7e-15
+L2 lower bound: largest violation 5.6e-17, smallest slack factor 1.000000
+L3 support bound: largest violation 1.1e-16, smallest slack factor 1.000000
+L4 carrier bound: largest violation 1.1e-16
+L5low masked lower bound: largest violation 1.1e-16, smallest slack factor 1.000000
+L5up masked upper bound: largest violation 3.3e-16, smallest slack factor 1.000000
+L6 two-valued case: ratio of the two bounds divided by 2^(1 - 1/p), maximum 1.000000 (must be <= 1)
+L7 gradient of E[m_B] against the mean gradient: largest difference 9.7e-11 (finite differences)
+negative controls: wrong exponent violated in 281 (L2) and 110 (L3) of 600 cases
+ALL PASSED

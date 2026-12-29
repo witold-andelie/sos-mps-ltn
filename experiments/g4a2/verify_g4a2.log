@@ -1,0 +1,11 @@
+G_train: 3047007 edges, 2298 positives
+1. k=1: edges with walks 584142 (0.192); c quantiles 50/90/99/99.9 % = [8, 39, 131, 11911], max 59864; share with c <= 8: 0.532; share of all walks on edges with c <= 8: 0.0461
+   positives: with walks 0.184, median c among them 8
+1. k=2: edges with walks 761052 (0.250); c quantiles 50/90/99/99.9 % = [8, 39, 776, 2850], max 17626; share with c <= 8: 0.525; share of all walks on edges with c <= 8: 0.0615
+   positives: with walks 0.232, median c among them 8
+1. k=3: edges with walks 1117933 (0.367); c quantiles 50/90/99/99.9 % = [6, 25, 543, 1357], max 3149; share with c <= 8: 0.595; share of all walks on edges with c <= 8: 0.0949
+   positives: with walks 0.335, median c among them 6
+2. k=1: walks valid True; rel. error of S=8 estimate: median 0.0877, 90 % 0.2718, max 1.0320; corr(est, exact) 0.980832; G across walks: mean 0.0313
+2. k=2: walks valid True; rel. error of S=8 estimate: median 0.0810, 90 % 0.2518, max 1.0529; corr(est, exact) 0.984023; G across walks: mean 0.0312
+2. k=3: walks valid True; rel. error of S=8 estimate: median 0.0742, 90 % 0.2431, max 1.2179; corr(est, exact) 0.986140; G across walks: mean 0.0314
+peak GPU 2.40 GB

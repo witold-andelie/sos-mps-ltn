@@ -1,0 +1,8 @@
+PASS Check1_FormS_Operator: min_eig=-1.708027727623e-16 max_eig=9.708791290612e-01 max_abs_diff_lit=4.440892098501e-16 max_abs_diff_fast=6.661338147751e-16 max_abs_diff_idx=5.551115123126e-16 sym_err=2.775557561563e-17
+PASS Check2_FormP_Range: min=2.596333668684e-16 max=3.309676916535e-01
+PASS Check2_FormS_Range: min=3.525086822834e-03 max=5.604069366541e-01
+PASS Check2_FormN_Range: min=4.925670064770e-01 max=5.189771961413e-01
+PASS Check3_FormP_Bound(d=4,K=2): bound=1.454263175663e-01 max_rand_mean=1.121373381958e-01 prod_state_mean=1.454263175663e-01 max_abs_diff_a=2.775557561563e-17 prod_vs_bound_diff=1.110223024625e-16
+PASS Check3_FormP_Bound(d=4,K=3): bound=5.318450289496e-02 max_rand_mean=2.475647269406e-02 prod_state_mean=5.318450289496e-02 max_abs_diff_a=1.040834085586e-17 prod_vs_bound_diff=6.938893903907e-18
+PASS Check3_FormP_Bound(d=8,K=2): bound=5.665550090739e-02 max_rand_mean=2.003049071777e-02 prod_state_mean=5.665550090739e-02 max_abs_diff_a=1.040834085586e-17 prod_vs_bound_diff=6.938893903907e-18
+PASS Check3_FormP_Bound(d=8,K=3): bound=1.762519820730e-02 max_rand_mean=3.328870825673e-03 prod_state_mean=1.762519820730e-02 max_abs_diff_a=3.469446951954e-18 prod_vs_bound_diff=3.469446951954e-18

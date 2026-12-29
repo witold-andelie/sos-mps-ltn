@@ -1,0 +1,6 @@
+200 random predicates per class, K = 1..4, d = 2..5, chi = 1..4, 50 random unit inputs each
+FormN as Form S (q = chi_(k-1) d, chi_K = 2, m = 1): largest difference of truth values 6.7e-16
+Form P as Form S (q = chi_K = m = 1): largest difference of truth values 1.2e-15
+the same with a constant Z = c ||psi||^2, 1 < c < 4: 8.9e-16; (u1^T u2)^2 has values in [0, 1], and the only candidate operator gives 0.50 instead of 1
+largest deviation of the site maps from orthonormal columns (FormN) or rows (Form P): 1.2e-15
+ALL PASSED: True

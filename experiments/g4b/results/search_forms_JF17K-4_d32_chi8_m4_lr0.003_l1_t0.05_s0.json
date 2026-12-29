@@ -1,0 +1,39 @@
+{
+  "dataset": "JF17K-4",
+  "model": "forms",
+  "n_params": 226160,
+  "train_seconds": 475.2600315000018,
+  "stopped": "time_limit",
+  "best_valid": {
+    "mrr": -1.0
+  },
+  "hparams": {
+    "d": 32,
+    "dr": 16,
+    "chi": 8,
+    "q": 2,
+    "m": 4,
+    "hidden": 64,
+    "lr": 0.003,
+    "loss": "l1",
+    "tau": 0.05,
+    "ls": 0.1,
+    "seed": 0,
+    "split_cut": 0,
+    "epochs": 12,
+    "batch": 128
+  },
+  "ckpt": "ckpt\\search_forms_JF17K-4_d32_chi8_m4_lr0.003_l1_t0.05_s0.pt",
+  "hist": [
+    {
+      "epoch": 1,
+      "loss": 0.0037710103982438645,
+      "seconds": 4.6573803999999654
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0030345765524543824,
+      "seconds": 475.25993670000025
+    }
+  ]
+}

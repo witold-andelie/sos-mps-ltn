@@ -1,0 +1,7 @@
+# Versions used for the local experiments (RTX 4060 Laptop GPU, CUDA 12.6 build of PyTorch).
+# The AXW runs on Google Colab used Python 3.13.16 and torch 2.14.1+cu130 (see experiments/axw/runs/*/result.json).
+numpy==2.1.3
+scipy==1.14.1
+torch==2.12.0
+scikit-learn==1.8.0
+mpmath==1.3.0          # only for two checks in experiments/symmetric

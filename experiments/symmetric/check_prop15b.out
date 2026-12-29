@@ -1,0 +1,19 @@
+chi 2 q 2 d 8 p 1: first site with orthonormal rows: rank 4, bound of the proposition 4, without the entry for the constant 3
+chi 2 q 2 d 8 p 2: first site with orthonormal rows: rank 10, bound of the proposition 10, without the entry for the constant 6
+chi 3 q 2 d 10 p 1: first site with orthonormal rows: rank 7, bound of the proposition 7, without the entry for the constant 6
+chi 3 q 2 d 10 p 2: first site with orthonormal rows: rank 28, bound of the proposition 28, without the entry for the constant 21
+chi 4 q 2 d 16 p 1: first site with orthonormal rows: rank 11, bound of the proposition 11, without the entry for the constant 10
+chi 4 q 2 d 16 p 2: first site with orthonormal rows: rank 66, bound of the proposition 66, without the entry for the constant 55
+chi 2 q 3 d 5 p 1: first site with orthonormal columns: rank 3, bound of the proposition 4, without the entry for the constant 3
+chi 2 q 3 d 5 p 2: first site with orthonormal columns: rank 6, bound of the proposition 10, without the entry for the constant 6
+chi 3 q 3 d 8 p 1: first site with orthonormal columns: rank 6, bound of the proposition 7, without the entry for the constant 6
+chi 3 q 3 d 8 p 2: first site with orthonormal columns: rank 21, bound of the proposition 28, without the entry for the constant 21
+N 9 p 2: Cholesky factorization on the vectors with sum zero exists, smallest pivot 4.93e-6, so the rank is at least 8
+N 9 p 3: Cholesky factorization on the vectors with sum zero exists, smallest pivot 5.47e-6, so the rank is at least 8
+N 9 p 6: Cholesky factorization on the vectors with sum zero exists, smallest pivot 5.03e-6, so the rank is at least 8
+N 17 p 2: Cholesky factorization on the vectors with sum zero exists, smallest pivot 6.28e-11, so the rank is at least 16
+N 17 p 3: Cholesky factorization on the vectors with sum zero exists, smallest pivot 7.33e-11, so the rank is at least 16
+N 17 p 6: Cholesky factorization on the vectors with sum zero exists, smallest pivot 7.11e-11, so the rank is at least 16
+N 33 p 2: Cholesky factorization on the vectors with sum zero exists, smallest pivot 1.23e-20, so the rank is at least 32
+N 33 p 3: Cholesky factorization on the vectors with sum zero exists, smallest pivot 1.51e-20, so the rank is at least 32
+N 33 p 6: Cholesky factorization on the vectors with sum zero exists, smallest pivot 1.55e-20, so the rank is at least 32

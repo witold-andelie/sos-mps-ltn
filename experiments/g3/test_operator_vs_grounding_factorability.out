@@ -1,0 +1,10 @@
+positive trial 0: Schmidt rank 1, max |G - product| = 2.2e-16
+positive trial 1: Schmidt rank 1, max |G - product| = 3.3e-16
+positive trial 2: Schmidt rank 1, max |G - product| = 2.2e-16
+positive trial 3: Schmidt rank 1, max |G - product| = 3.3e-16
+positive trial 4: Schmidt rank 1, max |G - product| = 2.2e-16
+counterexample: isometries True True
+counterexample: eigenvalues of E [0. 0. 1. 1.]
+counterexample: cut singular values [1. 1. 0. 0.] entropy 0.693147 (ln 2 = 0.693147)
+counterexample: G on 1000 random unit pairs in [0.500000000000, 0.500000000000]
+ALL PASS

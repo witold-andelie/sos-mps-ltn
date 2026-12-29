@@ -1,0 +1,523 @@
+{
+ "clause4": {
+  "exact": [
+   {
+    "walks": 1083.0,
+    "both": 908.0,
+    "true_premises": 462.0,
+    "middle_true": 746.0,
+    "called": 151369.0,
+    "called_true": 1237.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 437.0,
+    "both": 434.0,
+    "true_premises": 368.0,
+    "middle_true": 413.0,
+    "called": 89192.0,
+    "called_true": 1134.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1041.0,
+    "both": 1010.0,
+    "true_premises": 577.0,
+    "middle_true": 850.0,
+    "called": 98653.0,
+    "called_true": 1276.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1067.0,
+    "both": 1059.0,
+    "true_premises": 602.0,
+    "middle_true": 959.0,
+    "called": 128242.0,
+    "called_true": 1395.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 927.0,
+    "both": 927.0,
+    "true_premises": 477.0,
+    "middle_true": 841.0,
+    "called": 92709.0,
+    "called_true": 1293.0,
+    "laundering": 2298.0
+   }
+  ],
+  "one batch, equal cost": [
+   {
+    "walks": 1586.0,
+    "both": 1208.0,
+    "true_premises": 709.0,
+    "middle_true": 1027.0,
+    "called": 179259.0,
+    "called_true": 1437.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 505.0,
+    "both": 391.0,
+    "true_premises": 367.0,
+    "middle_true": 389.0,
+    "called": 132876.0,
+    "called_true": 1317.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 5391.0,
+    "both": 4838.0,
+    "true_premises": 873.0,
+    "middle_true": 2789.0,
+    "called": 142498.0,
+    "called_true": 1467.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1772.0,
+    "both": 1429.0,
+    "true_premises": 741.0,
+    "middle_true": 1270.0,
+    "called": 159180.0,
+    "called_true": 1475.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 398.0,
+    "both": 337.0,
+    "true_premises": 279.0,
+    "middle_true": 332.0,
+    "called": 124751.0,
+    "called_true": 1476.0,
+    "laundering": 2298.0
+   }
+  ],
+  "moving average, equal cost": [
+   {
+    "walks": 854.0,
+    "both": 478.0,
+    "true_premises": 365.0,
+    "middle_true": 472.0,
+    "called": 190511.0,
+    "called_true": 1406.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1568.0,
+    "both": 1276.0,
+    "true_premises": 726.0,
+    "middle_true": 1039.0,
+    "called": 159862.0,
+    "called_true": 1413.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 925.0,
+    "both": 708.0,
+    "true_premises": 681.0,
+    "middle_true": 742.0,
+    "called": 138195.0,
+    "called_true": 1435.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1818.0,
+    "both": 1431.0,
+    "true_premises": 726.0,
+    "middle_true": 1277.0,
+    "called": 156740.0,
+    "called_true": 1504.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 587.0,
+    "both": 511.0,
+    "true_premises": 196.0,
+    "middle_true": 486.0,
+    "called": 122430.0,
+    "called_true": 1454.0,
+    "laundering": 2298.0
+   }
+  ],
+  "importance sampling": [
+   {
+    "walks": 412.0,
+    "both": 412.0,
+    "true_premises": 345.0,
+    "middle_true": 386.0,
+    "called": 77267.0,
+    "called_true": 956.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 36.0,
+    "both": 36.0,
+    "true_premises": 16.0,
+    "middle_true": 28.0,
+    "called": 54774.0,
+    "called_true": 879.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 366.0,
+    "both": 366.0,
+    "true_premises": 311.0,
+    "middle_true": 345.0,
+    "called": 72078.0,
+    "called_true": 1047.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 87.0,
+    "both": 30.0,
+    "true_premises": 37.0,
+    "middle_true": 54.0,
+    "called": 91209.0,
+    "called_true": 1166.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 299.0,
+    "both": 284.0,
+    "true_premises": 249.0,
+    "middle_true": 281.0,
+    "called": 71842.0,
+    "called_true": 1100.0,
+    "laundering": 2298.0
+   }
+  ],
+  "labels alone": [
+   {
+    "walks": 130.0,
+    "both": 41.0,
+    "true_premises": 84.0,
+    "middle_true": 92.0,
+    "called": 77656.0,
+    "called_true": 942.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 26.0,
+    "both": 1.0,
+    "true_premises": 26.0,
+    "middle_true": 18.0,
+    "called": 44658.0,
+    "called_true": 801.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 381.0,
+    "both": 183.0,
+    "true_premises": 248.0,
+    "middle_true": 228.0,
+    "called": 102025.0,
+    "called_true": 1264.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 84.0,
+    "both": 31.0,
+    "true_premises": 45.0,
+    "middle_true": 53.0,
+    "called": 67867.0,
+    "called_true": 1034.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 133.0,
+    "both": 74.0,
+    "true_premises": 111.0,
+    "middle_true": 115.0,
+    "called": 52880.0,
+    "called_true": 911.0,
+    "laundering": 2298.0
+   }
+  ],
+  "exact, falling": [
+   {
+    "walks": 1964.0,
+    "both": 1752.0,
+    "true_premises": 642.0,
+    "middle_true": 1467.0,
+    "called": 134341.0,
+    "called_true": 1306.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 778.0,
+    "both": 770.0,
+    "true_premises": 484.0,
+    "middle_true": 650.0,
+    "called": 102202.0,
+    "called_true": 1227.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 2042.0,
+    "both": 2006.0,
+    "true_premises": 759.0,
+    "middle_true": 1658.0,
+    "called": 107337.0,
+    "called_true": 1314.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1525.0,
+    "both": 1441.0,
+    "true_premises": 596.0,
+    "middle_true": 1211.0,
+    "called": 118623.0,
+    "called_true": 1289.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 881.0,
+    "both": 881.0,
+    "true_premises": 433.0,
+    "middle_true": 791.0,
+    "called": 104137.0,
+    "called_true": 1364.0,
+    "laundering": 2298.0
+   }
+  ],
+  "moving average, equal cost, falling": [
+   {
+    "walks": 3445.0,
+    "both": 2032.0,
+    "true_premises": 669.0,
+    "middle_true": 1382.0,
+    "called": 226267.0,
+    "called_true": 1492.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 2042.0,
+    "both": 1448.0,
+    "true_premises": 738.0,
+    "middle_true": 1076.0,
+    "called": 202490.0,
+    "called_true": 1545.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 2358.0,
+    "both": 2042.0,
+    "true_premises": 794.0,
+    "middle_true": 1677.0,
+    "called": 156659.0,
+    "called_true": 1526.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1575.0,
+    "both": 1297.0,
+    "true_premises": 642.0,
+    "middle_true": 1124.0,
+    "called": 157707.0,
+    "called_true": 1522.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 2583.0,
+    "both": 2310.0,
+    "true_premises": 756.0,
+    "middle_true": 1882.0,
+    "called": 147250.0,
+    "called_true": 1558.0,
+    "laundering": 2298.0
+   }
+  ],
+  "moving average 65,536, falling": [
+   {
+    "walks": 1475.0,
+    "both": 1252.0,
+    "true_premises": 380.0,
+    "middle_true": 1093.0,
+    "called": 159750.0,
+    "called_true": 1324.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 440.0,
+    "both": 396.0,
+    "true_premises": 205.0,
+    "middle_true": 309.0,
+    "called": 103072.0,
+    "called_true": 1185.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1384.0,
+    "both": 1074.0,
+    "true_premises": 591.0,
+    "middle_true": 970.0,
+    "called": 137634.0,
+    "called_true": 1382.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 233.0,
+    "both": 167.0,
+    "true_premises": 175.0,
+    "middle_true": 183.0,
+    "called": 89928.0,
+    "called_true": 1252.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1920.0,
+    "both": 1883.0,
+    "true_premises": 365.0,
+    "middle_true": 1330.0,
+    "called": 95634.0,
+    "called_true": 1293.0,
+    "laundering": 2298.0
+   }
+  ],
+  "importance sampling, falling": [
+   {
+    "walks": 86.0,
+    "both": 52.0,
+    "true_premises": 39.0,
+    "middle_true": 70.0,
+    "called": 82328.0,
+    "called_true": 971.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 281.0,
+    "both": 281.0,
+    "true_premises": 249.0,
+    "middle_true": 267.0,
+    "called": 50916.0,
+    "called_true": 900.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 442.0,
+    "both": 442.0,
+    "true_premises": 323.0,
+    "middle_true": 410.0,
+    "called": 64739.0,
+    "called_true": 1027.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 164.0,
+    "both": 164.0,
+    "true_premises": 89.0,
+    "middle_true": 136.0,
+    "called": 90132.0,
+    "called_true": 1149.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 429.0,
+    "both": 429.0,
+    "true_premises": 345.0,
+    "middle_true": 409.0,
+    "called": 70984.0,
+    "called_true": 1099.0,
+    "laundering": 2298.0
+   }
+  ]
+ },
+ "clause": {
+  "exact": [
+   {
+    "walks": 8527.0,
+    "both": 470.0,
+    "true_premises": 232.0,
+    "middle_true": 190.0,
+    "called": 96012.0,
+    "called_true": 1112.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 7205.0,
+    "both": 338.0,
+    "true_premises": 126.0,
+    "middle_true": 105.0,
+    "called": 87509.0,
+    "called_true": 1053.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 8009.0,
+    "both": 569.0,
+    "true_premises": 312.0,
+    "middle_true": 261.0,
+    "called": 87515.0,
+    "called_true": 1093.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 10153.0,
+    "both": 649.0,
+    "true_premises": 208.0,
+    "middle_true": 200.0,
+    "called": 102538.0,
+    "called_true": 1238.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 5509.0,
+    "both": 272.0,
+    "true_premises": 187.0,
+    "middle_true": 155.0,
+    "called": 82998.0,
+    "called_true": 1164.0,
+    "laundering": 2298.0
+   }
+  ],
+  "importance sampling": [
+   {
+    "walks": 2970.0,
+    "both": 120.0,
+    "true_premises": 112.0,
+    "middle_true": 94.0,
+    "called": 54782.0,
+    "called_true": 833.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1445.0,
+    "both": 70.0,
+    "true_premises": 78.0,
+    "middle_true": 56.0,
+    "called": 43557.0,
+    "called_true": 744.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1746.0,
+    "both": 133.0,
+    "true_premises": 208.0,
+    "middle_true": 139.0,
+    "called": 41417.0,
+    "called_true": 796.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 4139.0,
+    "both": 212.0,
+    "true_premises": 173.0,
+    "middle_true": 132.0,
+    "called": 68702.0,
+    "called_true": 1027.0,
+    "laundering": 2298.0
+   },
+   {
+    "walks": 1236.0,
+    "both": 55.0,
+    "true_premises": 99.0,
+    "middle_true": 82.0,
+    "called": 38198.0,
+    "called_true": 731.0,
+    "laundering": 2298.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+Device: cuda | args={'quick': False, 'mode': 'exact', 'S': 8, 'seed': 0}
+
+[Run] mode=exact, S=8, seed=0, pos_weight=100.0, num_steps=30, E=5,078,345 (train=3,047,007, val=1,015,669, test=1,015,669)
+  Train positives=2,298, negatives=3,044,709
+  Prepared G_train & G_val indices/counts in 15.10s
+  step   1/30: loss=2.19924, step_s=33.74s
+  step   5/30: loss=1.99391, val_PR-AUC=0.00133, step_s=33.19s, eval_s=21.13s *BEST*
+  step  10/30: loss=1.85983, val_PR-AUC=0.00232, step_s=33.13s, eval_s=21.09s *BEST*
+  step  15/30: loss=1.77277, val_PR-AUC=0.00365, step_s=33.15s, eval_s=21.10s *BEST*
+  step  20/30: loss=1.69237, val_PR-AUC=0.00460, step_s=33.02s, eval_s=21.01s *BEST*
+  step  25/30: loss=1.62645, val_PR-AUC=0.00543, step_s=32.99s, eval_s=21.02s *BEST*
+  step  30/30: loss=1.56084, val_PR-AUC=0.00625, step_s=32.97s, eval_s=21.01s *BEST*
+  Saved best checkpoint (step=30, val_PR-AUC=0.00625) to ckpt/best_exact_seed0.pt
+  Test (exact): F1=0.0354, P=0.0190, R=0.2532, PR-AUC=0.0135, ROC-AUC=0.8778
+  Mean step wall time: 33.096s; test eval in 41.21s
+Saved results_train_exact_seed0.json in 1200.41s.
+torch.cuda.max_memory_allocated() = 3856640000

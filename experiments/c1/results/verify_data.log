@@ -1,0 +1,29 @@
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+zip entries:
+  Damage Propagation Modeling.pdf              434158
+  readme.txt                                     2442
+  RUL_FD001.txt                                   429
+  RUL_FD002.txt                                  1110
+  RUL_FD003.txt                                   428
+  RUL_FD004.txt                                  1084
+  test_FD001.txt                              2228855
+  test_FD002.txt                              5734587
+  test_FD003.txt                              2826651
+  test_FD004.txt                              6957759
+  train_FD001.txt                             3515356
+  train_FD002.txt                             9082480
+  train_FD003.txt                             4213862
+  train_FD004.txt                            10350705
+extracted data\train_FD001.txt  3515356 bytes
+extracted data\test_FD001.txt  2228855 bytes
+extracted data\RUL_FD001.txt  429 bytes
+checks: {'train_rows': 20631, 'train_cols': 26, 'train_engines': 100, 'test_rows': 13096, 'test_cols': 26, 'test_engines': 100, 'n_rul': 100, 'expected': {'train_rows': 20631, 'train_cols': 26, 'train_engines': 100, 'test_rows': 13096, 'test_cols': 26, 'test_engines': 100, 'n_rul': 100}, 'ok': True}
+train units: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)] ... [np.int64(98), np.int64(99), np.int64(100)]
+test units:  [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)] ... [np.int64(98), np.int64(99), np.int64(100)]
+SHA-256 CMAPSSData.zip         12425978  74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f
+SHA-256 train_FD001.txt         3515356  963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8
+SHA-256 test_FD001.txt          2228855  3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851
+SHA-256 RUL_FD001.txt               429  a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca
+wrote data/SOURCE.md
+torch.cuda.max_memory_allocated() = 0 (0.0000 GiB)
+host RSS = 542588928 (0.5053 GiB)  peak working set = 544653312 (0.5072 GiB)

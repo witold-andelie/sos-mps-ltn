@@ -1,0 +1,16 @@
+train_kg.py {'dataset': 'JF17K-4', 'model': 'forms', 'd': 8, 'dr': 8, 'chi': 4, 'q': 2, 'm': 1, 'hidden': 64, 'lr': 0.001, 'loss': 'l2', 'tau': 0.05, 'ls': 0.1, 'seed': 0, 'epochs': 2, 'batch': 64, 'eval_batch': 16, 'eval_every': 2, 'patience': 6, 'max_minutes': 22.0, 'split_cut': 0, 'quick': True, 'no_test': False, 'ckpt': '', 'out_json': '', 'log': '', 'prep_dir': 'prep', 'chunk': 4096}
+dataset=JF17K-4 model=forms n_ent=6536 n_rel=23 K=4 train=128 valid=32 test=32 device=cuda
+hparams d=8 dr=8 chi=4 q=2 m=1 lr=0.001 loss=l2 tau=0.05 ls=0.1 seed=0 split_cut=0
+n_params=53560
+epoch 1/2  loss=8.78432  elapsed=1.3s
+    eval 8/32 facts  running_mrr=0.0007
+  valid MRR=0.0010 H1=0.0000 H3=0.0000 H10=0.0000
+  new best valid MRR
+epoch 2/2  loss=8.78297  elapsed=2.2s
+    eval 8/32 facts  running_mrr=0.0007
+  valid MRR=0.0010 H1=0.0000 H3=0.0000 H10=0.0000
+wrote ckpt\forms_JF17K-4_d8_chi4_m1_lr0.001_l2_t0.05_s0_quick.pt
+    eval 8/32 facts  running_mrr=0.0015
+TEST MRR=0.0011 H1=0.0000 H3=0.0000 H10=0.0000
+wrote results\forms_JF17K-4_d8_chi4_m1_lr0.001_l2_t0.05_s0_quick.json
+torch.cuda.max_memory_allocated() 37496832

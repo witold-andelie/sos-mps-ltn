@@ -1,0 +1,59 @@
+log results/gmps_val_chi32_chi32.log argv ['train_mps.py', '--model', 'gmps', '--phase', 'val', '--chi', '32', '--epochs', '25', '--patience', '8', '--batch', '512', '--lr', '0.001', '--seed', '0', '--tag', 'gmps_val_chi32']
+CUDA device: NVIDIA GeForce RTX 4060 Laptop GPU  total=8.00 GiB  fraction=0.1876 (cap 1.50 GiB)
+=== gmps chi=32 ypos=end params=851042 seed=0
+epoch 001  train_loss=186.5519  val_rmse=22.9132  val_nll=2.0626  cover80=0.927  best=inf@0
+epoch 002  train_loss=137.0555  val_rmse=22.1883  val_nll=2.0264  cover80=0.913  best=22.9132@1
+epoch 003  train_loss=131.9781  val_rmse=22.0355  val_nll=2.0287  cover80=0.915  best=22.1883@2
+epoch 004  train_loss=129.2540  val_rmse=22.1009  val_nll=2.0248  cover80=0.909  best=22.0355@3
+epoch 005  train_loss=127.6628  val_rmse=22.1950  val_nll=2.0368  cover80=0.914  best=22.0355@3
+epoch 006  train_loss=126.2979  val_rmse=22.1333  val_nll=2.0221  cover80=0.910  best=22.0355@3
+epoch 007  train_loss=125.1924  val_rmse=22.3477  val_nll=2.0365  cover80=0.914  best=22.0355@3
+epoch 008  train_loss=124.2886  val_rmse=21.8530  val_nll=2.0154  cover80=0.911  best=22.0355@3
+epoch 009  train_loss=123.5720  val_rmse=21.6752  val_nll=2.0136  cover80=0.898  best=21.8530@8
+epoch 010  train_loss=123.1201  val_rmse=21.5981  val_nll=2.0106  cover80=0.904  best=21.6752@9
+epoch 011  train_loss=122.6759  val_rmse=21.6464  val_nll=2.0207  cover80=0.902  best=21.5981@10
+epoch 012  train_loss=122.2852  val_rmse=22.2657  val_nll=2.0447  cover80=0.898  best=21.5981@10
+epoch 013  train_loss=122.0504  val_rmse=21.6792  val_nll=2.0097  cover80=0.905  best=21.5981@10
+epoch 014  train_loss=121.6218  val_rmse=21.4616  val_nll=2.0175  cover80=0.897  best=21.5981@10
+epoch 015  train_loss=121.4925  val_rmse=21.5115  val_nll=2.0207  cover80=0.895  best=21.4616@14
+epoch 016  train_loss=121.3298  val_rmse=21.7145  val_nll=2.0228  cover80=0.898  best=21.4616@14
+epoch 017  train_loss=121.0854  val_rmse=21.5104  val_nll=2.0206  cover80=0.896  best=21.4616@14
+epoch 018  train_loss=120.8036  val_rmse=21.6074  val_nll=2.0283  cover80=0.893  best=21.4616@14
+epoch 019  train_loss=120.4782  val_rmse=21.6664  val_nll=2.0326  cover80=0.898  best=21.4616@14
+epoch 020  train_loss=120.1793  val_rmse=21.4425  val_nll=2.0257  cover80=0.890  best=21.4616@14
+epoch 021  train_loss=119.6521  val_rmse=21.4332  val_nll=2.0351  cover80=0.891  best=21.4425@20
+epoch 022  train_loss=119.3075  val_rmse=21.2956  val_nll=2.0352  cover80=0.888  best=21.4332@21
+epoch 023  train_loss=118.9724  val_rmse=21.6379  val_nll=2.0530  cover80=0.903  best=21.2956@22
+epoch 024  train_loss=118.6811  val_rmse=21.5004  val_nll=2.0479  cover80=0.888  best=21.2956@22
+epoch 025  train_loss=118.4699  val_rmse=21.4455  val_nll=2.0519  cover80=0.892  best=21.2956@22
+config chi=32 ypos=end val_rmse=21.2956 epoch=22 params=851042
+=== gmps chi=32 ypos=mid params=865922 seed=0
+epoch 001  train_loss=187.8292  val_rmse=25.9560  val_nll=2.2096  cover80=0.893  best=inf@0
+epoch 002  train_loss=139.6990  val_rmse=25.7599  val_nll=2.2004  cover80=0.918  best=25.9560@1
+epoch 003  train_loss=133.5109  val_rmse=25.5245  val_nll=2.1925  cover80=0.907  best=25.7599@2
+epoch 004  train_loss=130.6726  val_rmse=25.2133  val_nll=2.1747  cover80=0.897  best=25.5245@3
+epoch 005  train_loss=128.7304  val_rmse=25.1804  val_nll=2.1645  cover80=0.908  best=25.2133@4
+epoch 006  train_loss=127.6114  val_rmse=25.2287  val_nll=2.1728  cover80=0.906  best=25.1804@5
+epoch 007  train_loss=126.4749  val_rmse=25.2024  val_nll=2.1575  cover80=0.910  best=25.1804@5
+epoch 008  train_loss=125.7604  val_rmse=25.0947  val_nll=2.1674  cover80=0.909  best=25.1804@5
+epoch 009  train_loss=125.0380  val_rmse=25.1379  val_nll=2.1775  cover80=0.909  best=25.0947@8
+epoch 010  train_loss=124.3632  val_rmse=25.1078  val_nll=2.1918  cover80=0.899  best=25.0947@8
+epoch 011  train_loss=124.0383  val_rmse=25.0299  val_nll=2.2046  cover80=0.899  best=25.0947@8
+epoch 012  train_loss=123.4291  val_rmse=25.2623  val_nll=2.2284  cover80=0.907  best=25.0299@11
+epoch 013  train_loss=123.3163  val_rmse=25.1129  val_nll=2.2273  cover80=0.897  best=25.0299@11
+epoch 014  train_loss=122.3972  val_rmse=25.1456  val_nll=2.2277  cover80=0.897  best=25.0299@11
+epoch 015  train_loss=121.7847  val_rmse=25.0187  val_nll=2.2433  cover80=0.889  best=25.0299@11
+epoch 016  train_loss=121.2838  val_rmse=24.8537  val_nll=2.2176  cover80=0.892  best=25.0187@15
+epoch 017  train_loss=120.8946  val_rmse=25.0190  val_nll=2.2450  cover80=0.901  best=24.8537@16
+epoch 018  train_loss=120.2418  val_rmse=24.9585  val_nll=2.2440  cover80=0.895  best=24.8537@16
+epoch 019  train_loss=119.8519  val_rmse=24.9093  val_nll=2.2471  cover80=0.902  best=24.8537@16
+epoch 020  train_loss=119.6255  val_rmse=24.7295  val_nll=2.2593  cover80=0.893  best=24.8537@16
+epoch 021  train_loss=119.1950  val_rmse=24.8708  val_nll=2.2648  cover80=0.894  best=24.7295@20
+epoch 022  train_loss=118.7056  val_rmse=24.6611  val_nll=2.2704  cover80=0.893  best=24.7295@20
+epoch 023  train_loss=118.2212  val_rmse=24.7709  val_nll=2.2784  cover80=0.889  best=24.6611@22
+epoch 024  train_loss=117.7503  val_rmse=24.7824  val_nll=2.2964  cover80=0.890  best=24.6611@22
+epoch 025  train_loss=117.4898  val_rmse=24.7994  val_nll=2.3146  cover80=0.888  best=24.6611@22
+config chi=32 ypos=mid val_rmse=24.6611 epoch=22 params=865922
+torch.cuda.max_memory_allocated() = 221405184 (0.2062 GiB)
+host RSS = 1503309824 (1.4001 GiB)  peak working set = 1509765120 (1.4061 GiB)
+SELECTED {'chi': 32, 'ypos': 'end', 'y_site': 84, 'params': 851042, 'val_rmse': 21.29557815956797, 'val_rmse_median': 21.75536129216708, 'val_nll': 2.0352147738707513, 'val_cover80': 0.8883209813442372, 'best_epoch': 22, 'train_seconds': 116.05555430000823, 'epochs_ran': 25, 'seed': 0}

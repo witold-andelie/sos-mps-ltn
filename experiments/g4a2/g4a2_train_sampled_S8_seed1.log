@@ -1,0 +1,18 @@
+Device: cuda | args={'quick': False, 'mode': 'sampled', 'S': 8, 'seed': 1}
+
+[Run] mode=sampled, S=8, seed=1, pos_weight=100.0, num_steps=30, E=5,078,345 (train=3,047,007, val=1,015,669, test=1,015,669)
+  Train positives=2,298, negatives=3,044,709
+  Prepared G_train & G_val indices/counts in 14.70s
+  step   1/30: loss=2.21755, step_s=0.73s
+  step   5/30: loss=2.02126, val_PR-AUC=0.00110, step_s=0.46s, eval_s=1.05s *BEST*
+  step  10/30: loss=1.87161, val_PR-AUC=0.00216, step_s=0.46s, eval_s=1.05s *BEST*
+  step  15/30: loss=1.75907, val_PR-AUC=0.00367, step_s=0.46s, eval_s=1.05s *BEST*
+  step  20/30: loss=1.65779, val_PR-AUC=0.00461, step_s=0.46s, eval_s=1.05s *BEST*
+  step  25/30: loss=1.57393, val_PR-AUC=0.00558, step_s=0.46s, eval_s=1.05s *BEST*
+  step  30/30: loss=1.51064, val_PR-AUC=0.00661, step_s=0.46s, eval_s=1.06s *BEST*
+  Saved best checkpoint (step=30, val_PR-AUC=0.00661) to ckpt/best_sampled_S8_seed1.pt
+  Test (sampled eval, S=8): F1=0.0320, P=0.0226, R=0.0551, PR-AUC=0.0132, ROC-AUC=0.8827
+  Test (exact eval):        F1=0.0350, P=0.0279, R=0.0467, PR-AUC=0.0132, ROC-AUC=0.8826
+  Mean step wall time: 0.467s; test eval in 44.07s
+Saved results_train_sampled_S8_seed1.json in 103.82s.
+torch.cuda.max_memory_allocated() = 3584845312

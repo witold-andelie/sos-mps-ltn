@@ -1,0 +1,72 @@
+Device: cuda | args={'quick': True, 'mode': 'exact', 'S': 8, 'seed': 1, 'max_steps': 600, 'eval_every': 10, 'patience': 100, 'lr': 0.01, 'pos_weight': 100.0, 'out': None, 'ckpt': None}
+effective: cap=600000, max_steps=60, eval_every=5, patience=20, lr=0.01, pos_weight=100.0
+
+[Run] mode=exact, S=8, seed=1, pos_weight=100.0, max_steps=60, eval_every=5, patience=20, lr=0.01, E=600,000 (train=360,000, val=120,000, test=120,000)
+  init_hash=3.624279819221e+01 encoder_pred_hash=3.595301150415e+01
+  Train positives=29, negatives=359,971
+  Prepared G_train & G_val indices=0.49s, counts=0.04s, sampler=0.00s
+  step   1/60: loss=1.25833, step_s=2.02s
+  step   2/60: loss=0.95299, step_s=1.86s
+  step   3/60: loss=0.70227, step_s=1.87s
+  step   4/60: loss=0.50974, step_s=1.86s
+  step   5/60: loss=0.37084, val_loss=0.31778, val_PR-AUC=0.00022, val_F1=0.00063, step_s=1.87s, eval_s=1.22s *BEST*
+  step   6/60: loss=0.27624, step_s=1.86s
+  step   7/60: loss=0.21571, step_s=1.86s
+  step   8/60: loss=0.17740, step_s=1.86s
+  step   9/60: loss=0.15450, step_s=1.86s
+  step  10/60: loss=0.14111, val_loss=0.15008, val_PR-AUC=0.00027, val_F1=0.00069, step_s=1.87s, eval_s=1.22s *BEST*
+  step  11/60: loss=0.13421, step_s=1.87s
+  step  12/60: loss=0.13086, step_s=1.85s
+  step  13/60: loss=0.12974, step_s=1.86s
+  step  14/60: loss=0.13012, step_s=1.86s
+  step  15/60: loss=0.13129, val_loss=0.14348, val_PR-AUC=0.00030, val_F1=0.00075, step_s=1.86s, eval_s=1.22s *BEST*
+  step  16/60: loss=0.13280, step_s=1.86s
+  step  17/60: loss=0.13454, step_s=1.86s
+  step  18/60: loss=0.13629, step_s=1.86s
+  step  19/60: loss=0.13800, step_s=1.87s
+  step  20/60: loss=0.13950, val_loss=0.15145, val_PR-AUC=0.00034, val_F1=0.00078, step_s=1.86s, eval_s=1.22s *BEST*
+  step  21/60: loss=0.14085, step_s=1.86s
+  step  22/60: loss=0.14203, step_s=1.86s
+  step  23/60: loss=0.14298, step_s=1.87s
+  step  24/60: loss=0.14377, step_s=1.87s
+  step  25/60: loss=0.14442, val_loss=0.15603, val_PR-AUC=0.00039, val_F1=0.00140, step_s=1.85s, eval_s=1.22s *BEST*
+  step  26/60: loss=0.14479, step_s=1.87s
+  step  27/60: loss=0.14506, step_s=1.87s
+  step  28/60: loss=0.14514, step_s=1.85s
+  step  29/60: loss=0.14503, step_s=1.87s
+  step  30/60: loss=0.14484, val_loss=0.15571, val_PR-AUC=0.00045, val_F1=0.00270, step_s=1.85s, eval_s=1.22s *BEST*
+  step  31/60: loss=0.14453, step_s=1.85s
+  step  32/60: loss=0.14406, step_s=1.86s
+  step  33/60: loss=0.14351, step_s=1.85s
+  step  34/60: loss=0.14289, step_s=1.87s
+  step  35/60: loss=0.14211, val_loss=0.15317, val_PR-AUC=0.00051, val_F1=0.00434, step_s=1.86s, eval_s=1.22s *BEST*
+  step  36/60: loss=0.14133, step_s=1.86s
+  step  37/60: loss=0.14055, step_s=1.86s
+  step  38/60: loss=0.13966, step_s=1.86s
+  step  39/60: loss=0.13875, step_s=1.85s
+  step  40/60: loss=0.13772, val_loss=0.14904, val_PR-AUC=0.00053, val_F1=0.00565, step_s=1.86s, eval_s=1.22s *BEST*
+  step  41/60: loss=0.13681, step_s=1.85s
+  step  42/60: loss=0.13581, step_s=1.86s
+  step  43/60: loss=0.13487, step_s=1.87s
+  step  44/60: loss=0.13383, step_s=1.85s
+  step  45/60: loss=0.13301, val_loss=0.14436, val_PR-AUC=0.00060, val_F1=0.00840, step_s=1.87s, eval_s=1.21s *BEST*
+  step  46/60: loss=0.13209, step_s=1.86s
+  step  47/60: loss=0.13107, step_s=1.87s
+  step  48/60: loss=0.13030, step_s=1.86s
+  step  49/60: loss=0.12944, step_s=1.86s
+  step  50/60: loss=0.12862, val_loss=0.14036, val_PR-AUC=0.00072, val_F1=0.01227, step_s=1.86s, eval_s=1.22s *BEST*
+  step  51/60: loss=0.12774, step_s=1.86s
+  step  52/60: loss=0.12714, step_s=1.87s
+  step  53/60: loss=0.12634, step_s=1.86s
+  step  54/60: loss=0.12583, step_s=1.86s
+  step  55/60: loss=0.12506, val_loss=0.13693, val_PR-AUC=0.00076, val_F1=0.01290, step_s=1.86s, eval_s=1.22s *BEST*
+  step  56/60: loss=0.12442, step_s=1.85s
+  step  57/60: loss=0.12392, step_s=1.86s
+  step  58/60: loss=0.12336, step_s=1.85s
+  step  59/60: loss=0.12275, step_s=1.87s
+  step  60/60: loss=0.12225, val_loss=0.13418, val_PR-AUC=0.00083, val_F1=0.01429, step_s=1.84s, eval_s=1.22s *BEST*
+  Saved best checkpoint (step=60, val_PR-AUC=0.00083) to ckpt/best_g6_quick_exact_seed1.pt
+  Test (exact): F1=0.0102, P=0.0066, R=0.0222, PR-AUC=0.0230, ROC-AUC=0.7027
+  Mean step wall time (excl. step 1): 1.861s; test eval in 1.99s; stop=max_steps
+Saved results_g6_quick_exact_seed1.json in 131.69s.
+torch.cuda.max_memory_allocated() = 618663936

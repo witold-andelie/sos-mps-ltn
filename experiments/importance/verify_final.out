@@ -1,0 +1,53 @@
+clause4 walks listed 55,587,346 networks 40
+clause4 B importance B=1024 constant seed 0: 1-Sat 0.1061 active 412 both 412 
+clause4 B importance B=1024 constant seed 1: 1-Sat 0.0957 active 36 both 36 
+clause4 B importance B=1024 constant seed 2: 1-Sat 0.1408 active 366 both 366 
+clause4 B importance B=1024 constant seed 3: 1-Sat 0.0881 active 87 both 30 
+clause4 B importance B=1024 constant seed 4: 1-Sat 0.1300 active 299 both 284 
+clause4 A plugin B=1048576 constant seed 0: 1-Sat 0.1558 active 1586 both 1208 
+clause4 A running B=1048576 constant seed 0: 1-Sat 0.1476 active 854 both 478 
+clause4 A plugin B=1048576 constant seed 1: 1-Sat 0.1381 active 505 both 391 
+clause4 A running B=1048576 constant seed 1: 1-Sat 0.1357 active 1568 both 1276 
+clause4 A plugin B=1048576 constant seed 2: 1-Sat 0.1566 active 5391 both 4838 
+clause4 A running B=1048576 constant seed 2: 1-Sat 0.1627 active 925 both 708 
+clause4 A plugin B=1048576 constant seed 3: 1-Sat 0.1110 active 1772 both 1429 
+clause4 A running B=1048576 constant seed 3: 1-Sat 0.1082 active 1818 both 1431 
+clause4 A plugin B=1048576 constant seed 4: 1-Sat 0.1337 active 398 both 337 
+clause4 A running B=1048576 constant seed 4: 1-Sat 0.1516 active 587 both 511 
+clause4 C exact B=None falling seed 0: 1-Sat 0.1266 active 1964 both 1752 
+clause4 C running B=1048576 falling seed 0: 1-Sat 0.1567 active 3445 both 2032 
+clause4 C running B=65536 falling seed 0: 1-Sat 0.1222 active 1475 both 1252 
+clause4 C importance B=1024 falling seed 0: 1-Sat 0.1016 active 86 both 52 
+clause4 C exact B=None falling seed 1: 1-Sat 0.1206 active 778 both 770 
+clause4 C running B=1048576 falling seed 1: 1-Sat 0.1290 active 2042 both 1448 
+clause4 C running B=65536 falling seed 1: 1-Sat 0.1208 active 440 both 396 
+clause4 C importance B=1024 falling seed 1: 1-Sat 0.0934 active 281 both 281 
+clause4 C exact B=None falling seed 2: 1-Sat 0.1429 active 2042 both 2006 
+clause4 C running B=1048576 falling seed 2: 1-Sat 0.1592 active 2358 both 2042 
+clause4 C running B=65536 falling seed 2: 1-Sat 0.1426 active 1384 both 1074 
+clause4 C importance B=1024 falling seed 2: 1-Sat 0.1419 active 442 both 442 
+clause4 C exact B=None falling seed 3: 1-Sat 0.1032 active 1525 both 1441 
+clause4 C running B=1048576 falling seed 3: 1-Sat 0.1295 active 1575 both 1297 
+clause4 C running B=65536 falling seed 3: 1-Sat 0.1382 active 233 both 167 
+clause4 C importance B=1024 falling seed 3: 1-Sat 0.0600 active 164 both 164 
+clause4 C exact B=None falling seed 4: 1-Sat 0.1014 active 881 both 881 
+clause4 C running B=1048576 falling seed 4: 1-Sat 0.1329 active 2583 both 2310 
+clause4 C running B=65536 falling seed 4: 1-Sat 0.1215 active 1920 both 1883 
+clause4 C importance B=1024 falling seed 4: 1-Sat 0.0894 active 429 both 429 
+clause4 stored exact seed 0: 1-Sat 0.1312 active 1083 both 908 
+clause4 stored exact seed 1: 1-Sat 0.1179 active 437 both 434 
+clause4 stored exact seed 2: 1-Sat 0.1523 active 1041 both 1010 
+clause4 stored exact seed 3: 1-Sat 0.1010 active 1067 both 1059 
+clause4 stored exact seed 4: 1-Sat 0.1095 active 927 both 927 
+clause walks listed 27,440,166 networks 10
+clause B importance B=1024 constant seed 0: 1-Sat 0.1963 active 2970 both 120 
+clause B importance B=1024 constant seed 1: 1-Sat 0.1740 active 1445 both 70 
+clause B importance B=1024 constant seed 2: 1-Sat 0.2172 active 1746 both 133 
+clause B importance B=1024 constant seed 3: 1-Sat 0.1700 active 4139 both 212 
+clause B importance B=1024 constant seed 4: 1-Sat 0.2004 active 1236 both 55 
+clause stored exact seed 0: 1-Sat 0.1841 active 8527 both 470 
+clause stored exact seed 1: 1-Sat 0.1450 active 7205 both 338 
+clause stored exact seed 2: 1-Sat 0.1784 active 8009 both 569 
+clause stored exact seed 3: 1-Sat 0.1417 active 10153 both 649 
+clause stored exact seed 4: 1-Sat 0.1621 active 5509 both 272 
+largest differences: {'rule': '1.1e-16', 'pos': '0.0e+00', 'neg': '0.0e+00', 'Sat': '0.0e+00', 'active': '0.0e+00', 'both': '0.0e+00'}

@@ -1,0 +1,46 @@
+=== 2026-11-15 04:04:31 g6_train.py --mode sampled --S 8 --seed 0
+    exit 0 at 2026-11-15 04:08:56
+=== 2026-11-15 04:08:56 g6_train.py --mode sampled --S 8 --seed 1
+    exit 0 at 2026-11-15 04:12:46
+=== 2026-11-15 04:12:46 g6_train.py --mode sampled --S 8 --seed 2
+    exit 0 at 2026-11-15 04:20:04
+=== 2026-11-15 04:20:04 g6_train.py --mode sampled --S 8 --seed 3
+    exit 0 at 2026-11-15 04:27:11
+=== 2026-11-15 04:27:11 g6_train.py --mode sampled --S 8 --seed 4
+    exit 0 at 2026-11-15 04:33:10
+=== 2026-11-15 04:33:10 g6_train.py --mode norule --seed 0
+    exit 0 at 2026-11-15 04:34:01
+=== 2026-11-15 04:34:01 g6_train.py --mode norule --seed 1
+    exit 0 at 2026-11-15 04:34:50
+=== 2026-11-15 04:34:50 g6_train.py --mode norule --seed 2
+    exit 0 at 2026-11-15 04:35:40
+=== 2026-11-15 04:35:40 g6_train.py --mode norule --seed 3
+    exit 0 at 2026-11-15 04:36:31
+=== 2026-11-15 04:36:31 g6_train.py --mode norule --seed 4
+    exit 0 at 2026-11-15 04:37:23
+=== 2026-11-15 04:37:23 g6_train.py --mode exact --seed 0
+    exit 0 at 2026-11-15 07:45:53
+=== 2026-11-15 07:45:53 g6_train.py --mode exact --seed 1
+    exit 0 at 2026-11-15 12:05:20
+=== 2026-11-15 12:05:20 g6_train.py --mode exact --seed 2
+    exit 0 at 2026-11-15 17:57:48
+=== 2026-11-15 17:57:48 g6_train.py --mode exact --seed 3
+/bin/bash: <repo>/experiments/g6/run_all.sh: No such file or directory
+skip results_g6_sampled_S8_seed0.json
+skip results_g6_sampled_S8_seed1.json
+skip results_g6_sampled_S8_seed2.json
+skip results_g6_sampled_S8_seed3.json
+skip results_g6_sampled_S8_seed4.json
+skip results_g6_norule_seed0.json
+skip results_g6_norule_seed1.json
+skip results_g6_norule_seed2.json
+skip results_g6_norule_seed3.json
+skip results_g6_norule_seed4.json
+skip results_g6_exact_seed0.json
+skip results_g6_exact_seed1.json
+skip results_g6_exact_seed2.json
+=== 2026-11-15 19:38:22 g6_train.py --mode exact --seed 3
+    exit 0 at 2026-11-15 23:33:59
+=== 2026-11-15 23:33:59 g6_train.py --mode exact --seed 4
+    exit 0 at 2026-11-16 03:00:40
+=== all done 2026-11-16 03:00:41

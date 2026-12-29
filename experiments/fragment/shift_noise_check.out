@@ -1,0 +1,10 @@
+check clause p=2 B=8192 unbiased : projection on the exact gradient 1.0025 +- 0.0028 (standard error), |mean - exact| / |exact| = 0.0287, expected from noise 0.0358
+check clause p=2 B=8192 plugin   : projection on the exact gradient 1.0034 +- 0.0030 (standard error), |mean - exact| / |exact| = 0.0351, expected from noise 0.0303
+check clause p=6 B=1024 unbiased : projection on the exact gradient 1.0061 +- 0.0745 (standard error), |mean - exact| / |exact| = 0.4344, expected from noise 0.7296
+check clause p=6 B=1024 plugin   : projection on the exact gradient 1.5356 +- 0.0202 (standard error), |mean - exact| / |exact| = 2.8285, expected from noise 0.2216
+check clause p=6 B=1048576 unbiased : projection on the exact gradient 1.0157 +- 0.0103 (standard error), |mean - exact| / |exact| = 0.1082, expected from noise 0.0809
+check clause p=6 B=1048576 plugin   : projection on the exact gradient 0.9915 +- 0.0061 (standard error), |mean - exact| / |exact| = 0.0662, expected from noise 0.0589
+check guard p=2 B=64 unbiased : projection on the exact gradient 1.0070 +- 0.0705 (standard error), |mean - exact| / |exact| = 0.4149, expected from noise 0.4092
+check guard p=2 B=64 plugin   : projection on the exact gradient 0.1332 +- 0.0113 (standard error), |mean - exact| / |exact| = 1.5079, expected from noise 0.0700
+check guard p=2 B=1024 unbiased : projection on the exact gradient 0.9872 +- 0.0172 (standard error), |mean - exact| / |exact| = 0.0994, expected from noise 0.1027
+check guard p=2 B=1024 plugin   : projection on the exact gradient 0.9761 +- 0.0195 (standard error), |mean - exact| / |exact| = 0.3344, expected from noise 0.1203

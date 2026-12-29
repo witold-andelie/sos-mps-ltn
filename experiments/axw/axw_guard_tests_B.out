@@ -1,0 +1,3 @@
+Part B: first 800,000 AML training edges, checkpoint exact_s0
+  f64: N_w=595,135 |S| by difference=354 (enumeration 354)  max |value error| 1.0e-10  max gradient rel. error 1.0e-08
+  f32: N_w=595,135 |S| by difference=354 (enumeration 354)  max |value error| 1.3e-05  max gradient rel. error 5.8e-03

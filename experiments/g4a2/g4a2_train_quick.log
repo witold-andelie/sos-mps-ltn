@@ -1,0 +1,44 @@
+Device: cuda | args={'quick': True, 'mode': 'exact', 'S': 8, 'seed': 0}
+
+[Run] mode=exact, S=8, seed=0, pos_weight=10.0, num_steps=40, E=600,000 (train=360,000, val=120,000, test=120,000)
+  Train positives=29, negatives=359,971
+  Prepared G_train & G_val indices/counts in 0.57s
+  step   1/40: loss=1.74855, step_s=2.38s
+  step   5/40: loss=0.56207, val_PR-AUC=0.00022, step_s=1.85s, eval_s=1.21s *BEST*
+  step  10/40: loss=0.10355, val_PR-AUC=0.00023, step_s=1.86s, eval_s=1.20s *BEST*
+  step  15/40: loss=0.03523, val_PR-AUC=0.00024, step_s=1.85s, eval_s=1.20s *BEST*
+  step  20/40: loss=0.02303, val_PR-AUC=0.00025, step_s=1.87s, eval_s=1.20s *BEST*
+  step  25/40: loss=0.02044, val_PR-AUC=0.00027, step_s=1.86s, eval_s=1.20s *BEST*
+  step  30/40: loss=0.01993, val_PR-AUC=0.00027, step_s=1.86s, eval_s=1.20s *BEST*
+  step  35/40: loss=0.01978, val_PR-AUC=0.00027, step_s=1.86s, eval_s=1.20s *BEST*
+  step  40/40: loss=0.01979, val_PR-AUC=0.00029, step_s=1.87s, eval_s=1.22s *BEST*
+  Test (exact): F1=0.0009, P=0.0005, R=0.0667, PR-AUC=0.0004, ROC-AUC=0.5407
+  Mean step wall time: 1.876s; test eval in 2.22s
+
+[Run] mode=exact, S=8, seed=0, pos_weight=100.0, num_steps=40, E=600,000 (train=360,000, val=120,000, test=120,000)
+  Train positives=29, negatives=359,971
+  Prepared G_train & G_val indices/counts in 0.63s
+  step   1/40: loss=1.75459, step_s=1.85s
+  step   5/40: loss=0.58719, val_PR-AUC=0.00022, step_s=1.86s, eval_s=1.21s *BEST*
+  step  10/40: loss=0.17010, val_PR-AUC=0.00024, step_s=1.87s, eval_s=1.21s *BEST*
+  step  15/40: loss=0.13345, val_PR-AUC=0.00028, step_s=1.88s, eval_s=1.21s *BEST*
+  step  20/40: loss=0.14006, val_PR-AUC=0.00031, step_s=1.86s, eval_s=1.21s *BEST*
+  step  25/40: loss=0.14672, val_PR-AUC=0.00033, step_s=1.85s, eval_s=1.21s *BEST*
+  step  30/40: loss=0.14928, val_PR-AUC=0.00038, step_s=1.88s, eval_s=1.21s *BEST*
+  step  35/40: loss=0.14841, val_PR-AUC=0.00046, step_s=1.88s, eval_s=1.21s *BEST*
+  step  40/40: loss=0.14541, val_PR-AUC=0.00052, step_s=1.87s, eval_s=1.21s *BEST*
+  Test (exact): F1=0.0035, P=0.0019, R=0.0222, PR-AUC=0.0079, ROC-AUC=0.6514
+  Mean step wall time: 1.867s; test eval in 2.42s
+
+[Quick pos_weight selection] pw=10 val_PR-AUC=0.00029, pw=100 val_PR-AUC=0.00052 -> chosen pos_weight=100.0
+
+=== Timing probe on full dataset (E=5,078,345, 5 steps) ===
+  bench step 1/5: 33.125s (loss=2.1992)
+  bench step 2/5: 33.101s (loss=2.1103)
+  bench step 3/5: 33.167s (loss=2.0767)
+  bench step 4/5: 33.148s (loss=2.0376)
+  bench step 5/5: 33.145s (loss=1.9939)
+  Full exact steady step_s=33.140s, val_eval_s=20.931s
+[Step budget] cost_per_5_steps=186.63s -> recommended num_steps=30 (est exact runtime ~1139.8s)
+Saved results_quick.json in 384.58s.
+torch.cuda.max_memory_allocated() = 3445001728

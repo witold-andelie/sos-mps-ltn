@@ -1,0 +1,28 @@
+1,015,669 test transfers, 1,797 laundering (0.00177)
+labels alone, 1,000 steps: test PR-AUC 0.0270 +- 0.0024 (5 seeds)  0.0271 0.0268 0.0247 0.0264 0.0300
+exact, 1,000 steps, two premises: test PR-AUC 0.0317 +- 0.0087 (5 seeds)  0.0404 0.0245 0.0366 0.0251 0.0321
+exact, 5,000 steps, two premises: test PR-AUC 0.0294 +- 0.0095 (5 seeds)  0.0383 0.0226 0.0363 0.0215 0.0282
+exact, 1,000 steps, four premises: test PR-AUC 0.0293 +- 0.0098 (5 seeds)  0.0220 0.0212 0.0388 0.0356 0.0289
+exact, 5,000 steps, four premises: test PR-AUC 0.0276 +- 0.0095 (5 seeds)  0.0204 0.0203 0.0329 0.0376 0.0267
+labels alone, 117,000 steps: test PR-AUC 0.0210 +- 0.0038 (5 seeds)  0.0179 0.0181 0.0215 0.0221 0.0253
+labels alone, first half (four premises): test PR-AUC 0.0204 +- 0.0045 (5 seeds)  0.0169 0.0169 0.0206 0.0220 0.0255
+labels first, then exact, four premises: test PR-AUC 0.0209 +- 0.0041 (5 seeds)  0.0171 0.0186 0.0209 0.0226 0.0255
+labels first, then single batches, four premises: test PR-AUC 0.0216 +- 0.0048 (5 seeds)  0.0199 0.0176 0.0201 0.0228 0.0277
+labels first, then moving average, four premises: test PR-AUC 0.0214 +- 0.0022 (5 seeds)  0.0188 0.0216 0.0205 0.0225 0.0235
+labels alone, first half (two premises): test PR-AUC 0.0205 +- 0.0049 (5 seeds)  0.0165 0.0166 0.0209 0.0237 0.0250
+labels first, then exact, two premises: test PR-AUC 0.0204 +- 0.0045 (5 seeds)  0.0165 0.0168 0.0205 0.0237 0.0243
+labels first, then moving average, two premises: test PR-AUC 0.0207 +- 0.0042 (5 seeds)  0.0180 0.0168 0.0210 0.0229 0.0249
+   labels alone, 1,000 steps minus labels alone, 117,000 steps: +0.0060 [+0.0027, +0.0094]
+   exact, 1,000 steps, two premises minus labels alone, 117,000 steps: +0.0107 [+0.0009, +0.0206]
+   exact, 1,000 steps, two premises minus labels alone, 1,000 steps: +0.0047 [-0.0044, +0.0139]
+   exact, 5,000 steps, two premises minus labels alone, 117,000 steps: +0.0084 [-0.0025, +0.0193]
+   exact, 5,000 steps, two premises minus labels alone, 1,000 steps: +0.0024 [-0.0079, +0.0127]
+   exact, 1,000 steps, four premises minus labels alone, 117,000 steps: +0.0083 [+0.0001, +0.0165]
+   exact, 1,000 steps, four premises minus labels alone, 1,000 steps: +0.0023 [-0.0087, +0.0133]
+   exact, 5,000 steps, four premises minus labels alone, 117,000 steps: +0.0066 [-0.0014, +0.0146]
+   exact, 5,000 steps, four premises minus labels alone, 1,000 steps: +0.0006 [-0.0100, +0.0112]
+   labels first, then exact, four premises minus labels alone, 117,000 steps: -0.0001 [-0.0009, +0.0007]
+   labels first, then single batches, four premises minus labels alone, 117,000 steps: +0.0006 [-0.0014, +0.0027]
+   labels first, then moving average, four premises minus labels alone, 117,000 steps: +0.0004 [-0.0021, +0.0029]
+   labels first, then exact, two premises minus labels alone, 117,000 steps: -0.0006 [-0.0022, +0.0009]
+   labels first, then moving average, two premises minus labels alone, 117,000 steps: -0.0003 [-0.0013, +0.0007]

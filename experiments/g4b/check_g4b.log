@@ -1,0 +1,31 @@
+check_g4b device=cuda quick=False
+ref FormS.forward vs ours: maxabs=0.000e+00  Gmean=0.1861
+ref FormS.forward vs ours: maxabs=0.000e+00  Gmean=0.1197
+  site 0: fwd-vs-quad maxabs=1.490e-08 replaced=2.980e-08
+  site 1: fwd-vs-quad maxabs=1.490e-08 replaced=1.490e-08
+  site 2: fwd-vs-quad maxabs=1.490e-08 replaced=5.960e-08
+quadratic vs forward n_sites=3 maxabs=5.960e-08
+  site 0: fwd-vs-quad maxabs=1.397e-09 replaced=1.863e-09
+  site 1: fwd-vs-quad maxabs=1.397e-09 replaced=1.863e-09
+  site 2: fwd-vs-quad maxabs=4.657e-10 replaced=4.657e-10
+  site 3: fwd-vs-quad maxabs=9.313e-10 replaced=9.313e-10
+quadratic vs forward n_sites=4 maxabs=1.863e-09
+dense E shape (64, 64) fro 2.898151625488138
+  unweighted cut=1 dS=2.220e-16 dS2=6.661e-16 S=1.714228 S2=1.324716
+  weighted  cut=1 dS=7.028e-15 dS2=4.441e-16 S=0.000000 S2=0.000000
+  unweighted cut=2 dS=4.441e-16 dS2=4.441e-16 S=1.577283 S2=1.233922
+  weighted  cut=2 dS=4.441e-16 dS2=8.882e-16 S=1.361020 S2=0.926509
+gram vs dense: ok
+  FormN site 0 fwd-vs-all maxabs=5.960e-08
+  FormN site 1 fwd-vs-all maxabs=5.960e-08
+  FormN site 2 fwd-vs-all maxabs=0.000e+00
+  FormN site 3 fwd-vs-all maxabs=5.960e-08
+  n-CP pos 0 true-vs-all maxabs=1.863e-09
+  n-CP pos 1 true-vs-all maxabs=1.863e-09
+  n-CP pos 2 true-vs-all maxabs=0.000e+00
+  split pos 0 true-vs-all maxabs=1.863e-09
+  split pos 1 true-vs-all maxabs=5.588e-09
+  split pos 2 true-vs-all maxabs=1.863e-09
+FormN / n-CP / split: ok
+ALL CHECKS PASSED
+torch.cuda.max_memory_allocated() 9333248

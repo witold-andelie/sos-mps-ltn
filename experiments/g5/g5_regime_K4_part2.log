@@ -1,0 +1,48 @@
+g5_regime.py starting: quick=False, K=4, D_list=[4320, 10080], max_repeats=20, device=cuda
+Loaded G_train: E=3,047,007, laundering=2,298 (0.075%) in 1.21s
+Prepared U ((3047007, 8)) and W (random FormS(K=4, d=8, chi_list=[1,4,4,4,4], q=2, m=2) with torch.manual_seed(0)) in 0.28s
+
+============================================================
+REGIME K=4, D=4320 minutes (1/2)
+============================================================
+[Stage] TemporalWalkIndex built in 4.895s
+[Stage] count_walks: 0.0140s (times=[0.014, 0.0145, 0.014]), N_walks=362,118,666
+[Stage] EX (no grad): 23.4224s (times=[23.4224]), Z=4.334480e+06, Z/N=0.011970
+[Stage] EX (with grad): 36.9714s (times=[36.9714]), ||grad||=2.198251e+07
+[Stage] WalkSampler init: 0.0199s
+  Stats: c_k quantiles={'p50': 50.0, 'p90': 552.0, 'p99': 6884.0, 'p999': 37212.09400000004, 'max': 944458.0}, share_edges=0.5778, share_laund=0.6036, mean_G=0.011970, var_G=5.741315e-06, max_G/mean_G=1.800, n_zero_M_active=0
+  [ST Q1 0.1x] N=5,707,900, rep=4, t=3.6312s (+cw=3.6451s, 0.10x), rel_RMSE=0.00007, rel_bias=-0.00003, grad_cos=1.00000
+  [ST Q1 1x] N=58,095,611, rep=2, t=36.9378s (+cw=36.9517s, 1.00x), rel_RMSE=0.00003, rel_bias=+0.00001, grad_cos=1.00000
+  [KN Q1 0.1x] N=95,218,581, rep=4, t=3.6706s (0.10x), surv=0.04553, rel_RMSE=0.01559, rel_bias=-0.00030, grad_cos=0.99990
+  [KN Q1 1x] N=952,185,810, rep=2, t=36.7493s (0.99x), surv=0.04551, rel_RMSE=0.01476, rel_bias=-0.00446, grad_cos=0.99999
+  [CT Q1 0.1x] N=814,252,659, rep=4, t=3.5212s (0.10x), valid_frac=0.000e+00, rel_RMSE=1.00000, rel_bias=-1.00000, grad_cos=0.00000
+  [CT Q1 1x] N=8,552,806,416, rep=2, t=37.0022s (1.00x), valid_frac=0.000e+00, rel_RMSE=1.00000, rel_bias=-1.00000, grad_cos=0.00000
+  [ST Q2 0.1x] S=20, rep=3, t=3.4938s (+cw=3.5077s, 0.09x), all(p50=0.0188, p90=0.0628), laund(p50=0.0181, p90=0.0584, >0.5=0.0000)
+  [ST Q2 1x] S=212, rep=2, t=36.7255s (+cw=36.7394s, 0.99x), all(p50=0.0058, p90=0.0193), laund(p50=0.0055, p90=0.0184, >0.5=0.0000)
+  [KN Q2 0.1x] S=28, rep=2, t=3.4774s (0.09x), all(p50=0.1305, p90=0.5042), laund(p50=0.1354, p90=0.5265, >0.5=0.1105)
+  [KN Q2 1x] S=298, rep=2, t=36.6792s (0.99x), all(p50=0.0392, p90=0.1536), laund(p50=0.0419, p90=0.1580, >0.5=0.0063)
+[Regime Done] K=4, D=4320 elapsed=580.09s (total=583.97s)
+
+============================================================
+REGIME K=4, D=10080 minutes (2/2)
+============================================================
+[Stage] TemporalWalkIndex built in 4.965s
+[Stage] count_walks: 0.0441s (times=[0.1628, 0.0441, 0.0179]), N_walks=470,449,618
+[Stage] EX (no grad): 23.4322s (times=[23.4322]), Z=5.637024e+06, Z/N=0.011982
+[Stage] EX (with grad): 37.0622s (times=[37.0622]), ||grad||=2.840635e+07
+[Stage] WalkSampler init: 0.0230s
+  Stats: c_k quantiles={'p50': 64.0, 'p90': 742.0, 'p99': 8246.0, 'p999': 41215.69100000104, 'max': 1552918.0}, share_edges=0.6219, share_laund=0.6510, mean_G=0.011982, var_G=6.041451e-06, max_G/mean_G=1.852, n_zero_M_active=0
+  [ST Q1 0.1x] N=5,726,093, rep=4, t=3.6438s (+cw=3.6879s, 0.10x), rel_RMSE=0.00008, rel_bias=+0.00006, grad_cos=1.00000
+  [ST Q1 1x] N=58,183,481, rep=2, t=37.0242s (+cw=37.0683s, 1.00x), rel_RMSE=0.00003, rel_bias=-0.00002, grad_cos=1.00000
+  [KN Q1 0.1x] N=113,650,377, rep=3, t=3.6962s (0.10x), surv=0.03566, rel_RMSE=0.03137, rel_bias=+0.02469, grad_cos=0.99987
+  [KN Q1 1x] N=1,136,503,770, rep=2, t=36.9180s (1.00x), surv=0.03567, rel_RMSE=0.00572, rel_bias=-0.00312, grad_cos=0.99999
+  [CT Q1 0.1x] N=828,206,104, rep=3, t=3.5815s (0.10x), valid_frac=0.000e+00, rel_RMSE=1.00000, rel_bias=-1.00000, grad_cos=0.00000
+  [CT Q1 1x] N=8,570,182,526, rep=2, t=37.0604s (1.00x), valid_frac=0.000e+00, rel_RMSE=1.00000, rel_bias=-1.00000, grad_cos=0.00000
+  [ST Q2 0.1x] S=19, rep=3, t=3.5693s (+cw=3.6134s, 0.10x), all(p50=0.0199, p90=0.0659), laund(p50=0.0190, p90=0.0626, >0.5=0.0000)
+  [ST Q2 1x] S=197, rep=2, t=36.6820s (+cw=36.7262s, 0.99x), all(p50=0.0062, p90=0.0205), laund(p50=0.0059, p90=0.0189, >0.5=0.0000)
+  [KN Q2 0.1x] S=28, rep=2, t=3.4344s (0.09x), all(p50=0.1612, p90=0.6191), laund(p50=0.1697, p90=0.5948, >0.5=0.1399)
+  [KN Q2 1x] S=302, rep=2, t=36.7388s (0.99x), all(p50=0.0490, p90=0.1854), laund(p50=0.0499, p90=0.1798, >0.5=0.0074)
+[Regime Done] K=4, D=10080 elapsed=572.62s (total=1156.71s)
+
+Saved results_K4_part2.json. Total elapsed: 1156.82s
+torch.cuda.max_memory_allocated() = 3055787520 (2914.23 MB)

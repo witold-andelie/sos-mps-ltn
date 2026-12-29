@@ -1,0 +1,6 @@
+K=3 chi=2 walks   48,137,379 | value 0.590 s, 2.12 GB | value and gradient 2.824 s, 2.37 GB
+K=3 chi=4 walks   48,137,379 | value 0.809 s, 2.94 GB | value and gradient 3.941 s, 3.43 GB
+K=3 chi=8 walks   48,137,379 | value 1.648 s, 5.22 GB | value and gradient out of memory
+K=5 chi=2 walks  103,310,187 | value 0.749 s, 2.13 GB | value and gradient 5.410 s, 2.54 GB
+K=5 chi=4 walks  103,310,187 | value 1.220 s, 2.94 GB | value and gradient 7.526 s, 4.08 GB
+K=5 chi=8 walks  103,310,187 | value 2.981 s, 5.22 GB | value and gradient out of memory

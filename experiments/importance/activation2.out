@@ -1,0 +1,17 @@
+small_batch_plugin_4.pt clause 1.000 | >0.3: 0 walks, conclusion nan, premises truly laundering nan | >0.5: 0 walks, conclusion nan, premises truly laundering nan | >0.7: 0 walks, conclusion nan, premises truly laundering nan | called on laundering 0.194
+small_batch_running_2.pt clause 1.000-0.000j | >0.3: 0 walks, conclusion nan, premises truly laundering nan | >0.5: 0 walks, conclusion nan, premises truly laundering nan | >0.7: 0 walks, conclusion nan, premises truly laundering nan | called on laundering 0.189
+exact 0 clause 0.947 | >0.3: 4682 walks, conclusion 0.592, premises truly laundering 0.146 | >0.5: 1083 walks, conclusion 0.838, premises truly laundering 0.427 | >0.7: 700 walks, conclusion 0.916, premises truly laundering 0.631 | called on laundering 0.538
+exact 1 clause 0.985 | >0.3: 523 walks, conclusion 0.962, premises truly laundering 0.786 | >0.5: 437 walks, conclusion 0.993, premises truly laundering 0.842 | >0.7: 406 walks, conclusion 0.998, premises truly laundering 0.872 | called on laundering 0.493
+exact 2 clause 0.977 | >0.3: 1548 walks, conclusion 0.858, premises truly laundering 0.507 | >0.5: 1041 walks, conclusion 0.970, premises truly laundering 0.554 | >0.7: 559 walks, conclusion 0.986, premises truly laundering 0.687 | called on laundering 0.555
+exact 3 clause 0.972 | >0.3: 1199 walks, conclusion 0.905, premises truly laundering 0.504 | >0.5: 1067 walks, conclusion 0.993, premises truly laundering 0.564 | >0.7: 976 walks, conclusion 0.999, premises truly laundering 0.540 | called on laundering 0.607
+exact 4 clause 0.984 | >0.3: 935 walks, conclusion 0.996, premises truly laundering 0.510 | >0.5: 927 walks, conclusion 1.000, premises truly laundering 0.515 | >0.7: 666 walks, conclusion 1.000, premises truly laundering 0.533 | called on laundering 0.563
+labels alone 0 clause 0.895 | >0.3: 137 walks, conclusion 0.299, premises truly laundering 0.613 | >0.5: 130 walks, conclusion 0.315, premises truly laundering 0.646 | >0.7: 126 walks, conclusion 0.325, premises truly laundering 0.667 | called on laundering 0.410
+labels alone 1 clause 0.915 | >0.3: 26 walks, conclusion 0.038, premises truly laundering 1.000 | >0.5: 26 walks, conclusion 0.038, premises truly laundering 1.000 | >0.7: 24 walks, conclusion 0.042, premises truly laundering 1.000 | called on laundering 0.349
+labels alone 2 clause 0.887 | >0.3: 399 walks, conclusion 0.464, premises truly laundering 0.624 | >0.5: 381 walks, conclusion 0.480, premises truly laundering 0.651 | >0.7: 322 walks, conclusion 0.469, premises truly laundering 0.658 | called on laundering 0.550
+labels alone 3 clause 0.902 | >0.3: 85 walks, conclusion 0.376, premises truly laundering 0.541 | >0.5: 84 walks, conclusion 0.369, premises truly laundering 0.536 | >0.7: 84 walks, conclusion 0.369, premises truly laundering 0.536 | called on laundering 0.450
+labels alone 4 clause 0.903 | >0.3: 145 walks, conclusion 0.510, premises truly laundering 0.814 | >0.5: 133 walks, conclusion 0.556, premises truly laundering 0.835 | >0.7: 127 walks, conclusion 0.583, premises truly laundering 0.850 | called on laundering 0.396
+timing of the clause (3 positions, value and gradient, factors only)
+torch.float32 2.0 8.9 ms
+torch.float32 6.0 8.9 ms
+torch.float64 2.0 12.6 ms
+torch.float64 6.0 25.7 ms

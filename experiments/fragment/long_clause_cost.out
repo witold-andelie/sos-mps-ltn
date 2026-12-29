@@ -1,0 +1,16 @@
+{'arm': 'none', 'B': None, 'median_ms': 3.552, 'peak_gb': 1.208}
+{'arm': 'exact', 'B': None, 'median_ms': 70.793, 'peak_gb': 2.203}
+{'arm': 'plugin', 'B': 1024, 'median_ms': 4.27, 'peak_gb': 1.207}
+{'arm': 'plugin', 'B': 2048, 'median_ms': 4.322, 'peak_gb': 1.209}
+{'arm': 'plugin', 'B': 4096, 'median_ms': 4.413, 'peak_gb': 1.216}
+{'arm': 'plugin', 'B': 8192, 'median_ms': 4.622, 'peak_gb': 1.227}
+{'arm': 'plugin', 'B': 16384, 'median_ms': 5.022, 'peak_gb': 1.252}
+{'arm': 'plugin', 'B': 32768, 'median_ms': 5.858, 'peak_gb': 1.298}
+{'arm': 'plugin', 'B': 65536, 'median_ms': 7.415, 'peak_gb': 1.39}
+{'arm': 'plugin', 'B': 131072, 'median_ms': 10.825, 'peak_gb': 1.574}
+{'arm': 'plugin', 'B': 262144, 'median_ms': 18.275, 'peak_gb': 1.941}
+{'arm': 'plugin', 'B': 524288, 'median_ms': 34.511, 'peak_gb': 2.675}
+{'arm': 'plugin', 'B': 1048576, 'median_ms': 68.938, 'peak_gb': 4.143}
+{'arm': 'plugin', 'B': 2097152, 'median_ms': 136.964, 'peak_gb': 7.079}
+{'arm': 'exact', 'B': None, 'median_ms': 70.903, 'peak_gb': 2.203}
+walks 55,587,346; an exact step (70.8 ms) costs as much as a step with a batch of 1,078,029 walks

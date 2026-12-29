@@ -1,0 +1,16 @@
+[PASS] C1 decomposable p=1: |whole - merged from (sum, count)| = 0.0e+00
+[PASS] C1 decomposable p=2: |whole - merged from (sum, count)| = 1.1e-16
+[PASS] C1 decomposable p=3: |whole - merged from (sum, count)| = 0.0e+00
+[PASS] C1 binary p=2 mean not associative: M(M(a,b),c) = 0.6856, M(a,M(b,c)) = 0.5196
+[PASS] C2 Reichenbach: p=2 error 0.0e+00, p=1 error 0.0e+00 (|S|/N = 0.0028)
+[PASS] C2 Lukasiewicz: p=2 error 0.0e+00, p=1 error 0.0e+00 (|S|/N = 0.0028)
+[PASS] C2 Goedel: p=2 error 0.0e+00, p=1 error 0.0e+00 (|S|/N = 0.0028)
+[PASS] C2 Kleene-Dienes: p=2 error 0.0e+00, p=1 error 0.0e+00 (|S|/N = 0.0028)
+[PASS] C2 Goguen: p=2 error 0.0e+00, p=1 error 0.0e+00 (|S|/N = 0.0028)
+     AML share |S|/N_w = 40376/27440166: sqrt = 0.0384, so the full-domain guarded forall_2 moves by at most 0.0384 when A1 moves from 0 to 1
+[PASS] C3 truth values in [0,1]: range [0.275, 0.781]
+[PASS] C3 j=1-copy contraction: contraction 12.850014204287 vs brute 12.850014204287
+[PASS] C3 j=2-copy contraction: contraction 7.305663136025 vs brute 7.305663136025
+[PASS] C3 j=3-copy contraction: contraction 4.490189691008 vs brute 4.490189691008
+[PASS] C4 max-product DP differs from the true max: true max over walks 0.973031, elementwise-max DP 1.152309
+14/14 checks as expected

@@ -11,6 +11,12 @@ Code, experiment logs and result files for the paper
 > Wentao Ma, Czech University of Life Sciences Prague, and Shuyang Yu, University of Innsbruck.
 > Manuscript in preparation for the *International Journal of Approximate Reasoning*.
 
+**Development history.** This repository is a clean release made for the submission on 29 December 2026, so its own history
+is short. The work has been recorded since 13 November 2026 in
+[sos-mps-ltn-archive](https://github.com/witold-andelie/sos-mps-ltn-archive) (27 commits, the last on 27 December 2026). All
+913 files of its last state are contained here, 904 of them unchanged. The final trainings of 28 December 2026
+(`experiments/importance`) and the saved networks (`work/longclause`) were added with this release.
+
 Logic Tensor Networks (LTN) turn logical sentences into training objectives. A predicate is a neural network with truth
 values in [0, 1], and a quantified sentence is scored by a generalized mean with exponent `p` over **all** its
 groundings. The number of groundings multiplies with every variable, so quantifiers are usually evaluated on random

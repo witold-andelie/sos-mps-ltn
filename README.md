@@ -3,19 +3,20 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)
 ![PyTorch 2.12](https://img.shields.io/badge/PyTorch-2.12-ee4c2c.svg)
-![Status](https://img.shields.io/badge/paper-in%20preparation-lightgrey.svg)
+![Status](https://img.shields.io/badge/paper-submitted-lightgrey.svg)
 
 Code, experiment logs and result files for the paper
 
 > **Exact Quantification in Logic Tensor Networks: Which Sentences, at What Cost, and When Sampling Suffices**
 > Wentao Ma, Czech University of Life Sciences Prague, and Shuyang Yu, University of Innsbruck.
-> Manuscript in preparation for the *International Journal of Approximate Reasoning*.
+> Manuscript submitted to the *International Journal of Approximate Reasoning*.
 
-**Development history.** This repository is a clean release made for the submission on 29 December 2026, so its own history
+**Development history.** This repository is a clean release, made on 29 December 2026 for the submission, so its own history
 is short. The work has been recorded since 13 November 2026 in
 [sos-mps-ltn-archive](https://github.com/witold-andelie/sos-mps-ltn-archive) (27 commits, the last on 27 December 2026). All
 913 files of its last state are contained here, 904 of them unchanged. The final trainings of 28 December 2026
-(`experiments/importance`) and the saved networks (`work/longclause`) were added with this release.
+(`experiments/importance`), the saved networks (`work/longclause`, `experiments/fragment/ckpt`) and some smaller checks
+(in `fragment`, `symmetric`, `qalg`, `g1` and `g5`) were added with this release.
 
 Logic Tensor Networks (LTN) turn logical sentences into training objectives. A predicate is a neural network with truth
 values in [0, 1], and a quantified sentence is scored by a generalized mean with exponent `p` over **all** its
@@ -264,13 +265,13 @@ Experiment folders that were written with the help of an agent keep the task tex
 
 ## Citation
 
-The paper is in preparation; until it is published, please cite the repository as:
+The paper has been submitted; until it is published, please cite the repository as:
 
 ```bibtex
 @unpublished{ma2026exact,
   author = {Ma, Wentao and Yu, Shuyang},
   title  = {Exact Quantification in {Logic Tensor Networks}: Which Sentences, at What Cost, and When Sampling Suffices},
-  note   = {Manuscript in preparation; code at https://github.com/witold-andelie/sos-mps-ltn},
+  note   = {Manuscript submitted for publication; code at https://github.com/witold-andelie/sos-mps-ltn},
   year   = {2026}
 }
 ```
